@@ -24,7 +24,14 @@
     "stage": "04",
     "name": "上游版本追踪",
     "date": "2026-12-17",
-    "commit": null,
+    "commit": "a9f9027e97e0e6f8f358510caf7e1056f264933e",
     "summary": "GitHub Releases 定期查询、独立检测快照、版本差异与 Windows 安装包候选记录；不自动升级软件。"
+  },
+  {
+    "stage": "05",
+    "name": "智能资源管理",
+    "date": "2026-12-17",
+    "commit": null,
+    "summary": "批量 URL / 公开 Stars 导入、规则分类建议、待审核队列、显式批准、JSON/CSV/Markdown 导出。"
   }
 ]

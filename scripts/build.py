@@ -83,7 +83,15 @@ def main():
     page=template.replace("__DATA__",json.dumps(data,ensure_ascii=False,indent=2).replace("<",r"\u003c"))
     require(template.count("__BUNDLE__")==1,"Invalid document bundle marker")
     paths=[p["document"] for p in data["resources"]]+["AGENTS.md","categories/README.md","docs/maintenance.md","templates/resource.md"]
-    bundle={"documents":{p:(ROOT/p).read_text(encoding="utf-8") for p in paths},"history":json.loads((ROOT/"docs/versions.json").read_text(encoding="utf-8")),"updates":json.loads((ROOT/"updates.json").read_text(encoding="utf-8"))}
+    bundle={"documents":{p:(ROOT/p).read_text(encoding="utf-8") for p in paths},"history":json.loads((ROOT/"docs/versions.json").read_text(encoding="utf-8")),"updates":json.loads((ROOT/"updates.json").read_text(encoding="utf-8")),"inbox":json.loads((ROOT/"inbox.json").read_text(encoding="utf-8"))}
+    require(bundle["inbox"].get("schema_version")==1,"Invalid inbox schema")
+    pending_ids=set()
+    for c in bundle["inbox"]["candidates"]:
+        require(re.fullmatch(r"IN-[a-f0-9]{12}",c["id"]) and c["id"] not in pending_ids,"Invalid or duplicate inbox ID")
+        pending_ids.add(c["id"])
+        require(c["status"] in {"pending","approved","rejected"} and https(c["repository"]),"Invalid inbox status or URL")
+        if c["status"]=="approved":
+            require(any(p["id"]==c.get("resource_id") for p in data["resources"]),"Missing approved resource")
     page=page.replace("__BUNDLE__",json.dumps(bundle,ensure_ascii=False,indent=2).replace("<",r"\u003c"))
     target=ROOT/"index.html"
     if args.check:

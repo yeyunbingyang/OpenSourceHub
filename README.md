@@ -2,9 +2,9 @@
 
 个人开源项目与软件资源管理中心 · Markdown + HTML
 
-## 阶段 04 · 上游版本追踪
+## 阶段 05 · 智能资源管理
 
-保留阶段 03 全部导航与离线档案；新增独立上游 Release 检测快照、版本差异、Windows 安装包候选及定期检测工作流。
+保留原有界面与上游版本追踪；新增公开 Stars / URL 批量采集、分类建议、待审核中心、显式批准及导出。
 
 ## 快速入口
 
@@ -16,6 +16,8 @@
 - [维护与 Pages 部署手册](docs/maintenance.md)
 - [建设版本记录](docs/versions.json)
 - [上游检测快照](updates.json)
+- [待审核队列](inbox.json)
+- [批量采集脚本](scripts/intake.py)
 - [版本追踪工作流](https://github.com/yeyunbingyang/OpenSourceHub/actions/workflows/releases.yml)
 - [自动校验记录](https://github.com/yeyunbingyang/OpenSourceHub/actions)
 

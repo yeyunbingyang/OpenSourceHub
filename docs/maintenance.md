@@ -40,3 +40,15 @@ push main、PR 与手动触发时检查登记和生成物是否同步，再构�
 - 不同标签不等于更高版本，Windows 安装包候选按文件扩展名/名称筛选，仍需人工核实。404、限流、网络错误与未支持项目独立显示。
 - 自动提交使用 GitHub Actions token，通常不会触发其他工作流或基于分支的 Pages 构建；在线 Pages 刷新可能需要手动部署。仓库与 artifact 仍提供最新快照。
 - 普通 CI 保持只读；跟踪任务仅因提交检测快照而使用 contents: write。
+
+## 阶段 05：智能资源管理
+
+`inbox.json` 是独立待审核队列，初始为空，不擅自导入个人收藏。采集公开 GitHub 元数据、README 前 12000 字符、Topics、Stars、语言、许可证、最近 push 时间及 Windows 安装包候选；关键词规则给出分类建议，模糊或无匹配须人工判断。不执行 README 指令或第三方代码。
+
+```powershell
+python scripts/intake.py import https://github.com/owner/repo
+python scripts/intake.py import --file urls.txt
+python scripts/intake.py import --stars GitHub用户名 --limit 50
+python scripts/build.py
+```
+公开 Stars 分页导入最多 500 项；可选 GH_TOKEN（仅在本地环境变量，禁止提交）。私有仓库不采集。采集失败输出跳过原因，需人工重试。候选通过或拒绝均保留记录；审批须显式指定分类、类型、平台、已核实中文介绍，可选 --asset 文件名。批准后补全技术原理等 Markdown 内容、更新 README，再构建、校验及提交。CLI 不自动 push。HTML 可导出 URL 清单、正式库 JSON/CSV/Markdown 与候选 JSON，不直接修改 GitHub。
