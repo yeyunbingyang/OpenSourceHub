@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "checked_at": "2026-12-17T14:07:07.107Z",
   "resources": [
     {
@@ -18,7 +18,14 @@
           "sha256": "3d8e58fe9de50db96f83176f8855cac56ed002b3a0c885660820832f03c96da9"
         }
       ],
-      "error": null
+      "error": null,
+      "stars": 24265,
+      "forks": 4340,
+      "pushed_at": "2026-12-17T06:28:26Z",
+      "archived": false,
+      "metrics_state": "ok",
+      "metrics_checked_at": "2026-12-18T00:36:44+08:00",
+      "metrics_attempted_at": "2026-12-18T00:36:44+08:00"
     },
     {
       "id": "OSH-000002",
@@ -42,7 +49,14 @@
           "sha256": "84857a05bd83cdfee9ce8b9e1ddfa73e258b822c82000c9cc37c5e8f7b66a776"
         }
       ],
-      "error": null
+      "error": null,
+      "stars": 4454,
+      "forks": 628,
+      "pushed_at": "2026-12-17T16:39:47Z",
+      "archived": false,
+      "metrics_state": "ok",
+      "metrics_checked_at": "2026-12-18T00:36:44+08:00",
+      "metrics_attempted_at": "2026-12-18T00:36:44+08:00"
     }
   ]
 }

@@ -32,3 +32,6 @@
 
 ## 开发工作流入口
 前端修改前读取 docs/development-workflow.md 与 DESIGN.md，并核对公开技能原文。交付须运行目录校验及浏览器验收；区分实际运行、静态检查和未验证事项。
+
+## Light Atlas 内容规范 V2
+保留 V1 资源字段，V2 可选 summary、highlights、requirements、media、downloads、tag_groups、related_ids、content_updated_at。关联仅限已登记 ID，下载必须核实官方发布、平台、架构和固定版本。Stars/Forks 仅存于 updates.json，查询失败保留上次成功值并显示过期；不可覆盖正式资源。保留原维护功能和离线档案；禁止将未核实信息写成事实。

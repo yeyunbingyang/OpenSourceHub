@@ -5,6 +5,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: upstream-release-tracking
   cancel-in-progress: false
@@ -35,6 +36,10 @@ jobs:
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "chore: refresh upstream release snapshot"
           git push origin HEAD:main
+      - name: Request Pages deployment
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --ref main
       - uses: actions/upload-artifact@v4
         with:
           name: release-tracking
