@@ -20,7 +20,12 @@ Python 3.10+，无需安装第三方库。自动检查编号、重复仓库、�
 push main、PR 与手动触发时检查登记和生成物是否同步，再构建 HTML 并上传 artifact。没有写入权限、不自动推送，不执行被收藏软件。失败时在 Actions 查看日志、修复数据并重新生成页面。工作流不替代人工对官方发布的核实。
 
 ## GitHub Pages
-仓库 Settings → Pages → Build and deployment → Source: Deploy from a branch → main / (root) → Save。根目录 .nojekyll 用于直接发布生成的静态 HTML，不要求 Jekyll。之后 main 更新触发 Pages 自身的发布流程。预计地址：https://yeyunbingyang.github.io/OpenSourceHub/ 。只有实际发布成功后才可视为上线。公开站点不用于存放私密资料。
+
+- 在线管理中心：[https://yeyunbingyang.github.io/OpenSourceHub/](https://yeyunbingyang.github.io/OpenSourceHub/)
+- 发布来源：Settings → Pages → Build and deployment → Source → GitHub Actions。
+- 首次发布：[Deploy OpenSourceHub to Pages](https://github.com/yeyunbingyang/OpenSourceHub/actions/workflows/pages.yml) → Run workflow → main → Run workflow。
+- 工作流校验并发布 index.html；正常提交更新 index.html 后自动触发。若 404，请核对部署状态；只有发布成功才视为上线。定时追踪任务的机器人提交可能不会触发 Pages，需手动运行部署。
+- 公开站点不得存放私密数据。
 
 ## 版本记录
 - 阶段 01：初始资源库，提交 2571b25371c171ee3ee7854d3808e2be2873bb3c。
