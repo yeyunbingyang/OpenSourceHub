@@ -2,6 +2,10 @@
 
 个人开源项目与软件资源管理中心 · Markdown + HTML
 
+## 阶段 03 · 专业可视化管理中心
+
+总览、项目中心、软件中心、下载中心、版本中心、管理规范；内嵌 Markdown 档案支持离线阅读。
+
 ## 快速入口
 
 - [HTML 可视化资源库](index.html)
@@ -10,6 +14,7 @@
 - [新增资源模板](templates/resource.md)
 - [Agent 统一维护入口](AGENTS.md)
 - [维护与 Pages 部署手册](docs/maintenance.md)
+- [建设版本记录](docs/versions.json)
 - [自动校验记录](https://github.com/yeyunbingyang/OpenSourceHub/actions)
 
 ## 已登记资源

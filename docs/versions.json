@@ -1,0 +1,23 @@
+[
+  {
+    "stage": "01",
+    "name": "基础资源管理",
+    "date": "2026-12-17",
+    "commit": "2571b25371c171ee3ee7854d3808e2be2873bb3c",
+    "summary": "项目注册、十二类功能分类、Freefall 档案与初版 HTML。"
+  },
+  {
+    "stage": "02",
+    "name": "标准化维护体系",
+    "date": "2026-12-17",
+    "commit": "db0cafd284097c97749a0285b8d8443208bcc53b",
+    "summary": "AGENTS.md、可重复构建、自动校验、Pages 准备。"
+  },
+  {
+    "stage": "03",
+    "name": "专业可视化管理中心",
+    "date": "2026-12-17",
+    "commit": null,
+    "summary": "总览、项目、软件、下载、版本、管理规范及内嵌 Markdown 详情。"
+  }
+]

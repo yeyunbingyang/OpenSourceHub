@@ -81,6 +81,10 @@ def main():
     template=(ROOT/"templates/index.html").read_text(encoding="utf-8")
     require(template.count("__DATA__")==1,"Invalid template marker")
     page=template.replace("__DATA__",json.dumps(data,ensure_ascii=False,indent=2).replace("<",r"\u003c"))
+    require(template.count("__BUNDLE__")==1,"Invalid document bundle marker")
+    paths=[p["document"] for p in data["resources"]]+["AGENTS.md","categories/README.md","docs/maintenance.md","templates/resource.md"]
+    bundle={"documents":{p:(ROOT/p).read_text(encoding="utf-8") for p in paths},"history":json.loads((ROOT/"docs/versions.json").read_text(encoding="utf-8"))}
+    page=page.replace("__BUNDLE__",json.dumps(bundle,ensure_ascii=False,indent=2).replace("<",r"\u003c"))
     target=ROOT/"index.html"
     if args.check:
         require(target.is_file() and target.read_text(encoding="utf-8")==page,"Stale index.html; run python scripts/build.py")
