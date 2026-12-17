@@ -1,0 +1,43 @@
+name: V07 live intelligence probe
+on:
+  pull_request:
+    paths:
+      - 'scripts/intelligence/**'
+      - 'intelligence/sources.json'
+      - '.github/workflows/intelligence-probe.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: intelligence-probe-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install collector dependencies
+        run: python -m pip install -r scripts/intelligence/requirements.txt
+      - name: Unit tests (fixtures only)
+        run: python -m unittest discover -s scripts/intelligence/tests -p 'test_*.py' -v
+      - name: Real internet collection (no fixtures)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python -m scripts.intelligence.collect --output verification/intelligence --strict
+      - name: Verify V06 unchanged
+        if: always()
+        run: |
+          python scripts/build.py --check
+          git diff --exit-code -- registry.json updates.json inbox.json index.html README.md projects/ templates/
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v07-live-intelligence-evidence
+          path: verification/intelligence/
+          if-no-files-found: warn
