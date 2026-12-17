@@ -31,7 +31,14 @@
     "stage": "05",
     "name": "智能资源管理",
     "date": "2026-12-17",
-    "commit": null,
+    "commit": "a452d3b4cf3850d5d79c24d0ddf99ec87e00822b",
     "summary": "批量 URL / 公开 Stars 导入、规则分类建议、待审核队列、显式批准、JSON/CSV/Markdown 导出。"
+  },
+  {
+    "stage": "05.1",
+    "name": "项目说明与使用场景补全",
+    "date": "2026-12-17",
+    "commit": null,
+    "summary": "统一登记字段、README 自动生成、HTML 卡片和导出、审批必填场景。"
   }
 ]

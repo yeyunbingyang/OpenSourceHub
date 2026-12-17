@@ -52,3 +52,7 @@ python scripts/intake.py import --stars GitHub用户名 --limit 50
 python scripts/build.py
 ```
 公开 Stars 分页导入最多 500 项；可选 GH_TOKEN（仅在本地环境变量，禁止提交）。私有仓库不采集。采集失败输出跳过原因，需人工重试。候选通过或拒绝均保留记录；审批须显式指定分类、类型、平台、已核实中文介绍，可选 --asset 文件名。批准后补全技术原理等 Markdown 内容、更新 README，再构建、校验及提交。CLI 不自动 push。HTML 可导出 URL 清单、正式库 JSON/CSV/Markdown 与候选 JSON，不直接修改 GitHub。
+
+## 资源说明与使用场景
+
+每项资源必须在 registry.json 登记 description 与 use_cases（非空字符串数组），在 Markdown 编写使用场景章节。审批命令使用 --description 和至少一个 --use-case；可重复指定。build.py 同步 README 的 catalog 标记区和 HTML，--check 检查两者是否最新。说明与场景应具体、准确，不把建议用途写成实机验证结果。

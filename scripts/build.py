@@ -45,6 +45,8 @@ def validate(data):
         ids.add(rid)
         for key in ("name","license","version","description"):
             require(isinstance(p.get(key),str) and p[key].strip(), f"{rid}: missing {key}")
+        cases=p.get("use_cases")
+        require(isinstance(cases,list) and cases and all(isinstance(v,str) and v.strip() for v in cases), f"{rid}: missing use cases")
         require(p["category"] in cats and p["subcategory"] in cats[p["category"]], f"{rid}: unknown classification")
         for key in ("types","platforms","tags"):
             values=p[key]
@@ -70,7 +72,30 @@ def validate(data):
         require(doc.is_file() and doc.resolve().is_relative_to(ROOT), f"{rid}: missing document")
         body=doc.read_text(encoding="utf-8")
         require(rid in body and p["registered_at"] in body, f"{rid}: Markdown ID/time mismatch")
+        require("## 使用场景" in body, f"{rid}: Markdown missing use cases")
     return len(ids)
+
+def readme_catalog(data):
+    def cell(v):
+        return str(v).replace("|",r"\|").replace("\r"," ").replace("\n"," ")
+    lines=["<!-- catalog:begin -->","| 名称 | 项目说明 | 使用场景 | 功能分类 | 资源类型 | 登记日期 | 下载 |","| --- | --- | --- | --- | --- | --- | --- |"]
+    cats={c["id"]:c["name"] for c in data["categories"]}
+    for p in data["resources"]:
+        download=f"[安装包 {cell(p['version'])}]({p['download']})" if p.get("download") else "—"
+        values=[f"[{cell(p['name'])}]({p['document']})",cell(p["description"]),cell("；".join(p["use_cases"])),cell(cats[p["category"]]+" / "+p["subcategory"]),cell("、".join(p["types"])),p["registered_at"][:10],download]
+        lines.append("| "+" | ".join(values)+" |")
+    return "\n".join(lines+["<!-- catalog:end -->"])
+
+def sync_readme(data,check):
+    target=ROOT/"README.md"
+    original=target.read_text(encoding="utf-8")
+    begin,end="<!-- catalog:begin -->","<!-- catalog:end -->"
+    require(original.count(begin)==1 and original.count(end)==1 and original.index(begin)<original.index(end),"Invalid README catalog markers")
+    updated=original[:original.index(begin)]+readme_catalog(data)+original[original.index(end)+len(end):]
+    if check:
+        require(original==updated,"Stale README resource table; run python scripts/build.py")
+    elif updated!=original:
+        target.write_text(updated,encoding="utf-8",newline="\n")
 
 def main():
     parser=argparse.ArgumentParser()
@@ -78,6 +103,7 @@ def main():
     args=parser.parse_args()
     data=json.loads((ROOT/"registry.json").read_text(encoding="utf-8"))
     count=validate(data)
+    sync_readme(data,args.check)
     template=(ROOT/"templates/index.html").read_text(encoding="utf-8")
     require(template.count("__DATA__")==1,"Invalid template marker")
     page=template.replace("__DATA__",json.dumps(data,ensure_ascii=False,indent=2).replace("<",r"\u003c"))

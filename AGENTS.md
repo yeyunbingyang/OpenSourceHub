@@ -26,3 +26,6 @@
 
 ## 候选资源审核
 批量收集先进入 inbox.json；仅在用户明确批准时调用 intake.py approve 或等效登记流程。分类建议非事实，需复核 README、协议、平台和下载文件。不得自动导入私人 Stars，不得将候选状态冒充已收藏。批准后同步 README、完整 Markdown 及 HTML，并运行校验。
+
+## 项目说明与使用场景（必填）
+正式资源必须提供中文 description（是什么、核心功能）及非空 use_cases 字符串数组（具体解决什么问题），Markdown 档案须有“## 使用场景”章节，注明实际验证边界。CLI 审批至少一个 --use-case，可重复指定。README 已登记资源表及 HTML 由 build.py 同步生成，禁止手工维护表格内容。

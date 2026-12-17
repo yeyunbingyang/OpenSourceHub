@@ -140,7 +140,7 @@
       "status": "待测试",
       "license": "MIT",
       "version": "v0.3.0",
-      "description": "实时语音和屏幕理解驱动的桌面 Agent，支持模型规划、动作执行和安全校验。",
+      "description": "开源语音与屏幕交互桌面 AI Agent，类似 Skydive；通过视觉理解、模型规划与安全校验执行鼠标键盘操作，支持多模型及 MCP 接入。",
       "repository": "https://github.com/walidboulanouar/freefall",
       "website": "https://freefall.run/",
       "release": "https://github.com/walidboulanouar/freefall/releases/tag/v0.3.0",
@@ -148,7 +148,13 @@
       "download": "https://github.com/walidboulanouar/freefall/releases/download/v0.3.0/Freefall-windows-x64.msi",
       "sha256": "3d8e58fe9de50db96f83176f8855cac56ed002b3a0c885660820832f03c96da9",
       "size_bytes": 30965847,
-      "document": "projects/ai-agents/computer-use/freefall.md"
+      "document": "projects/ai-agents/computer-use/freefall.md",
+      "use_cases": [
+        "语音控制桌面软件与浏览器",
+        "屏幕操作指导与软件学习",
+        "重复性 GUI 操作自动化",
+        "Computer Use、MCP 与本地视觉模型研究"
+      ]
     }
   ]
 }

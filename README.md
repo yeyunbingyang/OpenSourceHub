@@ -23,12 +23,14 @@
 
 ## 已登记资源
 
-| 名称 | 功能分类 | 资源类型 | 登记日期 | 下载 |
-| --- | --- | --- | --- | --- |
-| [Freefall](projects/ai-agents/computer-use/freefall.md) | AI Agent / Computer Use | 开源项目、桌面软件 | 2026-12-17 | [Windows x64 MSI v0.3.0](https://github.com/walidboulanouar/freefall/releases/download/v0.3.0/Freefall-windows-x64.msi) |
+<!-- catalog:begin -->
+| 名称 | 项目说明 | 使用场景 | 功能分类 | 资源类型 | 登记日期 | 下载 |
+| --- | --- | --- | --- | --- | --- | --- |
+| [Freefall](projects/ai-agents/computer-use/freefall.md) | 开源语音与屏幕交互桌面 AI Agent，类似 Skydive；通过视觉理解、模型规划与安全校验执行鼠标键盘操作，支持多模型及 MCP 接入。 | 语音控制桌面软件与浏览器；屏幕操作指导与软件学习；重复性 GUI 操作自动化；Computer Use、MCP 与本地视觉模型研究 | AI 智能体 / computer-use | 开源项目、桌面软件 | 2026-12-17 | [安装包 v0.3.0](https://github.com/walidboulanouar/freefall/releases/download/v0.3.0/Freefall-windows-x64.msi) |
+<!-- catalog:end -->
 
 ## 维护方式
 
-每个资源只建立一份 Markdown 档案；`registry.json` 管理分类、平台、登记时间及下载等结构化字段。编辑后运行 `python scripts/build.py` 重新生成 `index.html`，并执行 `python scripts/build.py --check`。GitHub Actions 自动检查并构建 HTML artifact。HTML 支持直接在本地浏览器打开，不依赖服务器或第三方 CDN。GitHub Pages 需要另行启用。
+每个资源只建立一份 Markdown 档案；`registry.json` 管理项目说明、使用场景、分类、平台、登记时间及下载等结构化字段。README 的已登记资源表由构建脚本自动同步。编辑后运行 `python scripts/build.py` 重新生成 `index.html`，并执行 `python scripts/build.py --check`。GitHub Actions 自动检查并构建 HTML artifact。HTML 支持直接在本地浏览器打开，不依赖服务器或第三方 CDN。GitHub Pages 需要另行启用。
 
 不在本仓库转载第三方安装包，仅登记官方来源。登记不代表已安装或通过安全审计。

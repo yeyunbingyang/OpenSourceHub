@@ -149,12 +149,13 @@ def decide(args):
     path=f"projects/{category}/{sub}/{name}.md"
     if (ROOT/path).exists(): raise ValueError("Document already exists")
     release=c.get("release") or {}
-    p={"id":rid,"name":c["name"],"category":category,"subcategory":sub,"types":args.type,"platforms":args.platform,"tags":c["topics"],"registered_at":stamp,"status":"待测试","license":c["license"],"version":release.get("version") or "未知","description":args.description,"repository":c["repository"],"release":release.get("url"),"latest":c["repository"]+"/releases/latest","document":path}
+    p={"id":rid,"name":c["name"],"category":category,"subcategory":sub,"types":args.type,"platforms":args.platform,"tags":c["topics"],"registered_at":stamp,"status":"待测试","license":c["license"],"version":release.get("version") or "未知","description":args.description,"use_cases":args.use_case,"repository":c["repository"],"release":release.get("url"),"latest":c["repository"]+"/releases/latest","document":path}
     if args.asset:
         a=next((a for a in c["assets"] if a["name"]==args.asset),None)
         if not a: raise ValueError("Asset not found in candidate")
         p.update(download=a["url"],sha256=a["sha256"],size_bytes=a["size_bytes"])
     md=f"# {p['name']}\n\n- 编号：{rid}\n- 登记时间：{stamp}\n- 分类：{category} / {sub}\n- 类型：{', '.join(p['types'])}\n- 平台：{', '.join(p['platforms'])}\n- 协议：{p['license']}\n- 版本：{p['version']}\n- 状态：待测试\n\n## 项目介绍\n\n{p['description']}\n\n## 官方来源\n\n- [源码仓库]({p['repository']})\n"
+    md=md.replace("## 官方来源","\n## 使用场景\n\n"+"\n".join("- "+x for x in p["use_cases"])+"\n\n## 官方来源")
     if p.get("release"): md+=f"- [登记发布]({p['release']})\n"
     if p.get("download"): md+=f"- [登记安装包]({p['download']})\n- SHA256：{p.get('sha256') or '未知'}\n"
     md+="\n## 使用记录\n\n已审核登记；未实机安装或审计。安装前核验官方来源、签名与权限。\n"
@@ -167,12 +168,12 @@ def decide(args):
         raise
     c.update(status="approved",reviewed_at=now(),resource_id=rid)
     write("registry.json",data);write("inbox.json",box)
-    print("Registered",rid,"; update README and run python scripts/build.py before committing.")
+    print("Registered",rid,"; run python scripts/build.py to sync README and HTML before committing.")
 def main():
     parser=argparse.ArgumentParser()
     cmd=parser.add_subparsers(dest="command",required=True)
     i=cmd.add_parser("import");i.add_argument("urls",nargs="*");i.add_argument("--file");i.add_argument("--stars");i.add_argument("--limit",type=int,default=50)
-    a=cmd.add_parser("approve");a.add_argument("id");a.add_argument("--category",required=True);a.add_argument("--subcategory",required=True);a.add_argument("--description",required=True);a.add_argument("--type",action="append",required=True,choices=sorted(build.TYPES));a.add_argument("--platform",action="append",required=True);a.add_argument("--asset")
+    a=cmd.add_parser("approve");a.add_argument("id");a.add_argument("--category",required=True);a.add_argument("--subcategory",required=True);a.add_argument("--description",required=True);a.add_argument("--use-case",action="append",required=True);a.add_argument("--type",action="append",required=True,choices=sorted(build.TYPES));a.add_argument("--platform",action="append",required=True);a.add_argument("--asset")
     d=cmd.add_parser("reject");d.add_argument("id")
     args=parser.parse_args()
     if args.command=="import":
