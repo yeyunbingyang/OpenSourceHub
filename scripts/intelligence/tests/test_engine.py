@@ -1,7 +1,8 @@
 import json
 import unittest
+import httpx
 from scripts.intelligence.trending import parse_trending_html,parse_count,TrendingCollectionError
-from scripts.intelligence.collect import collect_source,feed_rows,repo_from_api,enrich
+from scripts.intelligence.collect import collect_source,feed_rows,repo_from_api,enrich,Fetcher,FetchError
 from scripts.intelligence.scoring import rank_recommendations
 
 HTML="""<article class="Box-row"><h2><a href="/octo/alpha">alpha</a></h2>
@@ -76,3 +77,30 @@ class EngineTests(unittest.TestCase):
         self.assertEqual(r["score"],100)
         self.assertEqual(r["effective_weights"],{"stars":0.666667,"daily":0.333333})
         self.assertIn("priority",r["labels"])
+
+    def test_same_site_feed_redirect(self):
+        seen=[]
+        def response(request):
+            seen.append(str(request.url))
+            self.assertNotIn("Authorization",request.headers)
+            if request.url.path=="/feed/":
+                return httpx.Response(301,headers={"Location":"/feed"})
+            return httpx.Response(200,content=b"ok")
+        f=Fetcher()
+        f.client.close()
+        f.client=httpx.Client(transport=httpx.MockTransport(response))
+        try:
+            self.assertEqual(f.get("https://github.blog/feed/"),(b"ok",2))
+            self.assertEqual(seen,["https://github.blog/feed/","https://github.blog/feed"])
+        finally:
+            f.close()
+    def test_redirect_boundary(self):
+        for origin,target in [("https://github.blog/feed/","https://example.com/feed"),("https://github.blog/feed/","http://github.blog/feed"),("https://api.github.com/repos/octo/alpha","https://api.github.com/repos/octo/beta")]:
+            f=Fetcher()
+            f.client.close()
+            f.client=httpx.Client(transport=httpx.MockTransport(lambda req:httpx.Response(301,headers={"Location":target})))
+            try:
+                with self.assertRaisesRegex(FetchError,"redirect_rejected"):
+                    f.get(origin)
+            finally:
+                f.close()

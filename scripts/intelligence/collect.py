@@ -11,7 +11,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime,timedelta,timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
-from urllib.parse import urlsplit,urlunsplit
+from urllib.parse import urlsplit,urlunsplit,urljoin
 from xml.etree import ElementTree as ET
 import httpx
 from .trending import parse_trending_html,period_key
@@ -62,23 +62,39 @@ class Fetcher:
     def close(self):
         self.client.close()
     def get(self,url,params=None):
-        # 不访问文章外链，不发送 Token 到非 GitHub API。
-        u=urlsplit(url)
-        if u.scheme!="https" or u.hostname not in HOSTS or u.username or u.password or u.port not in (None,443):
-            raise FetchError("unsafe_source")
-        headers={}
-        if u.hostname=="api.github.com":
-            headers={"Accept":"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28"}
-            if os.getenv("GH_TOKEN"):
-                headers["Authorization"]="Bearer "+os.environ["GH_TOKEN"]
-        for attempt in range(1,4):
+        # 仅跟随媒体白名单内的 HTTPS 同站重定向；API 不跟随重定向。
+        original=urlsplit(url)
+        feed_hosts={"github.blog","www.cncf.io","cncf.io","lobste.rs"}
+        redirect_hosts={original.hostname}
+        if original.hostname in {"www.cncf.io","cncf.io"}:
+            redirect_hosts={"www.cncf.io","cncf.io"}
+        current=url;requests=0;redirects=0;attempt=1
+        while attempt<=3:
+            u=urlsplit(current)
+            if u.scheme!="https" or u.hostname not in HOSTS or u.username or u.password or u.port not in (None,443):
+                raise FetchError("unsafe_source")
+            headers={}
+            if u.hostname=="api.github.com":
+                headers={"Accept":"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28"}
+                if os.getenv("GH_TOKEN"):
+                    headers["Authorization"]="Bearer "+os.environ["GH_TOKEN"]
             try:
-                with self.client.stream("GET",url,params=params,headers=headers) as r:
+                requests+=1
+                with self.client.stream("GET",current,params=params,headers=headers) as r:
+                    if r.status_code in (301,302,303,307,308):
+                        if original.hostname not in feed_hosts or redirects>=3 or not r.headers.get("Location"):
+                            raise FetchError("redirect_rejected")
+                        target=urljoin(str(r.url),r.headers["Location"])
+                        t=urlsplit(target)
+                        if t.scheme!="https" or t.hostname not in redirect_hosts or t.username or t.password or t.port not in (None,443):
+                            raise FetchError("redirect_rejected")
+                        current=target;params=None;redirects+=1
+                        continue
                     if r.status_code in (429,502,503,504):
                         wait=r.headers.get("Retry-After","")
                         delay=int(wait) if wait.isdigit() else attempt*2
                         if attempt<3 and delay<=10:
-                            time.sleep(delay);continue
+                            time.sleep(delay);attempt+=1;continue
                     if r.status_code!=200:
                         raise FetchError("http_"+str(r.status_code))
                     data=bytearray()
@@ -86,11 +102,11 @@ class Fetcher:
                         data.extend(chunk)
                         if len(data)>MAX_BYTES:
                             raise FetchError("response_too_large")
-                    return bytes(data),attempt
+                    return bytes(data),requests
             except (httpx.TimeoutException,httpx.NetworkError):
                 if attempt==3:
                     raise FetchError("network_or_timeout")
-                time.sleep(attempt)
+                time.sleep(attempt);attempt+=1
         raise FetchError("retry_exhausted")
 
 def repo_from_api(row):

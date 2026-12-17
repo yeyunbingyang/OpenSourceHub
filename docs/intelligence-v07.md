@@ -15,3 +15,7 @@ python -m scripts.intelligence.collect --output verification/intelligence --stri
 ## 下一阶段
 
 阶段05实现每日 09:37 UTC+8 持久采集、自然周/月报告、历史索引和 D 方案 HTML 集成，统一自动写入并发锁；未接入之前不启动定时发布。原 Light Atlas、registry.json、updates.json、inbox.json、历史档案与现有 Pages 发布流程不改动。媒体白名单是否正式启用以真实探测及许可确认结果为准。
+
+## 首轮真实采集验收与修复
+
+[Actions 50114172228](https://github.com/yeyunbingyang/OpenSourceHub/actions/runs/50114172228) 实网成功 7/10（70%）：三个 Trending 榜单、两个 Search API 来源、Lobsters、Show HN；GitHub Blog 与 Changelog 返回 301、CNCF 返回 403。修复仅允许媒体白名单内 HTTPS 同站跳转（最多 3 次），GitHub API 不跟随重定向；新增边界测试。CNCF 仍参与原分母，403 明确记录，不绕过站点限制。第二轮以新 Actions 日志为准。
