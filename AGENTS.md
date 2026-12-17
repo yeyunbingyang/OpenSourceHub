@@ -20,3 +20,6 @@
 - 模板：templates/resource.md
 - 索引：registry.json
 - 生成：scripts/build.py
+
+## 上游版本追踪
+`updates.json` 是独立观察快照，不是资源主数据。不同版本仅提示人工复核；未经用户要求不得替换已登记版本、安装包、首次登记时间或安装状态。定期工作流只允许提交 updates.json 与生成的 index.html。新增资源在下次检测前显示未检测。

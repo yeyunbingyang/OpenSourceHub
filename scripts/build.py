@@ -83,7 +83,7 @@ def main():
     page=template.replace("__DATA__",json.dumps(data,ensure_ascii=False,indent=2).replace("<",r"\u003c"))
     require(template.count("__BUNDLE__")==1,"Invalid document bundle marker")
     paths=[p["document"] for p in data["resources"]]+["AGENTS.md","categories/README.md","docs/maintenance.md","templates/resource.md"]
-    bundle={"documents":{p:(ROOT/p).read_text(encoding="utf-8") for p in paths},"history":json.loads((ROOT/"docs/versions.json").read_text(encoding="utf-8"))}
+    bundle={"documents":{p:(ROOT/p).read_text(encoding="utf-8") for p in paths},"history":json.loads((ROOT/"docs/versions.json").read_text(encoding="utf-8")),"updates":json.loads((ROOT/"updates.json").read_text(encoding="utf-8"))}
     page=page.replace("__BUNDLE__",json.dumps(bundle,ensure_ascii=False,indent=2).replace("<",r"\u003c"))
     target=ROOT/"index.html"
     if args.check:

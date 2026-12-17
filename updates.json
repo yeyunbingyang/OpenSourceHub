@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-17T13:56:09.935Z",
+  "resources": [
+    {
+      "id": "OSH-000001",
+      "repository": "https://github.com/walidboulanouar/freefall",
+      "registered_version": "v0.3.0",
+      "state": "same",
+      "latest_version": "v0.3.0",
+      "published_at": "2026-12-17T06:43:31Z",
+      "release": "https://github.com/walidboulanouar/freefall/releases/tag/v0.3.0",
+      "assets": [
+        {
+          "name": "Freefall-windows-x64.msi",
+          "url": "https://github.com/walidboulanouar/freefall/releases/download/v0.3.0/Freefall-windows-x64.msi",
+          "size_bytes": 30965847,
+          "sha256": "3d8e58fe9de50db96f83176f8855cac56ed002b3a0c885660820832f03c96da9"
+        }
+      ],
+      "error": null
+    }
+  ]
+}

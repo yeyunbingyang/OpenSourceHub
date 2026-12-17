@@ -1,0 +1,43 @@
+name: Upstream release tracking
+on:
+  schedule:
+    - cron: '17 1 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: upstream-release-tracking
+  cancel-in-progress: false
+jobs:
+  track:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test tracker
+        run: python -m unittest discover -s scripts -p 'test_*.py'
+      - name: Fetch release metadata
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/track_releases.py
+      - name: Build and validate
+        run: |
+          python scripts/build.py
+          python scripts/build.py --check
+      - name: Publish tracking snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add updates.json index.html
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "chore: refresh upstream release snapshot"
+          git push origin HEAD:main
+      - uses: actions/upload-artifact@v4
+        with:
+          name: release-tracking
+          path: |
+            updates.json
+            index.html

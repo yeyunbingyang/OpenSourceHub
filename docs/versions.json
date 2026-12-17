@@ -17,7 +17,14 @@
     "stage": "03",
     "name": "专业可视化管理中心",
     "date": "2026-12-17",
-    "commit": null,
+    "commit": "944a12f30e1efc1b4c34c50293466dde69f3c9f1",
     "summary": "总览、项目、软件、下载、版本、管理规范及内嵌 Markdown 详情。"
+  },
+  {
+    "stage": "04",
+    "name": "上游版本追踪",
+    "date": "2026-12-17",
+    "commit": null,
+    "summary": "GitHub Releases 定期查询、独立检测快照、版本差异与 Windows 安装包候选记录；不自动升级软件。"
   }
 ]
