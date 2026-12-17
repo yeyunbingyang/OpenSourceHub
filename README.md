@@ -1,0 +1,22 @@
+# OpenSourceHub
+
+个人开源项目与软件资源管理中心 · Markdown + HTML
+
+## 快速入口
+
+- [HTML 可视化资源库](index.html)
+- [项目与软件分类规范](categories/README.md)
+- [统一注册索引](registry.json)
+- [新增资源模板](templates/resource.md)
+
+## 已登记资源
+
+| 名称 | 功能分类 | 资源类型 | 登记日期 | 下载 |
+| --- | --- | --- | --- | --- |
+| [Freefall](projects/ai-agents/computer-use/freefall.md) | AI Agent / Computer Use | 开源项目、桌面软件 | 2026-12-17 | [Windows x64 MSI v0.3.0](https://github.com/walidboulanouar/freefall/releases/download/v0.3.0/Freefall-windows-x64.msi) |
+
+## 维护方式
+
+每个资源只建立一份 Markdown 档案；`registry.json` 管理分类、平台、登记时间及下载等结构化字段。编辑后运行 `python scripts/build.py` 重新生成 `index.html`。HTML 支持直接在本地浏览器打开，不依赖服务器或第三方 CDN。GitHub Pages 需要另行启用。
+
+不在本仓库转载第三方安装包，仅登记官方来源。登记不代表已安装或通过安全审计。
