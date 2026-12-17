@@ -155,6 +155,48 @@
         "重复性 GUI 操作自动化",
         "Computer Use、MCP 与本地视觉模型研究"
       ]
+    },
+    {
+      "id": "OSH-000002",
+      "name": "Opensky",
+      "category": "ai-agents",
+      "subcategory": "computer-use",
+      "types": [
+        "开源项目",
+        "桌面软件"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "Skydive",
+        "Computer Use",
+        "语音",
+        "本地模型",
+        "Whisper",
+        "Ollama"
+      ],
+      "registered_at": "2026-12-17T22:07:07+08:00",
+      "status": "待测试",
+      "license": "MIT",
+      "version": "v0.9.0",
+      "description": "开源跨平台桌面 AI Agent，通过语音或文本理解屏幕、定位控件并执行电脑操作；支持 ChatGPT 登录、API、本地语音识别及本地模型。",
+      "use_cases": [
+        "语音控制桌面软件和浏览器",
+        "屏幕标注、控件定位与操作指导",
+        "重复 GUI 工作流录制与执行",
+        "本地 Computer Use 与多模型接入研究"
+      ],
+      "repository": "https://github.com/saadkamal/opensky",
+      "website": "https://saadkamal.github.io/opensky/",
+      "release": "https://github.com/saadkamal/opensky/releases/tag/v0.9.0",
+      "latest": "https://github.com/saadkamal/opensky/releases/latest",
+      "download": "https://github.com/saadkamal/opensky/releases/download/v0.9.0/Opensky-0.9.0-win-x64-Setup.exe",
+      "sha256": "031d7b133ca0627a0963169d86b73eefac20b5500afcad61f8b03260768c07e8",
+      "size_bytes": 187201912,
+      "document": "projects/ai-agents/computer-use/opensky.md"
     }
   ]
 }

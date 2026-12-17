@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T13:56:09.935Z",
+  "checked_at": "2026-12-17T14:07:07.107Z",
   "resources": [
     {
       "id": "OSH-000001",
@@ -16,6 +16,30 @@
           "url": "https://github.com/walidboulanouar/freefall/releases/download/v0.3.0/Freefall-windows-x64.msi",
           "size_bytes": 30965847,
           "sha256": "3d8e58fe9de50db96f83176f8855cac56ed002b3a0c885660820832f03c96da9"
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "OSH-000002",
+      "repository": "https://github.com/saadkamal/opensky",
+      "registered_version": "v0.9.0",
+      "state": "same",
+      "latest_version": "v0.9.0",
+      "published_at": "2026-12-17T10:25:58Z",
+      "release": "https://github.com/saadkamal/opensky/releases/tag/v0.9.0",
+      "assets": [
+        {
+          "name": "Opensky-0.9.0-win-x64-Setup.exe",
+          "url": "https://github.com/saadkamal/opensky/releases/download/v0.9.0/Opensky-0.9.0-win-x64-Setup.exe",
+          "size_bytes": 187201912,
+          "sha256": "031d7b133ca0627a0963169d86b73eefac20b5500afcad61f8b03260768c07e8"
+        },
+        {
+          "name": "Opensky-0.9.0-win-x64.zip",
+          "url": "https://github.com/saadkamal/opensky/releases/download/v0.9.0/Opensky-0.9.0-win-x64.zip",
+          "size_bytes": 223571017,
+          "sha256": "84857a05bd83cdfee9ce8b9e1ddfa73e258b822c82000c9cc37c5e8f7b66a776"
         }
       ],
       "error": null
