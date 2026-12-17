@@ -1,0 +1,45 @@
+const {chromium}=require('playwright');
+const {pathToFileURL}=require('node:url');
+const path=require('node:path');
+const fs=require('node:fs');
+const assert=require('node:assert/strict');
+(async()=>{
+ const browser=await chromium.launch({headless:true});
+ const errors=[];
+ try{
+ const page=await browser.newPage({viewport:{width:1440,height:900}});
+ page.on('pageerror',e=>errors.push(e.message));
+ const root=pathToFileURL(path.resolve('index.html')).href;
+ await page.goto(root);
+ await page.getByRole('heading',{name:'找到工具，理解用途。'}).waitFor();
+ const items=JSON.parse(fs.readFileSync('registry.json','utf8')).resources;
+ assert(items.length>0,'need registered resources');
+ const p=items[0];
+ await page.getByRole('link',{name:p.name,exact:true}).first().waitFor();
+ fs.mkdirSync('verification',{recursive:true});
+ await page.screenshot({path:'verification/desktop.png',fullPage:true});
+ await page.getByRole('textbox',{name:'全库搜索'}).fill(p.name);
+ await page.getByRole('button',{name:'搜索资源'}).click();
+ await page.getByRole('heading',{name:'项目中心',exact:true}).waitFor();
+ await page.getByRole('link',{name:p.name,exact:true}).waitFor();
+ await page.getByRole('textbox',{name:'搜索资源'}).fill('zzzz-no-result-123');
+ await page.getByText('暂无匹配资源，请调整筛选条件。').waitFor();
+ await page.getByRole('button',{name:'重置筛选'}).click();
+ await page.getByRole('link',{name:p.name,exact:true}).click();
+ await page.getByRole('heading',{name:'使用场景',exact:true}).waitFor();
+ await page.getByRole('navigation').getByRole('link',{name:'下载中心'}).click();
+ await page.getByRole('heading',{name:'软件下载中心'}).waitFor();
+ if(p.download)assert.equal(await page.locator('a[href="'+p.download+'"]').count()>0,true);
+ await page.getByRole('navigation').getByRole('link',{name:'版本中心'}).click();
+ await page.getByRole('heading',{name:'上游版本追踪'}).waitFor();
+ await page.getByRole('navigation').getByRole('link',{name:'待审核中心'}).click();
+ await page.getByRole('heading',{name:'候选审核清单'}).waitFor();
+ await page.setViewportSize({width:390,height:844});
+ await page.goto(root+'#overview');
+ await page.getByRole('heading',{name:'找到工具，理解用途。'}).waitFor();
+ assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'mobile horizontal overflow');
+ await page.screenshot({path:'verification/mobile.png',fullPage:true});
+ assert.deepEqual(errors,[]);
+ console.log('Browser journey passed: homepage, search, no results, reset, detail, download, version, inbox, mobile.');
+ }finally{await browser.close()}
+})().catch(e=>{console.error(e);process.exitCode=1});

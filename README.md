@@ -20,6 +20,8 @@
 - [统一注册索引](registry.json)
 - [新增资源模板](templates/resource.md)
 - [Agent 统一维护入口](AGENTS.md)
+- [开发工作流与技能来源](docs/development-workflow.md)
+- [界面设计规范](DESIGN.md)
 - [维护与 Pages 部署手册](docs/maintenance.md)
 - [建设版本记录](docs/versions.json)
 - [上游检测快照](updates.json)

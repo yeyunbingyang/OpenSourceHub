@@ -61,3 +61,6 @@ python scripts/build.py
 ## 资源说明与使用场景
 
 每项资源必须在 registry.json 登记 description 与 use_cases（非空字符串数组），在 Markdown 编写使用场景章节。审批命令使用 --description 和至少一个 --use-case；可重复指定。build.py 同步 README 的 catalog 标记区和 HTML，--check 检查两者是否最新。说明与场景应具体、准确，不把建议用途写成实机验证结果。
+
+## 界面开发与验收
+参考 [开发工作流](https://github.com/yeyunbingyang/OpenSourceHub/blob/main/docs/development-workflow.md)、[设计规范](https://github.com/yeyunbingyang/OpenSourceHub/blob/main/DESIGN.md) 及项目内 verify-opensourcehub 技能。CI 浏览器验收保存桌面和移动截图；网页不依赖运行时 CDN。
