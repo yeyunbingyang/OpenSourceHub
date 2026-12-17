@@ -19,7 +19,7 @@ from .scoring import rank_recommendations,identity
 
 ROOT=Path(__file__).resolve().parents[2]
 TZ=timezone(timedelta(hours=8))
-HOSTS={"github.com","api.github.com","github.blog","www.cncf.io","cncf.io","lobste.rs","hacker-news.firebaseio.com"}
+HOSTS={"github.com","api.github.com","github.blog","blog.github.com","www.cncf.io","cncf.io","lobste.rs","hacker-news.firebaseio.com"}
 SLUG=re.compile(r"[A-Za-z0-9-]+/[A-Za-z0-9_.-]+")
 MAX_BYTES=4*1024*1024
 
@@ -66,6 +66,8 @@ class Fetcher:
         original=urlsplit(url)
         feed_hosts={"github.blog","www.cncf.io","cncf.io","lobste.rs"}
         redirect_hosts={original.hostname}
+        if original.hostname in {"github.blog","blog.github.com"}:
+            redirect_hosts={"github.blog","blog.github.com"}
         if original.hostname in {"www.cncf.io","cncf.io"}:
             redirect_hosts={"www.cncf.io","cncf.io"}
         current=url;requests=0;redirects=0;attempt=1
@@ -87,7 +89,7 @@ class Fetcher:
                         target=urljoin(str(r.url),r.headers["Location"])
                         t=urlsplit(target)
                         if t.scheme!="https" or t.hostname not in redirect_hosts or t.username or t.password or t.port not in (None,443):
-                            raise FetchError("redirect_rejected")
+                            raise FetchError("redirect_rejected_"+re.sub(r"[^a-z0-9]","_",t.hostname or "unknown")[:80])
                         current=target;params=None;redirects+=1
                         continue
                     if r.status_code in (429,502,503,504):
@@ -183,8 +185,19 @@ def collect_source(s,fetch,stamp,run_id):
                     r["invalid_count"]+=1
             r["invalid_count"]+=max(0,r["expected_count"]-len(data["items"]))
         elif kind=="feed":
-            rows,invalid,total=feed_rows(s,request(s["url"]))
-            r.update(items=rows,invalid_count=invalid,expected_count=min(total,s["limit"]))
+            failures=[]
+            for endpoint in [s["url"],*s.get("alternate_urls",[])]:
+                try:
+                    rows,invalid,total=feed_rows(s,request(endpoint))
+                    if not rows:
+                        raise ValueError("no_valid_feed_rows")
+                    r.update(items=rows,invalid_count=invalid,expected_count=min(total,s["limit"]),resolved_source_url=endpoint)
+                    break
+                except (FetchError,ValueError,ET.ParseError) as exc:
+                    failures.append({"url":endpoint,"error":error_code(exc)})
+            r["endpoint_failures"]=failures
+            if not r["items"]:
+                raise FetchError(failures[-1]["error"] if failures else "no_valid_records")
         elif kind=="hn":
             ids=json.loads(request(s["url"]))
             if not isinstance(ids,list):

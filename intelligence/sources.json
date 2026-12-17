@@ -46,14 +46,22 @@
       "kind": "feed",
       "url": "https://github.blog/feed/",
       "enabled": true,
-      "limit": 20
+      "limit": 20,
+      "alternate_urls": [
+        "https://github.blog/blog.atom",
+        "https://blog.github.com/feed/"
+      ]
     },
     {
       "id": "github-changelog",
       "kind": "feed",
       "url": "https://github.blog/changelog/feed/",
       "enabled": true,
-      "limit": 20
+      "limit": 20,
+      "alternate_urls": [
+        "https://github.blog/changelog/all.atom",
+        "https://blog.github.com/changelog/feed/"
+      ]
     },
     {
       "id": "cncf",

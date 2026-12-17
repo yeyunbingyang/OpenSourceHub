@@ -1,6 +1,14 @@
 """GitScout 1.0.0 评分迁移：候选池百分位、上榜频率、有效权重归一化。"""
-from datetime import datetime, timedelta
-from .trending import period_key
+from datetime import datetime, timedelta, timezone
+
+def period_key(period, at):
+    value=at.astimezone(timezone(timedelta(hours=8)))
+    if period=="daily":
+        return value.strftime("%Y-%m-%d")
+    if period=="weekly":
+        iso=value.isocalendar()
+        return f"{iso.year}-W{iso.week:02d}"
+    return value.strftime("%Y-%m")
 
 ALGORITHM_VERSION = "gitscout-static-1.0.0"
 WEIGHTS = {"stars": .30, "daily": .15, "weekly": .30, "monthly": .25}

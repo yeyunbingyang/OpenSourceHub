@@ -19,3 +19,6 @@ python -m scripts.intelligence.collect --output verification/intelligence --stri
 ## 首轮真实采集验收与修复
 
 [Actions 50114172228](https://github.com/yeyunbingyang/OpenSourceHub/actions/runs/50114172228) 实网成功 7/10（70%）：三个 Trending 榜单、两个 Search API 来源、Lobsters、Show HN；GitHub Blog 与 Changelog 返回 301、CNCF 返回 403。修复仅允许媒体白名单内 HTTPS 同站跳转（最多 3 次），GitHub API 不跟随重定向；新增边界测试。CNCF 仍参与原分母，403 明确记录，不绕过站点限制。第二轮以新 Actions 日志为准。
+
+## 阶段05：报告与 HTML
+每日 09:37 UTC+8（cron 37 1）采集，与 V06 共用写入锁；main 才可提交及触发 Pages。PR 实网探测构建真实 HTML 预览并浏览器验证，不写入 main。首批产生日报及周/月进行中观察；周期结束生成正式归档，缺失日期及来源明确记录。JSON/Markdown、批次和历史索引保留，单 HTML 嵌入最近 30/12/12 个周期的最新修订。GitHub 官方媒体源新增同品牌域名 HTTPS 跳转及候选 Atom 地址，CNCF 403 不绕过。非正式项目仅导出候选 URL；未知分类、中文摘要和安装包保持未知。历史评分使用实际成功快照。未发布前以 CI 产物为依据。
