@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "categories": [
     {
       "id": "ai-agents",
@@ -154,6 +154,48 @@
         "屏幕操作指导与软件学习",
         "重复性 GUI 操作自动化",
         "Computer Use、MCP 与本地视觉模型研究"
+      ],
+      "summary": "开源语音与屏幕交互桌面 AI Agent，类似 Skydive；通过视觉理解、模型规划与安全校验执行鼠标键盘操作，支持多模型及 MCP 接入。",
+      "content_updated_at": "2026-12-18T00:36:44+08:00",
+      "media": [],
+      "related_ids": [
+        "OSH-000002"
+      ],
+      "tag_groups": {
+        "function": [
+          "Skydive",
+          "Computer Use",
+          "语音"
+        ],
+        "technology": [
+          "MCP",
+          "本地模型"
+        ]
+      },
+      "highlights": [
+        "连续屏幕捕获与视觉理解",
+        "语音转写与模型协作",
+        "安全校验与桌面执行",
+        "多模型与 MCP 接入"
+      ],
+      "requirements": [
+        "macOS 14+ Apple silicon",
+        "Windows x64、Linux x86_64 为预览版；兼容性待实测"
+      ],
+      "downloads": [
+        {
+          "name": "Freefall-windows-x64.msi",
+          "url": "https://github.com/walidboulanouar/freefall/releases/download/v0.3.0/Freefall-windows-x64.msi",
+          "platform": "Windows",
+          "arch": "x64",
+          "kind": "installer",
+          "version": "v0.3.0",
+          "size_bytes": 30965847,
+          "sha256": "3d8e58fe9de50db96f83176f8855cac56ed002b3a0c885660820832f03c96da9",
+          "sha256_source": "official_release_metadata",
+          "primary": true,
+          "release": "https://github.com/walidboulanouar/freefall/releases/tag/v0.3.0"
+        }
       ]
     },
     {
@@ -196,7 +238,63 @@
       "download": "https://github.com/saadkamal/opensky/releases/download/v0.9.0/Opensky-0.9.0-win-x64-Setup.exe",
       "sha256": "031d7b133ca0627a0963169d86b73eefac20b5500afcad61f8b03260768c07e8",
       "size_bytes": 187201912,
-      "document": "projects/ai-agents/computer-use/opensky.md"
+      "document": "projects/ai-agents/computer-use/opensky.md",
+      "summary": "开源跨平台桌面 AI Agent，通过语音或文本理解屏幕、定位控件并执行电脑操作；支持 ChatGPT 登录、API、本地语音识别及本地模型。",
+      "content_updated_at": "2026-12-18T00:36:44+08:00",
+      "media": [],
+      "related_ids": [
+        "OSH-000001"
+      ],
+      "tag_groups": {
+        "function": [
+          "Skydive",
+          "Computer Use",
+          "语音"
+        ],
+        "technology": [
+          "本地模型",
+          "Whisper",
+          "Ollama"
+        ]
+      },
+      "highlights": [
+        "语音与文字指令",
+        "窗口控件定位与截图视觉",
+        "本地语音识别与多模型接入",
+        "重复 GUI 工作流录制与执行"
+      ],
+      "requirements": [
+        "Windows x64、macOS Apple silicon、Linux x64",
+        "本地模式与云端模式依赖不同；兼容性待实测"
+      ],
+      "downloads": [
+        {
+          "name": "Opensky-0.9.0-win-x64-Setup.exe",
+          "url": "https://github.com/saadkamal/opensky/releases/download/v0.9.0/Opensky-0.9.0-win-x64-Setup.exe",
+          "platform": "Windows",
+          "arch": "x64",
+          "kind": "installer",
+          "version": "v0.9.0",
+          "size_bytes": 187201912,
+          "sha256": "031d7b133ca0627a0963169d86b73eefac20b5500afcad61f8b03260768c07e8",
+          "sha256_source": "official_release_metadata",
+          "primary": true,
+          "release": "https://github.com/saadkamal/opensky/releases/tag/v0.9.0"
+        },
+        {
+          "name": "Opensky-0.9.0-win-x64.zip",
+          "url": "https://github.com/saadkamal/opensky/releases/download/v0.9.0/Opensky-0.9.0-win-x64.zip",
+          "platform": "Windows",
+          "arch": "x64",
+          "kind": "portable",
+          "version": "v0.9.0",
+          "size_bytes": 223571017,
+          "sha256": "84857a05bd83cdfee9ce8b9e1ddfa73e258b822c82000c9cc37c5e8f7b66a776",
+          "sha256_source": "official_release_metadata",
+          "primary": false,
+          "release": "https://github.com/saadkamal/opensky/releases/tag/v0.9.0"
+        }
+      ]
     }
   ]
 }

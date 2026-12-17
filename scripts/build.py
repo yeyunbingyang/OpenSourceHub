@@ -29,7 +29,7 @@ def canonical(url):
     return (u.hostname.lower(), path)
 
 def validate(data):
-    require(data.get("schema_version") == 1, "Unsupported schema")
+    require(data.get("schema_version") in (1, 2), "Unsupported schema")
     cats = {}
     for c in data["categories"]:
         key = c["id"]
@@ -73,7 +73,44 @@ def validate(data):
         body=doc.read_text(encoding="utf-8")
         require(rid in body and p["registered_at"] in body, f"{rid}: Markdown ID/time mismatch")
         require("## 使用场景" in body, f"{rid}: Markdown missing use cases")
+    validate_content(data, ids)
     return len(ids)
+
+def validate_content(data, ids):
+    """校验可选 V2 字段；旧档案保持兼容。"""
+    for p in data["resources"]:
+        rid=p["id"]
+        for key in ("highlights","requirements","related_ids"):
+            values=p.get(key,[])
+            require(isinstance(values,list) and all(isinstance(x,str) and x.strip() for x in values),f"{rid}: invalid {key}")
+        require(set(p.get("related_ids",[])) <= ids-{rid},f"{rid}: invalid related IDs")
+        require(isinstance(p.get("summary",p["description"]),str) and p.get("summary",p["description"]).strip(),f"{rid}: invalid summary")
+        groups=p.get("tag_groups",{})
+        require(isinstance(groups,dict) and all(k in ("function","technology") and isinstance(v,list) and all(isinstance(x,str) and x in p["tags"] for x in v) for k,v in groups.items()),f"{rid}: invalid tag groups")
+        downloads=p.get("downloads",[])
+        require(isinstance(downloads,list),f"{rid}: invalid downloads")
+        seen=set(); primaries=0
+        for d in downloads:
+            require(isinstance(d,dict) and https(d.get("url")) and https(d.get("release")),f"{rid}: invalid asset URL")
+            require(d["url"] not in seen and d.get("version")==p["version"],f"{rid}: duplicate or mismatched download")
+            seen.add(d["url"])
+            require(d.get("platform") in p["platforms"] and d.get("kind") in ("installer","portable","archive") and isinstance(d.get("arch"),str) and d.get("arch") and isinstance(d.get("name"),str) and d.get("name"),f"{rid}: invalid asset metadata")
+            require(type(d.get("primary")) is bool,f"{rid}: invalid primary")
+            primaries+=int(d["primary"])
+            require(d.get("size_bytes") is None or type(d["size_bytes"]) is int and d["size_bytes"]>0,f"{rid}: invalid asset size")
+            require(not d.get("sha256") or re.fullmatch(r"[a-fA-F0-9]{64}",d["sha256"]),f"{rid}: invalid asset hash")
+            if d["primary"]: require(d["url"]==p.get("download"),f"{rid}: primary link mismatch")
+        require(primaries<=1,f"{rid}: multiple primary downloads")
+
+def validate_metrics(updates):
+    require(updates.get("schema_version") in (1,2),"Invalid update schema")
+    for row in updates["resources"]:
+        for key in ("stars","forks"):
+            v=row.get(key)
+            require(v is None or type(v) is int and v>=0,f"Invalid {key} for {row['id']}")
+        require(row.get("metrics_state","unseen") in ("ok","error","stale","unsupported","unseen"),"Invalid metrics state")
+        if row.get("metrics_state") in ("ok","stale"):
+            require(row.get("metrics_checked_at") and type(row.get("stars")) is int and type(row.get("forks")) is int,"Missing successful metrics snapshot")
 
 def readme_catalog(data):
     def cell(v):
@@ -110,6 +147,8 @@ def main():
     require(template.count("__BUNDLE__")==1,"Invalid document bundle marker")
     paths=[p["document"] for p in data["resources"]]+["AGENTS.md","categories/README.md","docs/maintenance.md","templates/resource.md"]
     bundle={"documents":{p:(ROOT/p).read_text(encoding="utf-8") for p in paths},"history":json.loads((ROOT/"docs/versions.json").read_text(encoding="utf-8")),"updates":json.loads((ROOT/"updates.json").read_text(encoding="utf-8")),"inbox":json.loads((ROOT/"inbox.json").read_text(encoding="utf-8"))}
+    bundle["legacy_template"]=(ROOT/"templates/maintenance.html").read_text(encoding="utf-8")
+    validate_metrics(bundle["updates"])
     require(bundle["inbox"].get("schema_version")==1,"Invalid inbox schema")
     pending_ids=set()
     for c in bundle["inbox"]["candidates"]:

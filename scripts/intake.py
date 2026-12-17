@@ -150,6 +150,7 @@ def decide(args):
     if (ROOT/path).exists(): raise ValueError("Document already exists")
     release=c.get("release") or {}
     p={"id":rid,"name":c["name"],"category":category,"subcategory":sub,"types":args.type,"platforms":args.platform,"tags":c["topics"],"registered_at":stamp,"status":"待测试","license":c["license"],"version":release.get("version") or "未知","description":args.description,"use_cases":args.use_case,"repository":c["repository"],"release":release.get("url"),"latest":c["repository"]+"/releases/latest","document":path}
+    p["summary"]=p["description"]
     if args.asset:
         a=next((a for a in c["assets"] if a["name"]==args.asset),None)
         if not a: raise ValueError("Asset not found in candidate")

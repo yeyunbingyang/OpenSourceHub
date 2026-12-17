@@ -64,3 +64,6 @@ python scripts/build.py
 
 ## 界面开发与验收
 参考 [开发工作流](https://github.com/yeyunbingyang/OpenSourceHub/blob/main/docs/development-workflow.md)、[设计规范](https://github.com/yeyunbingyang/OpenSourceHub/blob/main/DESIGN.md) 及项目内 verify-opensourcehub 技能。CI 浏览器验收保存桌面和移动截图；网页不依赖运行时 CDN。
+
+## V06 Light Atlas（开发分支）
+新模板使用已批准浅色原型与正式资源数据；templates/maintenance.html 为完整旧维护模板，构建时内嵌，页脚入口离线可用。V2 可选字段兼容 V1，热度快照独立于正式资源。定时追踪在成功提交后显式请求 pages.yml，实际部署须核实 Actions 运行结果。禁止自动替换固定下载及历史档案。
