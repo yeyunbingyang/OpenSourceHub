@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "categories": [
+    {
+      "id": "ai-agents",
+      "name": "AI 智能体",
+      "subcategories": [
+        "computer-use",
+        "coding-agents",
+        "agent-frameworks",
+        "workflows",
+        "skills-mcp"
+      ]
+    },
+    {
+      "id": "ai-models",
+      "name": "AI 模型与推理",
+      "subcategories": [
+        "llm",
+        "vision",
+        "speech",
+        "local-inference"
+      ]
+    },
+    {
+      "id": "video",
+      "name": "视频处理",
+      "subcategories": [
+        "generation",
+        "editing",
+        "restoration"
+      ]
+    },
+    {
+      "id": "image",
+      "name": "图像处理",
+      "subcategories": [
+        "generation",
+        "editing"
+      ]
+    },
+    {
+      "id": "audio",
+      "name": "音频与音乐",
+      "subcategories": [
+        "speech",
+        "music",
+        "editing"
+      ]
+    },
+    {
+      "id": "graphics-3d",
+      "name": "3D 与图形",
+      "subcategories": [
+        "threejs",
+        "webgpu",
+        "modeling",
+        "animation"
+      ]
+    },
+    {
+      "id": "game-development",
+      "name": "游戏开发",
+      "subcategories": [
+        "engines",
+        "pixel-art",
+        "hd-2d"
+      ]
+    },
+    {
+      "id": "frontend-design",
+      "name": "前端与设计",
+      "subcategories": [
+        "frameworks",
+        "ui",
+        "design-systems"
+      ]
+    },
+    {
+      "id": "developer-tools",
+      "name": "开发工具",
+      "subcategories": [
+        "git",
+        "ide",
+        "testing",
+        "cli"
+      ]
+    },
+    {
+      "id": "automation",
+      "name": "自动化与数据",
+      "subcategories": [
+        "scraping",
+        "desktop",
+        "data"
+      ]
+    },
+    {
+      "id": "system-tools",
+      "name": "系统与实用软件",
+      "subcategories": [
+        "file-management",
+        "network",
+        "utilities"
+      ]
+    },
+    {
+      "id": "knowledge",
+      "name": "知识与资源",
+      "subcategories": [
+        "tutorials",
+        "awesome-lists",
+        "assets"
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "id": "OSH-000001",
+      "name": "Freefall",
+      "category": "ai-agents",
+      "subcategory": "computer-use",
+      "types": [
+        "开源项目",
+        "桌面软件"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "Skydive",
+        "Computer Use",
+        "语音",
+        "MCP",
+        "本地模型"
+      ],
+      "registered_at": "2026-12-17T21:44:32+08:00",
+      "status": "待测试",
+      "license": "MIT",
+      "version": "v0.3.0",
+      "description": "实时语音和屏幕理解驱动的桌面 Agent，支持模型规划、动作执行和安全校验。",
+      "repository": "https://github.com/walidboulanouar/freefall",
+      "website": "https://freefall.run/",
+      "release": "https://github.com/walidboulanouar/freefall/releases/tag/v0.3.0",
+      "latest": "https://github.com/walidboulanouar/freefall/releases/latest",
+      "download": "https://github.com/walidboulanouar/freefall/releases/download/v0.3.0/Freefall-windows-x64.msi",
+      "sha256": "3d8e58fe9de50db96f83176f8855cac56ed002b3a0c885660820832f03c96da9",
+      "size_bytes": 30965847,
+      "document": "projects/ai-agents/computer-use/freefall.md"
+    }
+  ]
+}
