@@ -30,7 +30,7 @@ def slug(text):
             raise ValueError("Only public GitHub repository URLs supported")
         s=u.path.strip("/")
     s=s.removesuffix(".git")
-    if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+",s):
+    if not re.fullmatch(r"[A-Za-z0-9-]+/[A-Za-z0-9_.-]+",s) or s.split("/")[1] in {".",".."}:
         raise ValueError("Expected owner/repo or https://github.com/owner/repo")
     return s.lower()
 def api(path):

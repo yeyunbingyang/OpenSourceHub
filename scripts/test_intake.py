@@ -5,7 +5,7 @@ class IntakeTests(unittest.TestCase):
     def test_normalize(self):
         self.assertEqual(slug("https://github.com/OWNER/Repo.git"),"owner/repo")
         self.assertEqual(slug("OWNER/Repo"),"owner/repo")
-        for x in ["https://example.com/a/b","https://github.com/a/b/issues","../x"]:
+        for x in ["https://example.com/a/b","https://github.com/a/b/issues","../x","a/..","a/."]:
             with self.assertRaises(ValueError): slug(x)
     def test_classify(self):
         self.assertEqual(classify("Computer use desktop agent")["subcategory"],"computer-use")
