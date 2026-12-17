@@ -8,6 +8,9 @@
 - [项目与软件分类规范](categories/README.md)
 - [统一注册索引](registry.json)
 - [新增资源模板](templates/resource.md)
+- [Agent 统一维护入口](AGENTS.md)
+- [维护与 Pages 部署手册](docs/maintenance.md)
+- [自动校验记录](https://github.com/yeyunbingyang/OpenSourceHub/actions)
 
 ## 已登记资源
 
@@ -17,6 +20,6 @@
 
 ## 维护方式
 
-每个资源只建立一份 Markdown 档案；`registry.json` 管理分类、平台、登记时间及下载等结构化字段。编辑后运行 `python scripts/build.py` 重新生成 `index.html`。HTML 支持直接在本地浏览器打开，不依赖服务器或第三方 CDN。GitHub Pages 需要另行启用。
+每个资源只建立一份 Markdown 档案；`registry.json` 管理分类、平台、登记时间及下载等结构化字段。编辑后运行 `python scripts/build.py` 重新生成 `index.html`，并执行 `python scripts/build.py --check`。GitHub Actions 自动检查并构建 HTML artifact。HTML 支持直接在本地浏览器打开，不依赖服务器或第三方 CDN。GitHub Pages 需要另行启用。
 
 不在本仓库转载第三方安装包，仅登记官方来源。登记不代表已安装或通过安全审计。

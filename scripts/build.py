@@ -1,11 +1,96 @@
+"""Validate catalog and reproducibly build the offline HTML index (stdlib only)."""
 from pathlib import Path
+from datetime import datetime, timedelta
+from urllib.parse import urlsplit
+import argparse
 import json
-root=Path(__file__).resolve().parents[1]
-data=json.loads((root/'registry.json').read_text(encoding='utf-8'))
-ids=[p['id'] for p in data['resources']]
-assert len(ids)==len(set(ids)), 'duplicate resource id'
-for p in data['resources']:
-    assert (root/p['document']).is_file(), p['document']
-    assert any(c['id']==p['category'] and p['subcategory'] in c['subcategories'] for c in data['categories']), p['id']
-page=(root/'templates/index.html').read_text(encoding='utf-8')
-(root/'index.html').write_text(page.replace('__DATA__',json.dumps(data,ensure_ascii=False).replace('<','\\u003c')),encoding='utf-8')
+import re
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+TYPES = {"开源项目", "桌面软件", "CLI 工具", "Web 应用", "模型", "框架/库", "插件", "知识资源"}
+STATES = {"待测试", "测试中", "在用", "归档"}
+
+def require(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+def https(url):
+    if not isinstance(url, str):
+        return False
+    u = urlsplit(url)
+    return u.scheme == "https" and bool(u.hostname) and not u.username and not u.password
+
+def canonical(url):
+    u = urlsplit(url)
+    path = u.path.rstrip("/")
+    if u.hostname.lower() == "github.com":
+        path = path.lower().removesuffix(".git")
+    return (u.hostname.lower(), path)
+
+def validate(data):
+    require(data.get("schema_version") == 1, "Unsupported schema")
+    cats = {}
+    for c in data["categories"]:
+        key = c["id"]
+        require(re.fullmatch(r"[a-z0-9-]+", key) and key not in cats, f"Invalid category: {key}")
+        require(isinstance(c["name"], str) and c["name"].strip(), f"Missing category name: {key}")
+        subs = c["subcategories"]
+        require(isinstance(subs, list) and subs and all(isinstance(s,str) and re.fullmatch(r"[a-z0-9-]+",s) for s in subs) and len(subs)==len(set(subs)), f"Invalid subcategories: {key}")
+        cats[key] = subs
+    ids, repos, docs = set(), set(), set()
+    for p in data["resources"]:
+        rid = p["id"]
+        require(re.fullmatch(r"OSH-\d{6}", rid) and rid != "OSH-000000" and rid not in ids, f"Invalid or duplicate ID: {rid}")
+        ids.add(rid)
+        for key in ("name","license","version","description"):
+            require(isinstance(p.get(key),str) and p[key].strip(), f"{rid}: missing {key}")
+        require(p["category"] in cats and p["subcategory"] in cats[p["category"]], f"{rid}: unknown classification")
+        for key in ("types","platforms","tags"):
+            values=p[key]
+            require(isinstance(values,list) and all(isinstance(v,str) and v.strip() for v in values) and len(set(values))==len(values), f"{rid}: invalid {key}")
+        require(p["types"] and set(p["types"]) <= TYPES and p["platforms"], f"{rid}: invalid type/platform")
+        require(p["status"] in STATES, f"{rid}: invalid state")
+        stamp=datetime.fromisoformat(p["registered_at"])
+        require(stamp.utcoffset()==timedelta(hours=8), f"{rid}: registration must use +08:00")
+        require(https(p["repository"]), f"{rid}: invalid official URL")
+        repo=canonical(p["repository"])
+        require(repo not in repos, f"{rid}: duplicate repository")
+        repos.add(repo)
+        for key in ("website","release","latest","download"):
+            require(not p.get(key) or https(p[key]), f"{rid}: invalid {key} URL")
+        require(not p.get("sha256") or re.fullmatch(r"[a-fA-F0-9]{64}",p["sha256"]), f"{rid}: invalid SHA256")
+        require(not p.get("sha256") or p.get("download"), f"{rid}: hash without download")
+        require(p.get("size_bytes") is None or (type(p["size_bytes"]) is int and p["size_bytes"]>0 and p.get("download")), f"{rid}: invalid size")
+        path=p["document"]
+        prefix=f"projects/{p['category']}/{p['subcategory']}/"
+        require(path.startswith(prefix) and re.fullmatch(r"projects/[a-z0-9-]+/[a-z0-9-]+/[a-z0-9_-]+\.md",path) and path not in docs, f"{rid}: invalid document path")
+        docs.add(path)
+        doc=ROOT/path
+        require(doc.is_file() and doc.resolve().is_relative_to(ROOT), f"{rid}: missing document")
+        body=doc.read_text(encoding="utf-8")
+        require(rid in body and p["registered_at"] in body, f"{rid}: Markdown ID/time mismatch")
+    return len(ids)
+
+def main():
+    parser=argparse.ArgumentParser()
+    parser.add_argument("--check",action="store_true",help="Verify generated output is up to date")
+    args=parser.parse_args()
+    data=json.loads((ROOT/"registry.json").read_text(encoding="utf-8"))
+    count=validate(data)
+    template=(ROOT/"templates/index.html").read_text(encoding="utf-8")
+    require(template.count("__DATA__")==1,"Invalid template marker")
+    page=template.replace("__DATA__",json.dumps(data,ensure_ascii=False,indent=2).replace("<",r"\u003c"))
+    target=ROOT/"index.html"
+    if args.check:
+        require(target.is_file() and target.read_text(encoding="utf-8")==page,"Stale index.html; run python scripts/build.py")
+    else:
+        target.write_text(page,encoding="utf-8",newline="\n")
+    print(f"Validated {count} resources / {len(data['categories'])} categories; HTML {'checked' if args.check else 'built'}.")
+
+if __name__=="__main__":
+    try:
+        main()
+    except (ValueError,KeyError,TypeError,OSError) as exc:
+        print(f"Catalog error: {exc}",file=sys.stderr)
+        sys.exit(1)
