@@ -1,6 +1,6 @@
 # Godot｜开源 2D / 3D 游戏引擎
 
-- 编号：OSH-000041
+- 编号：OSH-000044
 - 登记时间：2026-12-19T00:00:00+08:00
 - 一级分类 / 二级分类：游戏开发 / engines
 - 资源类型：开源项目、桌面软件、框架/库
@@ -63,8 +63,8 @@
 
 ## 相关项目及官方来源
 
-- 角色制作：[OSH-000037 nb3-pixel-character-craft](../pixel-art/nb3-pixel-character-craft.md)
-- 场景制作：[OSH-000038 nb3-pixel-scene-craft](../pixel-art/nb3-pixel-scene-craft.md)
-- 水面与 2.5D：[OSH-000039 pixel-water-and-25d-layers](../pixel-art/pixel-water-and-25d-layers.md)
-- 专题总览：[OSH-000042 Pixel Game Craft](../pixel-art/pixel-game-craft-ecosystem.md)
+- 角色制作：[OSH-000040 nb3-pixel-character-craft](../pixel-art/nb3-pixel-character-craft.md)
+- 场景制作：[OSH-000041 nb3-pixel-scene-craft](../pixel-art/nb3-pixel-scene-craft.md)
+- 水面与 2.5D：[OSH-000042 pixel-water-and-25d-layers](../pixel-art/pixel-water-and-25d-layers.md)
+- 专题总览：[OSH-000045 Pixel Game Craft](../pixel-art/pixel-game-craft-ecosystem.md)
 - 上游许可证：https://github.com/godotengine/godot/blob/master/LICENSE.txt
