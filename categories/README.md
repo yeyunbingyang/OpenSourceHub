@@ -13,7 +13,7 @@
 | 游戏开发 (`game-development`) | engines、pixel-art、hd-2d |
 | 前端与设计 (`frontend-design`) | frameworks、ui、design-systems |
 | 开发工具 (`developer-tools`) | git、ide、testing、cli |
-| 自动化与数据 (`automation`) | scraping、desktop、data |
+| 自动化与数据 (`automation`) | scraping、desktop、data、social |
 | 系统与实用软件 (`system-tools`) | file-management、network、utilities |
 | 知识与资源 (`knowledge`) | tutorials、awesome-lists、assets |
 

@@ -92,7 +92,8 @@
       "subcategories": [
         "scraping",
         "desktop",
-        "data"
+        "data",
+        "social"
       ]
     },
     {
@@ -760,209 +761,6 @@
       "downloads": []
     },
     {
-      "id": "OSH-000008",
-      "name": "Microsoft PowerToys",
-      "category": "system-tools",
-      "subcategory": "utilities",
-      "types": [
-        "开源项目",
-        "桌面软件"
-      ],
-      "platforms": [
-        "Windows"
-      ],
-      "tags": [
-        "Windows",
-        "系统增强",
-        "窗口管理",
-        "快捷启动",
-        "文件工具"
-      ],
-      "registered_at": "2026-12-18T12:00:00+08:00",
-      "status": "待测试",
-      "license": "MIT",
-      "version": "v0.102.3290",
-      "description": "微软维护的 Windows 系统增强工具集，包含窗口置顶、FancyZones、PowerToys Run、键盘管理器、颜色选择器、批量重命名和多种效率工具。",
-      "repository": "https://github.com/microsoft/PowerToys",
-      "website": "https://learn.microsoft.com/windows/powertoys/",
-      "release": "https://github.com/microsoft/PowerToys/releases/tag/v0.102.3290",
-      "latest": "https://github.com/microsoft/PowerToys/releases/latest",
-      "document": "projects/system-tools/utilities/powertoys.md",
-      "use_cases": [
-        "自定义窗口布局和多显示器工作区",
-        "快速启动应用、文件和命令",
-        "重映射键盘快捷键及鼠标行为",
-        "批量重命名文件、取色和提升日常 Windows 操作效率"
-      ],
-      "summary": "微软维护的 Windows 系统增强工具集，包含窗口置顶、FancyZones、PowerToys Run、键盘管理器、颜色选择器、批量重命名和多种效率工具。",
-      "content_updated_at": "2026-12-18T12:00:00+08:00",
-      "media": [],
-      "related_ids": [
-        "OSH-000009",
-        "OSH-000010"
-      ],
-      "tag_groups": {
-        "function": [
-          "Windows",
-          "系统增强",
-          "窗口管理"
-        ],
-        "technology": [
-          "快捷启动",
-          "文件工具"
-        ]
-      },
-      "highlights": [
-        "超过 30 项 Windows 实用工具",
-        "FancyZones 窗口布局",
-        "PowerToys Run 与 Command Palette",
-        "键盘管理器、颜色选择器和批量重命名"
-      ],
-      "requirements": [
-        "Windows 10 或 Windows 11，具体最低版本以当前发行说明为准",
-        "部分工具需要额外系统权限"
-      ],
-      "downloads": []
-    },
-    {
-      "id": "OSH-000009",
-      "name": "UniGetUI",
-      "category": "system-tools",
-      "subcategory": "utilities",
-      "types": [
-        "开源项目",
-        "桌面软件"
-      ],
-      "platforms": [
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "tags": [
-        "软件包管理",
-        "WinGet",
-        "Scoop",
-        "Chocolatey",
-        "Homebrew",
-        "APT"
-      ],
-      "registered_at": "2026-12-18T12:00:00+08:00",
-      "status": "待测试",
-      "license": "MIT",
-      "version": "v2027.1.0",
-      "description": "Devolutions 维护的图形化软件包管理前端，聚合 WinGet、Scoop、Chocolatey 等包管理器，帮助用户统一搜索、安装、更新和卸载应用。",
-      "repository": "https://github.com/Devolutions/UniGetUI",
-      "release": "https://github.com/Devolutions/UniGetUI/releases/tag/v2027.1.0",
-      "latest": "https://github.com/Devolutions/UniGetUI/releases/latest",
-      "document": "projects/system-tools/utilities/unigetui.md",
-      "use_cases": [
-        "集中搜索和安装 Windows 常用软件",
-        "检查并批量更新已安装应用",
-        "统一管理多个包管理器的软件清单",
-        "通过图形界面执行软件包安装、升级和卸载"
-      ],
-      "summary": "Devolutions 维护的图形化软件包管理前端，聚合 WinGet、Scoop、Chocolatey 等包管理器，帮助用户统一搜索、安装、更新和卸载应用。",
-      "content_updated_at": "2026-12-18T12:00:00+08:00",
-      "media": [],
-      "related_ids": [
-        "OSH-000008",
-        "OSH-000010"
-      ],
-      "tag_groups": {
-        "function": [
-          "软件包管理",
-          "WinGet",
-          "Scoop"
-        ],
-        "technology": [
-          "Chocolatey",
-          "Homebrew",
-          "APT"
-        ]
-      },
-      "highlights": [
-        "聚合多个 CLI 包管理器",
-        "图形化搜索、安装与更新",
-        "支持 WinGet、Scoop、Chocolatey 等",
-        "项目已进入 Devolutions 维护阶段"
-      ],
-      "requirements": [
-        "Windows 是主要使用平台",
-        "仓库说明存在 macOS/Linux 构建，但跨平台成熟度需按发行版本核验",
-        "各包管理器需按其官方方式安装与配置"
-      ],
-      "downloads": []
-    },
-    {
-      "id": "OSH-000010",
-      "name": "Ventoy",
-      "category": "system-tools",
-      "subcategory": "utilities",
-      "types": [
-        "开源项目",
-        "桌面软件"
-      ],
-      "platforms": [
-        "Windows",
-        "Linux"
-      ],
-      "tags": [
-        "启动盘",
-        "ISO",
-        "多系统启动",
-        "USB",
-        "UEFI",
-        "MBR",
-        "GPT"
-      ],
-      "registered_at": "2026-12-18T12:00:00+08:00",
-      "status": "待测试",
-      "license": "GPL-3.0",
-      "version": "v1.1.19",
-      "description": "开源多系统启动 USB 制作工具。安装 Ventoy 后可直接将多个 ISO、WIM、IMG、VHD(x) 或 EFI 镜像复制到 U 盘，通过启动菜单选择镜像，无需每次重新格式化。",
-      "repository": "https://github.com/ventoy/Ventoy",
-      "release": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.19",
-      "latest": "https://github.com/ventoy/Ventoy/releases/latest",
-      "document": "projects/system-tools/utilities/ventoy.md",
-      "use_cases": [
-        "制作包含多个系统镜像的维护启动 U 盘",
-        "在同一介质中管理 Windows、Linux 和 WinPE 镜像",
-        "维护电脑、安装操作系统和运行诊断环境"
-      ],
-      "summary": "开源多系统启动 USB 制作工具。安装 Ventoy 后可直接将多个 ISO、WIM、IMG、VHD(x) 或 EFI 镜像复制到 U 盘，通过启动菜单选择镜像，无需每次重新格式化。",
-      "content_updated_at": "2026-12-18T12:00:00+08:00",
-      "media": [],
-      "related_ids": [
-        "OSH-000008",
-        "OSH-000009"
-      ],
-      "tag_groups": {
-        "function": [
-          "启动盘",
-          "ISO",
-          "多系统启动"
-        ],
-        "technology": [
-          "USB",
-          "UEFI",
-          "MBR",
-          "GPT"
-        ]
-      },
-      "highlights": [
-        "一个 U 盘存放多个启动镜像",
-        "支持 ISO、WIM、IMG、VHD(x)、EFI",
-        "支持 MBR 与 GPT",
-        "支持多种 BIOS/UEFI 架构"
-      ],
-      "requirements": [
-        "需要可写入的 USB 存储设备，安装过程会修改目标盘分区结构",
-        "写入前务必备份 U 盘数据并确认目标磁盘",
-        "具体系统镜像兼容性参考官方已测试列表"
-      ],
-      "downloads": []
-    },
-    {
       "id": "OSH-000011",
       "name": "UI UX Pro Max",
       "category": "frontend-design",
@@ -1232,6 +1030,869 @@
         "技能目录独立许可证和固定版本尚未核实"
       ],
       "downloads": []
+    },
+    {
+      "id": "OSH-000015",
+      "name": "Papercraft",
+      "category": "ai-agents",
+      "subcategory": "skills-mcp",
+      "types": [
+        "开源项目",
+        "插件"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "Agent Skill",
+        "3D 建模",
+        "纸艺风格",
+        "创意编程",
+        "前端动画"
+      ],
+      "registered_at": "2026-12-18T15:50:00+08:00",
+      "status": "待测试",
+      "license": "MIT",
+      "version": "未标注",
+      "description": "面向编码代理的纸艺风格 Agent Skill，用于生成手工立体书（pop-up papercraft）风格的游戏、交互场景、网页与动画。",
+      "repository": "https://github.com/xikhar/papercraft",
+      "document": "projects/ai-agents/skills-mcp/papercraft.md",
+      "use_cases": [
+        "用编码代理快速制作纸艺风格的网页小游戏与交互场景",
+        "生成带有手作纸张质感的动画与展示页面",
+        "为创意原型探索立体书式的视觉与交互表达"
+      ]
+    },
+    {
+      "id": "OSH-000016",
+      "name": "OpenUI",
+      "category": "frontend-design",
+      "subcategory": "ui",
+      "types": [
+        "开源项目",
+        "框架/库"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "生成式 UI",
+        "前端 UI",
+        "AI Agent",
+        "React"
+      ],
+      "registered_at": "2026-12-18T15:50:00+08:00",
+      "status": "待测试",
+      "license": "MIT",
+      "version": "@openuidev/server@0.9.3",
+      "description": "生成式 UI 开放标准，提供面向智能体的声明式界面协议与 React 渲染能力，让模型输出被约束为可交互界面。",
+      "repository": "https://github.com/thesysdev/openui",
+      "document": "projects/frontend-design/ui/openui.md",
+      "use_cases": [
+        "为 AI 智能体构建动态生成的前端界面",
+        "把大模型输出渲染为受控的 React UI 组件",
+        "在 React 应用中接入生成式 UI 工作流"
+      ],
+      "release": "https://github.com/thesysdev/openui/releases/latest",
+      "latest": "https://github.com/thesysdev/openui/releases/latest"
+    },
+    {
+      "id": "OSH-000017",
+      "name": "HyperFrames",
+      "category": "video",
+      "subcategory": "generation",
+      "types": [
+        "开源项目",
+        "CLI 工具"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "视频生成",
+        "代码视频",
+        "HTML 渲染",
+        "Agent 技能"
+      ],
+      "registered_at": "2026-12-18T15:50:00+08:00",
+      "status": "待测试",
+      "license": "Apache-2.0",
+      "version": "v0.10.46",
+      "description": "HeyGen 开源的 AI 视频编辑器与渲染工具，可编辑自有素材或用 HTML 编写视频，并通过 Claude Code、Codex 或 Studio 应用渲染为 MP4。",
+      "repository": "https://github.com/heygen-com/hyperframes",
+      "document": "projects/video/generation/hyperframes.md",
+      "use_cases": [
+        "用 HTML 与代码生成可渲染的短视频与动效",
+        "让编码代理参与视频剪辑与批量渲染",
+        "在本地或 Studio 中编辑素材并导出 MP4"
+      ],
+      "release": "https://github.com/heygen-com/hyperframes/releases/latest",
+      "latest": "https://github.com/heygen-com/hyperframes/releases/latest"
+    },
+    {
+      "id": "OSH-000018",
+      "name": "Postiz",
+      "category": "automation",
+      "subcategory": "social",
+      "types": [
+        "开源项目",
+        "Web 应用"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "社媒运营",
+        "内容排期",
+        "自动化",
+        "MCP"
+      ],
+      "registered_at": "2026-12-18T15:50:00+08:00",
+      "status": "待测试",
+      "license": "AGPL-3.0",
+      "version": "v2.30.0",
+      "description": "开源的代理式社交媒体排期与发布工具，支持多渠道内容排程、团队协作与 AI/CLI/MCP 工作流。",
+      "repository": "https://github.com/gitroomhq/postiz-app",
+      "document": "projects/automation/social/postiz.md",
+      "use_cases": [
+        "统一排期并发布多个社交平台的内容",
+        "为运营团队搭建自托管的内容日历",
+        "通过 API、CLI 或 MCP 把社媒发布接入自动化流程"
+      ],
+      "release": "https://github.com/gitroomhq/postiz-app/releases/latest",
+      "latest": "https://github.com/gitroomhq/postiz-app/releases/latest"
+    },
+    {
+      "id": "OSH-000019",
+      "name": "Reze Design",
+      "category": "graphics-3d",
+      "subcategory": "webgpu",
+      "types": [
+        "开源项目",
+        "Web 应用"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "MMD",
+        "WebGPU",
+        "3D 渲染",
+        "设计工具"
+      ],
+      "registered_at": "2026-12-18T15:50:00+08:00",
+      "status": "待测试",
+      "license": "AGPL-3.0",
+      "version": "v1.7.0",
+      "description": "基于 WebGPU 的 MMD 设计、渲染与分享工具，支持在浏览器中进行 MMD 场景编辑与实时渲染。",
+      "repository": "https://github.com/AmyangXYZ/reze-design",
+      "document": "projects/graphics-3d/webgpu/reze-design.md",
+      "use_cases": [
+        "在浏览器中制作和渲染 MMD 场景",
+        "对 MMD 模型与舞台进行节点式 Shader 编辑",
+        "导出并分享 MMD 渲染作品"
+      ],
+      "release": "https://github.com/AmyangXYZ/reze-design/releases/latest",
+      "latest": "https://github.com/AmyangXYZ/reze-design/releases/latest"
+    },
+    {
+      "id": "OSH-000020",
+      "name": "Instagram Agent Skill",
+      "category": "ai-agents",
+      "subcategory": "skills-mcp",
+      "types": [
+        "开源项目",
+        "插件"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "Agent 技能",
+        "社媒运营",
+        "Instagram",
+        "Claude"
+      ],
+      "registered_at": "2026-12-18T15:50:00+08:00",
+      "status": "待测试",
+      "license": "MIT",
+      "version": "未标注",
+      "description": "面向 Claude 的 Instagram 运营技能集，包含 13 个技能，覆盖 Reels 爆款选题、竞品研究、文案校验与拟人化表达，采用 MIT 许可。",
+      "repository": "https://github.com/Jakeschincariol/instagram-agent-skill",
+      "document": "projects/ai-agents/skills-mcp/instagram-agent-skill.md",
+      "use_cases": [
+        "用编码代理辅助 Instagram Reels 选题与脚本创作",
+        "批量检查社媒文案质量与表达风格",
+        "把内容研究、选题与审核流程沉淀为可复用技能"
+      ]
+    },
+    {
+      "id": "OSH-000021",
+      "name": "OpenMontage",
+      "category": "video",
+      "subcategory": "generation",
+      "types": [
+        "开源项目",
+        "框架/库"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "视频生成",
+        "AI Agent",
+        "自动化剪辑",
+        "配音"
+      ],
+      "registered_at": "2026-12-18T15:50:00+08:00",
+      "status": "待测试",
+      "license": "AGPL-3.0",
+      "version": "未标注",
+      "description": "开源 AI 视频制作系统，将自然语言提示词转化为完整视频，覆盖脚本、动画、配音、剪辑与最终渲染。",
+      "repository": "https://github.com/OpenMontageInc/OpenMontage",
+      "document": "projects/video/generation/openmontage.md",
+      "use_cases": [
+        "根据一句需求生成包含脚本、画面与配音的完整视频",
+        "让 AI 智能体串联视频生成、TTS 与 FFmpeg 渲染流程",
+        "搭建可自托管的自动化视频生产管线"
+      ]
+    },
+    {
+      "id": "OSH-000022",
+      "name": "Remotion",
+      "category": "video",
+      "subcategory": "generation",
+      "types": [
+        "开源项目",
+        "框架/库"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "视频生成",
+        "代码视频",
+        "React",
+        "TypeScript"
+      ],
+      "registered_at": "2026-12-18T15:50:00+08:00",
+      "status": "待测试",
+      "license": "未知",
+      "version": "v4.0.550",
+      "description": "使用 React 以编程方式制作视频的开源框架，把组件、动画与数据渲染为 MP4 等视频文件。",
+      "repository": "https://github.com/remotion-dev/remotion",
+      "document": "projects/video/generation/remotion.md",
+      "use_cases": [
+        "用 React 组件和数据批量生成视频",
+        "制作带动态数据的宣传片、字幕与数据可视化视频",
+        "把视频渲染接入前端工程与自动化流程"
+      ],
+      "release": "https://github.com/remotion-dev/remotion/releases/latest",
+      "latest": "https://github.com/remotion-dev/remotion/releases/latest"
+    },
+    {
+      "id": "OSH-000023",
+      "name": "Motion Canvas",
+      "category": "video",
+      "subcategory": "generation",
+      "types": [
+        "开源项目",
+        "框架/库"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "视频生成",
+        "动效",
+        "代码动画",
+        "可视化"
+      ],
+      "registered_at": "2026-12-18T15:50:00+08:00",
+      "status": "待测试",
+      "license": "MIT",
+      "version": "v3.17.2",
+      "description": "用代码可视化想法的动画与视频制作工具，通过 TypeScript 与可视化编辑器生成程序化动效。",
+      "repository": "https://github.com/motion-canvas/motion-canvas",
+      "document": "projects/video/generation/motion-canvas.md",
+      "use_cases": [
+        "用代码制作技术讲解动画与演示视频",
+        "在可视化时间轴中预览并调整程序化动效",
+        "为产品发布或教程生成可重复渲染的视频"
+      ],
+      "release": "https://github.com/motion-canvas/motion-canvas/releases/latest",
+      "latest": "https://github.com/motion-canvas/motion-canvas/releases/latest"
+    },
+    {
+      "id": "OSH-000024",
+      "name": "Firecrawl",
+      "category": "automation",
+      "subcategory": "scraping",
+      "types": [
+        "开源项目",
+        "CLI 工具"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "网页抓取",
+        "数据采集",
+        "AI Agent",
+        "MCP"
+      ],
+      "registered_at": "2026-12-18T15:50:00+08:00",
+      "status": "待测试",
+      "license": "AGPL-3.0",
+      "version": "v2.11.0",
+      "description": "面向 AI 智能体的网页抓取与知识基础设施，可抓取网页与站点内容并整理为适合大模型使用的结构化数据。",
+      "repository": "https://github.com/firecrawl/firecrawl",
+      "document": "projects/automation/scraping/firecrawl.md",
+      "use_cases": [
+        "为 RAG 与智能体管线批量抓取网页内容",
+        "把站点转换为 Markdown 或结构化数据",
+        "通过 API、CLI 或 MCP 为 Agent 提供实时网页数据"
+      ],
+      "release": "https://github.com/firecrawl/firecrawl/releases/latest",
+      "latest": "https://github.com/firecrawl/firecrawl/releases/latest"
+    },
+    {
+      "id": "OSH-000025",
+      "name": "T3 Code",
+      "category": "ai-agents",
+      "subcategory": "coding-agents",
+      "types": [
+        "开源项目",
+        "桌面软件"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "编码代理",
+        "远程控制",
+        "AI Agent",
+        "开发工具"
+      ],
+      "registered_at": "2026-12-18T15:50:00+08:00",
+      "status": "待测试",
+      "license": "MIT",
+      "version": "v0.1.16",
+      "description": "用于从任意电脑控制 Claude Code、Codex 等编码代理的工具，方便集中管理远程或本机代理会话。",
+      "repository": "https://github.com/pingdotgg/t3code",
+      "document": "projects/ai-agents/coding-agents/t3code.md",
+      "use_cases": [
+        "在远程设备上查看并继续本机编码代理任务",
+        "统一管理 Claude Code、Codex 等多个代理会话",
+        "在外出或切换设备时保持编码代理工作流连续"
+      ],
+      "release": "https://github.com/pingdotgg/t3code/releases/latest",
+      "latest": "https://github.com/pingdotgg/t3code/releases/latest"
+    },
+    {
+      "id": "OSH-000026",
+      "name": "Scrapling",
+      "category": "automation",
+      "subcategory": "scraping",
+      "types": [
+        "开源项目",
+        "框架/库"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "网页抓取",
+        "Python",
+        "爬虫",
+        "MCP"
+      ],
+      "registered_at": "2026-12-18T15:50:00+08:00",
+      "status": "待测试",
+      "license": "BSD-3-Clause",
+      "version": "v0.5.4",
+      "description": "Python 网页抓取框架，覆盖从单次请求到大规模爬取，支持自适应选择器、反检测、MCP 服务与多类型解析。",
+      "repository": "https://github.com/D4Vinci/Scrapling",
+      "document": "projects/automation/scraping/scrapling.md",
+      "use_cases": [
+        "用 Python 编写从单页请求到整站爬取的采集脚本",
+        "在页面结构变化后使用自适应选择器降低维护成本",
+        "为 AI 或 MCP 客户端提供网页抓取能力"
+      ],
+      "release": "https://github.com/D4Vinci/Scrapling/releases/latest",
+      "latest": "https://github.com/D4Vinci/Scrapling/releases/latest"
+    },
+    {
+      "id": "OSH-000027",
+      "name": "Pixelcore",
+      "category": "ai-agents",
+      "subcategory": "skills-mcp",
+      "types": [
+        "开源项目",
+        "插件"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "Agent 技能",
+        "像素艺术",
+        "游戏开发",
+        "动画"
+      ],
+      "registered_at": "2026-12-18T15:50:00+08:00",
+      "status": "待测试",
+      "license": "MIT",
+      "version": "v0.2.0",
+      "description": "面向编码代理的像素艺术 Agent Skill，用于制作像素风游戏与像素动画。",
+      "repository": "https://github.com/xikhar/pixelcore",
+      "document": "projects/ai-agents/skills-mcp/pixelcore.md",
+      "use_cases": [
+        "用编码代理生成像素风小游戏与角色动画",
+        "快速制作像素艺术风格的交互场景",
+        "把像素动画流程沉淀为可复用 Agent Skill"
+      ],
+      "release": "https://github.com/xikhar/pixelcore/releases/latest",
+      "latest": "https://github.com/xikhar/pixelcore/releases/latest"
+    },
+    {
+      "id": "OSH-000028",
+      "name": "Diagram Design",
+      "category": "ai-agents",
+      "subcategory": "skills-mcp",
+      "types": [
+        "开源项目",
+        "插件"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "Agent 技能",
+        "图表",
+        "SVG",
+        "信息设计"
+      ],
+      "registered_at": "2026-12-18T15:50:00+08:00",
+      "status": "待测试",
+      "license": "MIT",
+      "version": "未标注",
+      "description": "面向 Claude Code、Codex、GitHub Copilot 等编码代理的编辑级图表设计技能，内置 54 种图表类型，输出自包含 HTML 与 SVG。",
+      "repository": "https://github.com/cathrynlavery/diagram-design",
+      "document": "projects/ai-agents/skills-mcp/diagram-design.md",
+      "use_cases": [
+        "让编码代理按编辑设计规范生成信息图与架构图",
+        "批量产出不依赖 Mermaid 的自包含 HTML/SVG 图表",
+        "为文档、报告与网页生成统一风格的示意图"
+      ]
+    },
+    {
+      "id": "OSH-000029",
+      "name": "OpenMotion",
+      "category": "video",
+      "subcategory": "generation",
+      "types": [
+        "开源项目",
+        "Web 应用"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS"
+      ],
+      "tags": [
+        "视频生成",
+        "动态图形",
+        "AI Agent",
+        "剪辑"
+      ],
+      "registered_at": "2026-12-18T15:50:00+08:00",
+      "status": "待测试",
+      "license": "Apache-2.0",
+      "version": "v0.2.1",
+      "description": "开源 AI 动效工作室，可将参考视频拆解为可编辑的动态图形并结合品牌套件导出多平台 MP4，内置 300+ Motion.md 指南并支持 22 种代理。",
+      "repository": "https://github.com/nexu-io/openmotion",
+      "document": "projects/video/generation/openmotion.md",
+      "use_cases": [
+        "把参考视频转换为可编辑的动态图形模板",
+        "用编码代理批量制作适配 YouTube、Shorts、Reels、TikTok 的短视频",
+        "搭建本地优先的动效视频生产工作流"
+      ],
+      "release": "https://github.com/nexu-io/openmotion/releases/latest",
+      "latest": "https://github.com/nexu-io/openmotion/releases/latest"
+    },
+    {
+      "id": "OSH-000030",
+      "name": "pstack",
+      "category": "ai-agents",
+      "subcategory": "skills-mcp",
+      "types": [
+        "开源项目",
+        "插件"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "Agent 技能",
+        "工程流程",
+        "代码审查",
+        "TDD"
+      ],
+      "registered_at": "2026-12-18T15:50:00+08:00",
+      "status": "待测试",
+      "license": "MIT",
+      "version": "未标注",
+      "description": "面向 Claude、Codex、Pi、Antigravity 等编码代理的严谨工程技能与原则集合，覆盖规划、规格、TDD、审查与交接等工作流。",
+      "repository": "https://github.com/backnotprop/pstack",
+      "document": "projects/ai-agents/skills-mcp/pstack.md",
+      "use_cases": [
+        "为编码代理引入可重复的工程流程与质量门禁",
+        "在规划、测试、代码审查与交接环节使用结构化技能",
+        "把团队工程规范沉淀为跨代理复用的技能库"
+      ]
+    },
+    {
+      "id": "OSH-000031",
+      "name": "Strata",
+      "category": "ai-models",
+      "subcategory": "local-inference",
+      "types": [
+        "开源项目",
+        "桌面软件"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "本地推理",
+        "大模型",
+        "跨平台",
+        "推理引擎"
+      ],
+      "registered_at": "2026-12-18T15:50:00+08:00",
+      "status": "待测试",
+      "license": "MIT",
+      "version": "v0.2.34",
+      "description": "本地大模型推理引擎，提供 Windows / Linux / macOS 一键安装，支持 Intel、AMD、NVIDIA 与 Apple 硬件运行大模型。",
+      "repository": "https://github.com/Niko1221/Strata",
+      "document": "projects/ai-models/local-inference/strata.md",
+      "use_cases": [
+        "在普通消费级电脑上本地运行大模型",
+        "统一 Intel、AMD、NVIDIA、Apple 硬件的本地推理环境",
+        "为本地推理场景提供开箱即用的安装与运行入口"
+      ],
+      "release": "https://github.com/Niko1221/Strata/releases/latest",
+      "latest": "https://github.com/Niko1221/Strata/releases/latest"
+    },
+    {
+      "id": "OSH-000032",
+      "name": "Blender Skills",
+      "category": "ai-agents",
+      "subcategory": "skills-mcp",
+      "types": [
+        "开源项目",
+        "插件"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "Agent 技能",
+        "Blender",
+        "3D 建模",
+        "MCP"
+      ],
+      "registered_at": "2026-12-18T15:50:00+08:00",
+      "status": "待测试",
+      "license": "MIT",
+      "version": "未标注",
+      "description": "包含 94 个 Blender 专项技能的代理工具集，通过 MCP 把 Cursor、Claude Code、Kiro 与 Codex 接入从白模到引擎导出的制作管线。",
+      "repository": "https://github.com/arjun988/blender-skills",
+      "document": "projects/ai-agents/skills-mcp/blender-skills.md",
+      "use_cases": [
+        "让编码代理通过 MCP 操作 Blender 建模与场景制作",
+        "把白模、材质到导出流程拆分为可复用技能",
+        "为 3D 资产制作增加代理协作能力"
+      ]
+    },
+    {
+      "id": "OSH-000033",
+      "name": "MiniMind",
+      "category": "ai-models",
+      "subcategory": "llm",
+      "types": [
+        "开源项目",
+        "知识资源"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "大模型",
+        "从零训练",
+        "LLM",
+        "教学"
+      ],
+      "registered_at": "2026-12-18T15:50:00+08:00",
+      "status": "待测试",
+      "license": "Apache-2.0",
+      "version": "v2",
+      "description": "从零训练小参数大模型的教学与实践项目，主打两小时训练 64M 参数 LLM，并完整开放数据、训练与推理流程。",
+      "repository": "https://github.com/jingyaogong/minimind",
+      "document": "projects/ai-models/llm/minimind.md",
+      "use_cases": [
+        "学习大模型预训练、微调与推理的完整流程",
+        "在低成本硬件上从零训练小型语言模型",
+        "作为 LLM 教学课程与实验项目的实践仓库"
+      ],
+      "release": "https://github.com/jingyaogong/minimind/releases/latest",
+      "latest": "https://github.com/jingyaogong/minimind/releases/latest"
+    },
+    {
+      "id": "OSH-000034",
+      "name": "ARTEX",
+      "category": "ai-agents",
+      "subcategory": "agent-frameworks",
+      "types": [
+        "开源项目",
+        "框架/库"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "AI Agent",
+        "安全测试",
+        "自动化",
+        "渗透测试"
+      ],
+      "registered_at": "2026-12-18T15:50:00+08:00",
+      "status": "待测试",
+      "license": "AGPL-3.0",
+      "version": "v0.7.2",
+      "description": "自主渗透测试 AI 系统，可自托管、模型无关，强调基于证据的发现，是 Autumn-27/ARTEX 的社区延续版本。",
+      "repository": "https://github.com/BaaRai/ARTEX",
+      "document": "projects/ai-agents/agent-frameworks/artex.md",
+      "use_cases": [
+        "在授权范围内开展自动化的安全测试与验证",
+        "以自托管方式接入多种模型执行渗透测试任务",
+        "为安全研究记录可追溯的证据与发现"
+      ],
+      "release": "https://github.com/BaaRai/ARTEX/releases/latest",
+      "latest": "https://github.com/BaaRai/ARTEX/releases/latest"
+    },
+    {
+      "id": "OSH-000035",
+      "name": "Hentai-Park",
+      "category": "system-tools",
+      "subcategory": "utilities",
+      "types": [
+        "开源项目",
+        "桌面软件"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "内容聚合",
+        "跨平台客户端",
+        "搜索",
+        "离线下载"
+      ],
+      "registered_at": "2026-12-18T15:50:00+08:00",
+      "status": "待测试",
+      "license": "AGPL-3.0",
+      "version": "v0.15.6",
+      "description": "跨平台成人内容聚合客户端，支持图集、视频、音声、小说与游戏的聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护。",
+      "repository": "https://github.com/twobirdsfly/Hentai-Park",
+      "document": "projects/system-tools/utilities/hentai-park.md",
+      "use_cases": [
+        "在桌面端聚合浏览与搜索多类型内容资源",
+        "订阅并离线管理内容列表",
+        "在本地客户端中统一管理阅读、播放与下载"
+      ],
+      "release": "https://github.com/twobirdsfly/Hentai-Park/releases/latest",
+      "latest": "https://github.com/twobirdsfly/Hentai-Park/releases/latest"
+    },
+    {
+      "id": "OSH-000036",
+      "name": "Sculta",
+      "category": "graphics-3d",
+      "subcategory": "modeling",
+      "types": [
+        "开源项目",
+        "CLI 工具"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "3D 建模",
+        "Rust",
+        "MCP",
+        "AI Agent"
+      ],
+      "registered_at": "2026-12-18T15:50:00+08:00",
+      "status": "待测试",
+      "license": "GPL-3.0",
+      "version": "v0.4.7",
+      "description": "约 1.2 MB 的纯 Rust 3D 建模引擎，面向 AI 智能体提供 headless Blender 的独立替代方案，支持 B-rep 建模、CLI 与 MCP 服务。",
+      "repository": "https://github.com/wrong-nebula/sculta",
+      "document": "projects/graphics-3d/modeling/sculta.md",
+      "use_cases": [
+        "让 AI 智能体通过 CLI 或 MCP 生成与修改 3D 模型",
+        "在无头环境中执行 B-rep 参数化建模",
+        "为 3D 工作流提供轻量嵌入式建模引擎"
+      ],
+      "release": "https://github.com/wrong-nebula/sculta/releases/latest",
+      "latest": "https://github.com/wrong-nebula/sculta/releases/latest"
+    },
+    {
+      "id": "OSH-000037",
+      "name": "Magnitude",
+      "category": "ai-models",
+      "subcategory": "local-inference",
+      "types": [
+        "开源项目",
+        "CLI 工具"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "本地推理",
+        "大模型",
+        "推理引擎",
+        "跨平台"
+      ],
+      "registered_at": "2026-12-18T15:50:00+08:00",
+      "status": "待测试",
+      "license": "Apache-2.0",
+      "version": "@magnitudedev/cli@0.3.38",
+      "description": "开源推理引擎，将模型分布到 GPU、内存与 SSD 上，让大模型可在普通 Mac 与 PC 上运行，兼容 Apple Silicon、NVIDIA、AMD、Intel 或 CPU。",
+      "repository": "https://github.com/magnitudedev/magnitude",
+      "document": "projects/ai-models/local-inference/magnitude.md",
+      "use_cases": [
+        "在消费级电脑上运行超出显存容量的大模型",
+        "利用 GPU、内存与 SSD 协同扩展本地推理容量",
+        "在多种硬件平台部署本地模型推理"
+      ],
+      "release": "https://github.com/magnitudedev/magnitude/releases/latest",
+      "latest": "https://github.com/magnitudedev/magnitude/releases/latest"
+    },
+    {
+      "id": "OSH-000038",
+      "name": "Context Mode",
+      "category": "ai-agents",
+      "subcategory": "coding-agents",
+      "types": [
+        "开源项目",
+        "插件"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "编码代理",
+        "上下文管理",
+        "插件",
+        "SQLite"
+      ],
+      "registered_at": "2026-12-18T15:50:00+08:00",
+      "status": "待测试",
+      "license": "未知",
+      "version": "v2.2.21",
+      "description": "面向编码代理的本地插件，把工具输出移出上下文窗口，并通过沙箱与 SQLite FTS5 搜索按需取回结果，支持多种编码代理客户端。",
+      "repository": "https://github.com/mksglu/context-mode",
+      "document": "projects/ai-agents/coding-agents/context-mode.md",
+      "use_cases": [
+        "减少编码代理处理大量工具输出时的上下文占用",
+        "在本地沙箱中索引并按需检索工具输出",
+        "为多种编码代理统一提供上下文压缩能力"
+      ],
+      "release": "https://github.com/mksglu/context-mode/releases/latest",
+      "latest": "https://github.com/mksglu/context-mode/releases/latest"
+    },
+    {
+      "id": "OSH-000039",
+      "name": "Taste Skill",
+      "category": "frontend-design",
+      "subcategory": "design-systems",
+      "types": [
+        "开源项目",
+        "插件"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "Agent 技能",
+        "前端设计",
+        "设计审查",
+        "AI 编程"
+      ],
+      "registered_at": "2026-12-18T15:50:00+08:00",
+      "status": "待测试",
+      "license": "MIT",
+      "version": "v2.6.0",
+      "description": "为编码代理提供审美与设计判断的 Agent Skill，涵盖艺术指导、参考图分析与浏览器视觉检查，帮助生成更具一致性的界面。",
+      "repository": "https://github.com/Leonxlnx/taste-skill",
+      "document": "projects/frontend-design/design-systems/taste-skill.md",
+      "use_cases": [
+        "在编码代理实现界面前先确定视觉方向与设计约束",
+        "用参考图和浏览器检查发现界面问题",
+        "为 AI 生成的前端页面补充审美与细节标准"
+      ],
+      "release": "https://github.com/Leonxlnx/taste-skill/releases/latest",
+      "latest": "https://github.com/Leonxlnx/taste-skill/releases/latest"
     }
   ]
 }
