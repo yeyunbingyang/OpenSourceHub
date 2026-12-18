@@ -71,4 +71,4 @@ python scripts/build.py
 
 用户在浏览器 GPT 会话中调研开源项目，依 `AGENTS.md` 完成查重、分类和批准后登记到 GitHub 仓库。热门项目可通过唯一维护提示词更新指定榜单，或将核实后的中文介绍写入 `intelligence/research.json` 对应项目；现有归档脚本管理快照和历史。卡片直接展示研究概述，详情按需展开，历史报告沿用相同卡片。
 
-`prompts/prompts.json` 保存唯一一条「更新 GitHub 热门项目」提示词。在有 GitHub 写入能力的网页端会话中复制使用。说明数据与生成的离线页面必须通过 `python -B scripts/build.py` 和 `python -B scripts/build.py --check`。远端写入、合并和发布状态按实际结果记录。
+`prompts/prompts.json` 保存唯一一条「更新 GitHub 热门项目」提示词，默认采集全部五榜，明确列出 GitHub Trending 三个周期页面及 GitHub Search API 新项目榜、Stars Top100 的查询地址和规则，补齐研究概述并提交。在有 GitHub 写入能力的网页端会话中复制使用。说明数据与生成的离线页面必须通过 `python -B scripts/build.py` 和 `python -B scripts/build.py --check`。远端写入、合并和发布状态按实际结果记录。
