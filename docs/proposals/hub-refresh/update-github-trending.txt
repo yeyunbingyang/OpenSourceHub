@@ -16,15 +16,15 @@
    https://github.com/trending?since=monthly
    获取源站当前可见的全部项目和本月 Stars 增量，保留原始顺序。
 
-4. GitHub 新项目榜 Top 100（new-repositories）
-   https://api.github.com/search/repositories?q=created%3A%3E%3D{START_DATE}+stars%3A%3E%3D1+fork%3Afalse+is%3Apublic&sort=stars&order=desc&per_page=100&page=1
-   将 {START_DATE} 替换为北京时间（UTC+8）当天减去6天的日期（YYYY-MM-DD）。查询最近7个自然日创建、Stars 不少于1的公开非 Fork 仓库，按 Stars 降序取前100项。查询表达式：created:>={START_DATE} stars:>=1 fork:false is:public。
+4. GitHub 新项目榜 Top 50（new-repositories）
+   https://api.github.com/search/repositories?q=created%3A%3E%3D{START_DATE}+stars%3A%3E%3D1+fork%3Afalse+is%3Apublic&sort=stars&order=desc&per_page=50&page=1
+   将 {START_DATE} 替换为北京时间（UTC+8）当天减去6天的日期（YYYY-MM-DD）。查询最近7个自然日创建、Stars 不少于1的公开非 Fork 仓库，按 Stars 降序取前50项。查询表达式：created:>={START_DATE} stars:>=1 fork:false is:public。
 
 5. GitHub Stars 总榜 Top 100（stars-top100）
    https://api.github.com/search/repositories?q=stars%3A%3E%3D100+fork%3Afalse+is%3Apublic&sort=stars&order=desc&per_page=100&page=1
    查询 Stars 不少于100的公开非 Fork 仓库，按 Stars 降序取前100项。查询表达式：stars:>=100 fork:false is:public。该榜单是 GitHub Search API 的查询范围，不是无边界的全站排名。
 
-逐榜记录来源地址、采集时间、榜单周期、上游原始排名、仓库全名、仓库链接、实际查到的 Stars、Forks、编程语言、许可证及周期增量等字段。缺失值按现有格式记录，搜索结果不足100项时保留实际项目数。榜单加载失败或结果不完整时标记实际状态，保留最近可用快照；不把空结果、不完整结果或旧快照冒充本次完整更新。
+逐榜记录来源地址、采集时间、榜单周期、上游原始排名、仓库全名、仓库链接、实际查到的 Stars、Forks、编程语言、许可证及周期增量等字段。缺失值按现有格式记录，搜索结果不足该榜单上限（新项目50、Stars总榜100）时保留实际项目数。榜单加载失败或结果不完整时标记实际状态，保留最近可用快照；不把空结果、不完整结果或旧快照冒充本次完整更新。
 
 二、补齐缺失的中文项目说明
 

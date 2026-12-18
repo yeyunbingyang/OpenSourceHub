@@ -19,9 +19,17 @@ const path=require('node:path'),fs=require('node:fs'),assert=require('node:asser
  for(const [key,source,title] of boards){
    await page.locator('.rail-btn[data-rtab="'+key+'"]').click();
    await page.getByRole('heading',{name:title,exact:true,level:2}).waitFor();
-   const expected=data.latest.sources[source].snapshot.items.length;
+   const allItems=data.latest.sources[source].snapshot.items;
+   const items=key==='new'?allItems.slice(0,50):allItems;
+   const expected=items.length;
    assert.equal(await page.locator('.b-card').count(),expected,'board card count '+key);
-   const items=data.latest.sources[source].snapshot.items;
+   assert.equal(Number(await page.locator('.rail-btn[data-rtab="'+key+'"] .cnt').innerText()),expected,'board sidebar count '+key);
+   if(key==='new'&&allItems.length>50){
+     const excluded=allItems[50].repository;
+     await page.locator('#report-q').fill(excluded);
+     assert.equal(await page.locator('.b-card h3 a').filter({hasText:excluded}).count(),0,'excluded rank must stay excluded under search');
+     await page.locator('#report-reset').click();
+   }
    for(const [index,item] of items.entries()){
      const card=page.locator('.b-card').nth(index);
      if(item.analysis?.overview){

@@ -178,9 +178,16 @@ const rCandidate=p=>I.inbox_map[p.repository.toLowerCase()];
 const rCategory=p=>rRegistered(p)?.category||'待分类';
 const rSource=()=>I.latest?.sources?.[rboards[rtab]];
 const rBoard=()=>rSource()?.snapshot;
+// 先按采集口径取榜单范围，再搜索或排序，旧快照不会扩大当前榜单。
+const rBoardLimit=key=>I.source_config.find(source=>source.id===rboards[key])?.limit;
+function rBoardItems(key){
+ const items=I.latest?.sources?.[rboards[key]]?.snapshot?.items||[];
+ const limit=rBoardLimit(key);
+ return Number.isInteger(limit)&&limit>=0?items.slice(0,limit):items;
+}
 const rBoardTitle=()=>({daily:'GitHub 日榜',weekly:'GitHub 周榜',monthly:'GitHub 月榜',new:'GitHub 新项目',stars:'GitHub Stars 总榜'}[rtab]||rtabs.find(t=>t[0]===rtab)?.[1]||'');
 const rMatch=v=>String(v??'').toLowerCase().includes(rq.trim().toLowerCase());
-function rProjects(){let rows=(rBoard()?.items||[]).filter(p=>(!rcat||rCategory(p)===rcat)&&rMatch([p.repository,p.description,p.analysis?.overview,rRegistered(p)?.desc,p.language,...(p.topics||[])].join(' ')));if(rsort==='stars')rows.sort((a,b)=>(b.stars??-1)-(a.stars??-1));if(rsort==='name')rows.sort((a,b)=>a.repository.localeCompare(b.repository));return rows}
+function rProjects(){let rows=rBoardItems(rtab).filter(p=>(!rcat||rCategory(p)===rcat)&&rMatch([p.repository,p.description,p.analysis?.overview,rRegistered(p)?.desc,p.language,...(p.topics||[])].join(' ')));if(rsort==='stars')rows.sort((a,b)=>(b.stars??-1)-(a.stars??-1));if(rsort==='name')rows.sort((a,b)=>a.repository.localeCompare(b.repository));return rows}
 function rAnalysis(p){const a=p.analysis||{},fields=[['overview','项目定位与背景'],['problem','核心问题'],['core_features','核心功能'],['working_principle','工作原理'],['technology','技术栈'],['use_cases','应用场景'],['getting_started','安装与上手'],['limitations','局限与风险'],['maintenance','维护状态'],['audience','适用人群'],['evaluation','综合评价']];const rows=fields.map(([k,n])=>{const v=a[k];return v?'<section class="report-analysis-section"><h4>'+n+'</h4><p>'+E(Array.isArray(v)?v.join('；'):v)+'</p></section>':''}).filter(Boolean);const evidence=(p.analysis_evidence||[]).map(x=>'<a href="'+E(x.url)+'" target="_blank" rel="noopener">'+E(x.title||'官方来源')+' ↗</a>').join('');return rows.length?'<details class="report-analysis"><summary><strong>GPT 项目研究报告</strong><span> '+rows.length+' 个研究维度 · 基于官方 README</span><i>展开研究</i></summary><div class="report-analysis-body">'+rows.join('')+(evidence?'<div class="report-analysis-evidence"><b>资料依据</b>'+evidence+'</div>':'')+'</div></details>':''}
 function rEntry(p){
  const reg=rRegistered(p),c=rCandidate(p),label=reg?'已收录':c?({pending:'待审核',approved:'已批准',rejected:'已拒绝'}[c.status]||'待审核'):'待收录';
@@ -196,7 +203,7 @@ function rEntry(p){
   +'</div></div></article>'}
 const rRows=rows=>rows.length?rows.map(rEntry).join(''):rEmpty('暂无匹配项目','尚未取得可用快照，或请调整筛选条件。');
 function rRail(){
- const rows=rtabs.filter(([k])=>k!=='archive').map(([k,n])=>{const cnt=((I.latest?.sources?.[rboards[k]]?.snapshot?.items)||[]).length;return '<button class="rail-btn" type="button" data-rtab="'+k+'" aria-pressed="'+(rtab===k)+'"><span>'+n+'</span><span class="cnt">'+cnt+'</span></button>'}).join('');
+ const rows=rtabs.filter(([k])=>k!=='archive').map(([k,n])=>{const cnt=rBoardItems(k).length;return '<button class="rail-btn" type="button" data-rtab="'+k+'" aria-pressed="'+(rtab===k)+'"><span>'+n+'</span><span class="cnt">'+cnt+'</span></button>'}).join('');
  const recent=I.reports.slice(0,3).map(r=>'<a class="rail-report" href="'+rDoc(r)+'"><b>'+E(r.title)+'</b><small>'+E(r.state_label)+'</small></a>').join('');
  return '<aside class="rail" aria-label="榜单导航"><span class="rail-label">榜单</span>'+rows+'<div class="rail-divider"></div><span class="rail-label">历史报告</span>'+recent+'<button class="rail-btn" type="button" data-rtab="archive" aria-pressed="'+(rtab==='archive')+'"><span>全部历史</span><span class="cnt">'+I.reports.length+'</span></button></aside>'}
 function rArchiveRows(){const rows=I.reports.filter(r=>!rap||r.period===rap);return rows.length?'<div class="report-archive">'+rows.map(r=>'<article class="archive-card"><span class="report-pill">'+E(rnames[r.period])+'</span><h3><a href="'+rDoc(r)+'">'+E(r.title)+'</a></h3><p>'+E(r.state_label)+' · '+r.observed_days+'/'+r.expected_days+' 采集日</p><span class="sub">'+(I.details[r.report_id]?'<a class="report-link" href="'+rDoc(r)+'">离线阅读 →</a>':ext(rMd(r),'在线历史原文 →','report-link'))+'</span></article>').join('')+'</div>':rEmpty('暂无报告档案','真实采集后生成；不创建虚构报告。')}
@@ -209,7 +216,7 @@ function rContent(){
  search.hidden=false;
  const b=rBoard(),a=rSource()?.latest_attempt,rows=rProjects(),url=b?.source_url||'';
  top.innerHTML='<h2>'+E(rBoardTitle())+'</h2><span class="sub">上游原始排名'+(url?' · <a href="'+E(url)+'" target="_blank" rel="noopener noreferrer">'+E(url.replace(/^https?:\/\//,''))+' ↗</a>':'')+' · '+(b?.collected_at?'快照 '+E(b.collected_at):'暂无真实采集')+(a&&a.status!=='success'?' · 最近尝试 '+E(a.status)+'（保留可用旧快照）':'')+'</span>';
- note.textContent=rtab==='stars'?'公开非 Fork、Stars≥100 的 Search API Top 100，非全站完整排行。':rtab==='new'?'最近七个自然日创建的公开仓库。':'滚动周期榜，增量不跨批次累加。';
+ note.textContent=rtab==='stars'?'公开非 Fork、Stars≥100 的 Search API Top 100，非全站完整排行。':rtab==='new'?'最近七个自然日创建的公开非 Fork 仓库，按 Stars 降序取前 '+rBoardLimit('new')+' 项。':'滚动周期榜，增量不跨批次累加。';
  count.textContent='匹配 '+rows.length+' 个公开项目 · 未审核不进入正式库';
  host.innerHTML=rRows(rows)}
 function reportDetail(id){const meta=I.reports.find(x=>x.report_id===id),r=I.details[id];if(!meta){app.innerHTML='<div class="wrap empty"><a href="#reports">返回 GitHub 热门项目</a> · 报告不存在</div>';return}if(!r){app.innerHTML='<div class="wrap report-wrap"><h1>'+E(meta.title)+'</h1><p>较早历史报告未内嵌，需联网查看原文。</p>'+ext(rMd(meta),'查看完整 Markdown','primary')+' <a href="#reports">返回</a></div>';return}

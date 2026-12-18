@@ -17,7 +17,7 @@ OpenSourceHub 是个人开源项目和软件资源库。用户在网页端 GPT �
 ## GitHub 热门项目
 
 - 计划由用户在网页端 GPT 会话中主动触发采集和更新。会话读取仓库既有榜单结构和归档口径，采集指定榜单的公开数据，补单条或更新选定批次，并通过已授权的 GitHub 写入能力将结果写入同一仓库。
-- 保留日榜、周榜、月榜、新项目榜、Stars 总榜和历史报告。记录来源、采集时间和榜单口径。历史快照保留，缺失的数据如实标记。热门项目更新与正式收录沿用各自的数据流程。
+- 保留日榜、周榜、月榜、新项目榜 Top 50、Stars 总榜 Top 100 和历史报告。当前新项目榜仅展示上游前 50 项（先截取再筛选与排序），后续采集上限为 50。已有 100 项采集证据及研究说明继续保留。记录来源、采集时间和榜单口径。历史快照保留，缺失的数据如实标记。热门项目更新与正式收录沿用各自的数据流程。
 - 每个热门项目卡片直接显示中文项目说明，至少回答「这是什么」「有什么用」。深入研究、技术细节及详细出处可继续展开。基本说明在首次打开榜单时可见，无需先点开折叠区。
 
 ## 提示词入口
@@ -45,15 +45,15 @@ OpenSourceHub 是个人开源项目和软件资源库。用户在网页端 GPT �
    https://github.com/trending?since=monthly
    获取源站当前可见的全部项目和本月 Stars 增量，保留原始顺序。
 
-4. GitHub 新项目榜 Top 100（new-repositories）
-   https://api.github.com/search/repositories?q=created%3A%3E%3D{START_DATE}+stars%3A%3E%3D1+fork%3Afalse+is%3Apublic&sort=stars&order=desc&per_page=100&page=1
-   将 {START_DATE} 替换为北京时间（UTC+8）当天减去6天的日期（YYYY-MM-DD）。查询最近7个自然日创建、Stars 不少于1的公开非 Fork 仓库，按 Stars 降序取前100项。查询表达式：created:>={START_DATE} stars:>=1 fork:false is:public。
+4. GitHub 新项目榜 Top 50（new-repositories）
+   https://api.github.com/search/repositories?q=created%3A%3E%3D{START_DATE}+stars%3A%3E%3D1+fork%3Afalse+is%3Apublic&sort=stars&order=desc&per_page=50&page=1
+   将 {START_DATE} 替换为北京时间（UTC+8）当天减去6天的日期（YYYY-MM-DD）。查询最近7个自然日创建、Stars 不少于1的公开非 Fork 仓库，按 Stars 降序取前50项。查询表达式：created:>={START_DATE} stars:>=1 fork:false is:public。
 
 5. GitHub Stars 总榜 Top 100（stars-top100）
    https://api.github.com/search/repositories?q=stars%3A%3E%3D100+fork%3Afalse+is%3Apublic&sort=stars&order=desc&per_page=100&page=1
    查询 Stars 不少于100的公开非 Fork 仓库，按 Stars 降序取前100项。查询表达式：stars:>=100 fork:false is:public。该榜单是 GitHub Search API 的查询范围，不是无边界的全站排名。
 
-逐榜记录来源地址、采集时间、榜单周期、上游原始排名、仓库全名、仓库链接、实际查到的 Stars、Forks、编程语言、许可证及周期增量等字段。缺失值按现有格式记录，搜索结果不足100项时保留实际项目数。榜单加载失败或结果不完整时标记实际状态，保留最近可用快照；不把空结果、不完整结果或旧快照冒充本次完整更新。
+逐榜记录来源地址、采集时间、榜单周期、上游原始排名、仓库全名、仓库链接、实际查到的 Stars、Forks、编程语言、许可证及周期增量等字段。缺失值按现有格式记录，搜索结果不足该榜单上限（新项目50、Stars总榜100）时保留实际项目数。榜单加载失败或结果不完整时标记实际状态，保留最近可用快照；不把空结果、不完整结果或旧快照冒充本次完整更新。
 
 二、补齐缺失的中文项目说明
 
