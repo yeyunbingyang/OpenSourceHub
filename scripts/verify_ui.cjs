@@ -56,6 +56,14 @@ const path=require('node:path'),fs=require('node:fs'),assert=require('node:asser
    }
    if(hash==='rules'){await frame.getByRole('button',{name:'登记模板'}).click();await frame.locator('#rulebody').getByRole('heading',{name:'资源名称',exact:true}).waitFor()}
  }
+ await page.goto(root+'#prompts');
+ await page.getByRole('heading',{name:'提示词库',exact:true}).waitFor();
+ assert.equal(await page.locator('.prompt-card').count(),JSON.parse(fs.readFileSync('prompts/prompts.json','utf8')).prompts.length);
+ await page.locator('[data-copy-prompt]').first().click();
+ await page.getByRole('status').filter({hasText:'已复制'}).waitFor();
+ await page.locator('#prompt-q').fill('分类图谱');
+ assert.equal(await page.locator('.prompt-card').count(),1);
+ await page.screenshot({path:'verification/prompts.png',fullPage:true});
  await page.setViewportSize({width:390,height:844});await page.goto(root+'#home');
  await page.getByRole('heading',{name:'探索开源世界'}).waitFor();
  await overflow();
