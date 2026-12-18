@@ -1,6 +1,6 @@
 # pixel-water-and-25d-layers｜像素水面与 2.5D 可玩场景图层
 
-- 编号：OSH-000039
+- 编号：OSH-000042
 - 登记时间：2026-12-19T00:00:00+08:00
 - 一级分类 / 二级分类：游戏开发 / pixel-art
 - 资源类型：开源项目、插件、框架/库
@@ -64,9 +64,9 @@
 
 ## 相关项目及官方来源
 
-- 角色制作：[OSH-000037 nb3-pixel-character-craft](nb3-pixel-character-craft.md)
-- 场景制作：[OSH-000038 nb3-pixel-scene-craft](nb3-pixel-scene-craft.md)
-- Godot 运行目标：[OSH-000041 Godot](../../engines/godot.md)
-- Three.js / Web 3D：[OSH-000040 Three.js](../../../../graphics-3d/threejs/threejs.md)
-- 专题总览：[OSH-000042 Pixel Game Craft](pixel-game-craft-ecosystem.md)
+- 角色制作：[OSH-000040 nb3-pixel-character-craft](nb3-pixel-character-craft.md)
+- 场景制作：[OSH-000041 nb3-pixel-scene-craft](nb3-pixel-scene-craft.md)
+- Godot 运行目标：[OSH-000044 Godot](../../engines/godot.md)
+- Three.js / Web 3D：[OSH-000043 Three.js](../../../../graphics-3d/threejs/threejs.md)
+- 专题总览：[OSH-000045 Pixel Game Craft](pixel-game-craft-ecosystem.md)
 - 上游许可证：https://github.com/cayden970207/pixel-water-and-25d-layers/blob/main/LICENSE
