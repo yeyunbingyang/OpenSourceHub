@@ -57,6 +57,74 @@
       "metrics_state": "ok",
       "metrics_checked_at": "2026-12-18T00:36:44+08:00",
       "metrics_attempted_at": "2026-12-18T00:36:44+08:00"
+    },
+    {
+      "id": "OSH-000003",
+      "repository": "https://github.com/Ray-lea/Argus",
+      "registered_version": "v0.9.1",
+      "state": "same",
+      "latest_version": "v0.9.1",
+      "published_at": "2026-12-17T20:01:33Z",
+      "release": "https://github.com/Ray-lea/Argus/releases/tag/v0.9.1",
+      "assets": [
+        {
+          "name": "Argus_0.9.1_x64-setup.exe",
+          "url": "https://github.com/Ray-lea/Argus/releases/download/v0.9.1/Argus_0.9.1_x64-setup.exe",
+          "size_bytes": 15117731,
+          "sha256": "8c77e69b1467583408d2921f0a025a4cd51c494456d05f90190c26233b3af918"
+        },
+        {
+          "name": "Argus_0.9.1_x64.exe",
+          "url": "https://github.com/Ray-lea/Argus/releases/download/v0.9.1/Argus_0.9.1_x64.exe",
+          "size_bytes": 60072448,
+          "sha256": "5a31d747612d70aaa94b4ea3822defb1ca948f0c1aa236446dc56589cd53d541"
+        },
+        {
+          "name": "Argus_0.9.1_arm64-setup.exe",
+          "url": "https://github.com/Ray-lea/Argus/releases/download/v0.9.1/Argus_0.9.1_arm64-setup.exe",
+          "size_bytes": 12971257,
+          "sha256": "484ab42f009af91e832ea0d91dd8c7fed69af8c88fb832115d1f0fcbe7350423"
+        },
+        {
+          "name": "Argus_0.9.1_arm64.exe",
+          "url": "https://github.com/Ray-lea/Argus/releases/download/v0.9.1/Argus_0.9.1_arm64.exe",
+          "size_bytes": 54334976,
+          "sha256": "ccbdd00e3eb15de7643af1c1be4555e1bb2d155b7f01a16e1f401d69706cb77d"
+        }
+      ],
+      "error": null,
+      "stars": 24681,
+      "forks": 838,
+      "pushed_at": "2026-12-18T03:42:15Z",
+      "archived": false,
+      "metrics_state": "ok",
+      "metrics_checked_at": "2026-12-18T11:45:42+08:00",
+      "metrics_attempted_at": "2026-12-18T11:45:42+08:00"
+    },
+    {
+      "id": "OSH-000004",
+      "repository": "https://github.com/h4ckf0r0day/obscura",
+      "registered_version": "v0.2.9",
+      "state": "same",
+      "latest_version": "v0.2.9",
+      "published_at": "2026-12-10T13:15:33Z",
+      "release": "https://github.com/h4ckf0r0day/obscura/releases/tag/v0.2.9",
+      "assets": [
+        {
+          "name": "obscura-x86_64-windows.zip",
+          "url": "https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.9/obscura-x86_64-windows.zip",
+          "size_bytes": 72908826,
+          "sha256": "3f0b770e5eee4aa2f3de8c0fff871cab47f5ec3c315312f7659b420acc9554e9"
+        }
+      ],
+      "error": null,
+      "stars": 41714,
+      "forks": 3393,
+      "pushed_at": "2026-12-17T01:46:59Z",
+      "archived": false,
+      "metrics_state": "ok",
+      "metrics_checked_at": "2026-12-18T11:45:42+08:00",
+      "metrics_attempted_at": "2026-12-18T11:45:42+08:00"
     }
   ]
 }

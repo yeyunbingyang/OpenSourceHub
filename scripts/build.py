@@ -118,7 +118,9 @@ def readme_catalog(data):
     lines=["<!-- catalog:begin -->","| 名称 | 项目说明 | 使用场景 | 功能分类 | 资源类型 | 登记日期 | 下载 |","| --- | --- | --- | --- | --- | --- | --- |"]
     cats={c["id"]:c["name"] for c in data["categories"]}
     for p in data["resources"]:
-        download=f"[安装包 {cell(p['version'])}]({p['download']})" if p.get("download") else "—"
+        primary=next((d for d in p.get("downloads",[]) if d.get("primary")), {})
+        label={"portable":"免安装包","archive":"压缩包"}.get(primary.get("kind"),"安装包")
+        download=f"[{label} {cell(p['version'])}]({p['download']})" if p.get("download") else "—"
         values=[f"[{cell(p['name'])}]({p['document']})",cell(p["description"]),cell("；".join(p["use_cases"])),cell(cats[p["category"]]+" / "+p["subcategory"]),cell("、".join(p["types"])),p["registered_at"][:10],download]
         lines.append("| "+" | ".join(values)+" |")
     return "\n".join(lines+["<!-- catalog:end -->"])
