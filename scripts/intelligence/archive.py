@@ -104,7 +104,7 @@ def select_snapshots(runs,cutoff):
 def project_rows(snapshots,period,limit):
     src="trending-"+period
     s=next((s for s in snapshots if s["source_id"]==src and s["status"] in ("success","partial")),None)
-    return s["items"][:limit] if s else []
+    return s["items"] if s else []
 
 def mdtext(v):
     # 外部标题及描述作为普通文字，不插入外部 Markdown/HTML 指令。
@@ -118,6 +118,19 @@ def markdown_report(r):
            "以下为覆盖区间内最近可用的上游滚动周期榜单，不是自然周期内累计 Stars 增量。",""]
     for p in r["projects"]:
         lines.append(f"- {mdtext(p['repository'])} — 排名 {p.get('rank','未知')}，Stars {mdtext(p.get('stars'))}，周期增量 {mdtext(p.get('stars_delta'))}；{mdtext(p.get('description'))}。来源：{p['url']}")
+        analysis=p.get("analysis") or {}
+        if isinstance(analysis,dict):
+            for field,label in (("overview","项目定位"),("problem","解决的问题"),("core_features","核心功能"),("technology","主要技术"),("use_cases","使用场景"),("getting_started","快速开始"),("maintenance","维护状态"),("audience","适用人群")):
+                value=analysis.get(field)
+                if isinstance(value,list):
+                    value="；".join(str(x) for x in value)
+                if value:
+                    lines.append(f"  - {label}：{mdtext(value)}")
+            refs=analysis.get("evidence") or []
+            if isinstance(refs,list):
+                for ref in refs[:8]:
+                    if isinstance(ref,dict) and ref.get("url"):
+                        lines.append(f"  - 依据：{mdtext(ref.get('title') or '官方资料')} {mdtext(ref['url'])}")
     if not r["projects"]:
         lines.append("暂无可用榜单。")
     lines+=["","## 媒体与社区资讯",""]
