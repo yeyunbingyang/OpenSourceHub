@@ -6,7 +6,7 @@
 
 [进入在线页面](https://yeyunbingyang.github.io/OpenSourceHub/) · [Pages 部署记录](https://github.com/yeyunbingyang/OpenSourceHub/actions/workflows/pages.yml)
 
-> 数据源：每项资源一份 Markdown 档案 + `registry.json` 结构化索引；`index.html` 由构建脚本生成，可离线直接打开，不依赖服务器或第三方 CDN。当前共登记 **36** 个项目，覆盖 **12** 个功能分类。
+> 数据源：每项资源一份 Markdown 档案 + `registry.json` 结构化索引；`index.html` 由构建脚本生成，可离线直接打开，不依赖服务器或第三方 CDN。当前共登记 **42** 个项目，覆盖 **12** 个功能分类。
 
 ## 界面与功能
 
@@ -22,6 +22,7 @@
 - [在线资源中心（GitHub Pages）](https://yeyunbingyang.github.io/OpenSourceHub/)
 - [HTML 可视化资源库](index.html)
 - [项目与软件分类规范](categories/README.md)
+- [Pixel Game Craft 像素游戏制作专题](projects/game-development/pixel-art/pixel-game-craft-ecosystem.md)
 - [统一注册索引](registry.json)
 - [新增资源模板](templates/resource.md)
 - [Agent 维护入口](AGENTS.md)
