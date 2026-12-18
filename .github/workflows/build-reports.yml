@@ -7,6 +7,7 @@ on:
       - 'intelligence/**'
       - 'templates/index.html'
       - 'scripts/build.py'
+      - '.github/workflows/build-reports.yml'
   workflow_dispatch:
 permissions:
   contents: write
