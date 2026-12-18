@@ -65,7 +65,7 @@
 
 - 角色制作：[OSH-000040 nb3-pixel-character-craft](nb3-pixel-character-craft.md)
 - 水面与 2.5D：[OSH-000042 pixel-water-and-25d-layers](pixel-water-and-25d-layers.md)
-- Three.js 灰模与渲染：[OSH-000043 Three.js](../../../../graphics-3d/threejs/threejs.md)
+- Three.js 灰模与渲染：[OSH-000043 Three.js](../../graphics-3d/threejs/threejs.md)
 - Godot 运行目标：[OSH-000044 Godot](../../engines/godot.md)
 - 专题总览：[OSH-000045 Pixel Game Craft](pixel-game-craft-ecosystem.md)
 - 上游许可证：https://github.com/cayden970207/nb3-pixel-scene-craft/blob/main/LICENSE
