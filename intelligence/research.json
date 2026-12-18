@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T06:50:00+00:00",
-  "generated_by": "GPT analysis based on current official GitHub repository README pages collected in this session",
-  "source_method": "GitHub Trending daily/weekly/monthly pages scraped live; unique repositories' GitHub pages and README content collected; facts should be checked against linked upstream documentation.",
-  "project_count": 37,
+  "generated_at": "2026-12-18T12:55:27+00:00",
+  "generated_by": "GPT research based on live official GitHub repository descriptions, README content and repository file listings",
+  "source_method": "Five GitHub boards collected live using the configured official endpoints; new Chinese overviews grounded in public repository metadata and verified README or official repository file listings. Existing research entries preserved.",
+  "project_count": 241,
   "projects": {
     "openai/plugins": {
       "overview": "OpenAI 发布的 Codex 插件示例集合，展示如何把技能、MCP、Agent、命令、Hooks 与资源文件组织成可安装的插件包。",
@@ -628,6 +628,1842 @@
       "maintenance": "关注工具契约、FFmpeg 版本兼容、MCP 客户端支持和安全文档。",
       "audience": "视频创作者、开发者和希望将本地媒体处理接入 Agent 的用户。",
       "evaluation": "本地化和结构化工具接口是主要优势；正式使用前重点审查文件权限、输出质量和 FFmpeg 依赖。"
+    },
+    "Leonxlnx/cinetic": {
+      "overview": "面向编码智能体的代码式动态设计与宣传片制作工具，适合通过代码组织镜头、动画和产品发布视频。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/Leonxlnx/cinetic/HEAD/README.md"
+        }
+      ]
+    },
+    "php/php-src": {
+      "overview": "PHP 语言解释器的官方源码，包含运行时及语言实现，适合研究 PHP 执行机制、构建和开发语言扩展。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/php/php-src/HEAD/README.md"
+        }
+      ]
+    },
+    "unitycatalog/unitycatalog": {
+      "overview": "面向数据与 AI 的开放多模态数据目录，集中管理和发现不同类型的数据及模型资产，适合统一数据治理。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/unitycatalog/unitycatalog/HEAD/README.md"
+        }
+      ]
+    },
+    "fastrepl/anarlog": {
+      "overview": "本地优先的 AI 会议笔记应用，将笔记保存在本机 SQLite 并支持自带模型密钥，适合整理私密会议记录。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://github.com/fastrepl/anarlog/blob/main/README.md"
+        }
+      ]
+    },
+    "vllm-project/vllm-ascend": {
+      "overview": "vLLM 在华为昇腾硬件上的社区维护插件，适合在兼容的昇腾环境部署和运行大语言模型推理服务。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/vllm-project/vllm-ascend/HEAD/README.md"
+        }
+      ]
+    },
+    "NVIDIA/physicsnemo": {
+      "overview": "用于研究、训练及部署物理 AI 模型的开源框架，适合科研和工程中的物理建模与模拟学习。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/NVIDIA/physicsnemo/HEAD/README.md"
+        }
+      ]
+    },
+    "Ray-lea/Argus": {
+      "overview": "使用 Rust 和 GPUI 构建的 Windows 任务管理器，适合查看本机进程和系统运行状态。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/Ray-lea/Argus/HEAD/README.md"
+        }
+      ]
+    },
+    "zed-industries/gpui": {
+      "overview": "基于 GPU 加速的 Rust 界面框架，结合即时模式与保留模式，适合开发高响应的原生桌面界面。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/zed-industries/gpui/HEAD/README.md"
+        }
+      ]
+    },
+    "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
+      "overview": "《流放之路2》的社区角色构筑规划工具，适合配置装备、技能及分析角色构筑属性。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/HEAD/README.md"
+        }
+      ]
+    },
+    "shiyu-coder/Kronos": {
+      "overview": "面向金融市场序列的基础模型，适合开展市场时序表示和预测方法研究。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/shiyu-coder/Kronos/HEAD/README.md"
+        }
+      ]
+    },
+    "MengTo/Skills": {
+      "overview": "提供面向设计师与开发者的编码智能体技能集合，适合在 Codex、Claude、Cursor 等工具中复用设计和开发流程。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/MengTo/Skills/HEAD/README.md"
+        }
+      ]
+    },
+    "codecrafters-io/build-your-own-x": {
+      "overview": "以从零重建常见技术为学习路径的教程索引，适合通过亲手实现工具和系统来理解编程原理。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/codecrafters-io/build-your-own-x/HEAD/README.md"
+        }
+      ]
+    },
+    "sindresorhus/awesome": {
+      "overview": "汇集不同技术与兴趣主题的精选资源清单入口，适合按主题发现专题 Awesome 列表。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/sindresorhus/awesome/HEAD/readme.md"
+        }
+      ]
+    },
+    "public-apis/public-apis": {
+      "overview": "按用途整理公开免费 API 的资源目录，适合为原型或应用寻找可用的外部数据接口。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/public-apis/public-apis/HEAD/README.md"
+        }
+      ]
+    },
+    "morluto/rea": {
+      "overview": "面向软件逆向工程的工具集，涉及应用行为与二进制分析，适合在授权环境中理解已有软件实现。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/morluto/rea/HEAD/README.md"
+        }
+      ]
+    },
+    "freeCodeCamp/freeCodeCamp": {
+      "overview": "freeCodeCamp 开源平台及课程代码，提供数学、程序设计和计算机科学学习内容，适合自主学习和实践。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/freeCodeCamp/freeCodeCamp/HEAD/README.md"
+        }
+      ]
+    },
+    "EbookFoundation/free-programming-books": {
+      "overview": "按语言和主题维护可免费阅读的编程书籍索引，适合查找编程及计算机科学教材。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/EbookFoundation/free-programming-books/HEAD/README.md"
+        }
+      ]
+    },
+    "openclaw/openclaw": {
+      "overview": "跨系统 AI 助手框架，面向实际任务执行与个人工作流，适合通过智能体协助处理日常事务。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/openclaw/openclaw/HEAD/README.md"
+        }
+      ]
+    },
+    "donnemartin/system-design-primer": {
+      "overview": "大规模系统设计的学习与面试资料库，包含架构知识和记忆卡片，适合复习分布式系统设计。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/donnemartin/system-design-primer/HEAD/README.md"
+        }
+      ]
+    },
+    "nilbuild/developer-roadmap": {
+      "overview": "交互式开发者学习路线图及指南，适合根据职业方向规划技术学习内容。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/nilbuild/developer-roadmap/HEAD/readme.md"
+        }
+      ]
+    },
+    "jwasham/coding-interview-university": {
+      "overview": "面向软件工程师的完整计算机科学自学计划，适合安排基础知识复习和技术面试准备。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/jwasham/coding-interview-university/HEAD/README.md"
+        }
+      ]
+    },
+    "awesome-selfhosted/awesome-selfhosted": {
+      "overview": "可在自有服务器运行的自由软件服务及 Web 应用目录，适合筛选自托管工具。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/awesome-selfhosted/awesome-selfhosted/HEAD/README.md"
+        }
+      ]
+    },
+    "vinta/awesome-python": {
+      "overview": "按用途分类整理 Python 库和框架的精选清单，适合为 Python 项目查找合适的依赖。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/vinta/awesome-python/HEAD/README.md"
+        }
+      ]
+    },
+    "affaan-m/ECC": {
+      "overview": "面向编码智能体的性能与工作流优化集合，包含技能、记忆和安全实践，适合统一多种编码代理的开发配置。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/affaan-m/ECC/HEAD/README.md"
+        }
+      ]
+    },
+    "deepseek-ai/deepseek-harness": {
+      "overview": "DeepSeek 的插件化智能体运行框架，以插件组成工作能力，适合研究和扩展编码智能体工作流。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/deepseek-ai/deepseek-harness/HEAD/README.md"
+        }
+      ]
+    },
+    "practical-tutorials/project-based-learning": {
+      "overview": "按编程语言与项目主题整理实践式教程，适合通过完成具体项目学习开发技术。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/practical-tutorials/project-based-learning/HEAD/README.md"
+        }
+      ]
+    },
+    "996icu/996.ICU": {
+      "overview": "围绕 996 工作制度及开发者劳动权益的社区资料仓库，适合了解相关讨论与活动历史。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/996icu/996.ICU/HEAD/README.md"
+        }
+      ]
+    },
+    "trimstray/the-book-of-secret-knowledge": {
+      "overview": "汇集技术清单、命令速查、使用手册与工具链接的知识库，适合查找日常系统和开发运维参考。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/trimstray/the-book-of-secret-knowledge/HEAD/README.md"
+        }
+      ]
+    },
+    "torvalds/linux": {
+      "overview": "Linux 内核官方源码树，包含操作系统核心实现，适合内核开发、移植和底层系统研究。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://github.com/torvalds/linux/blob/master/README"
+        }
+      ]
+    },
+    "react/react": {
+      "overview": "用于构建 Web 和原生用户界面的组件化库，适合开发可组合的交互界面。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/react/react/HEAD/README.md"
+        }
+      ]
+    },
+    "multica-ai/andrej-karpathy-skills": {
+      "overview": "根据 Andrej Karpathy 关于编码模型行为的观察整理的 Agent 指令文件，适合配置编码助手的开发约束。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/multica-ai/andrej-karpathy-skills/HEAD/README.md"
+        }
+      ]
+    },
+    "anomalyco/opencode": {
+      "overview": "开源编码智能体工具，适合在开发过程中协助阅读、修改代码并执行编程任务。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/anomalyco/opencode/HEAD/README.md"
+        }
+      ]
+    },
+    "TheAlgorithms/Python": {
+      "overview": "使用 Python 实现各类算法的代码集合，适合学习算法原理和对照实现。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/TheAlgorithms/Python/HEAD/README.md"
+        }
+      ]
+    },
+    "firecrawl/firecrawl": {
+      "overview": "为智能体连接网页内容的采集与知识基础设施，适合从网站提取可供 AI 使用的资料。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/firecrawl/firecrawl/HEAD/README.md"
+        }
+      ]
+    },
+    "yt-dlp/yt-dlp": {
+      "overview": "功能丰富的命令行音视频下载工具，适合在内容授权允许时归档或下载媒体资源。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://github.com/yt-dlp/yt-dlp/blob/master/README.md"
+        }
+      ]
+    },
+    "n8n-io/n8n": {
+      "overview": "带 AI 能力的可视化工作流自动化平台，支持结合代码与集成节点，适合自托管或云端流程编排。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/n8n-io/n8n/HEAD/README.md"
+        }
+      ]
+    },
+    "ossu/computer-science": {
+      "overview": "以公开免费课程组成的计算机科学自学路线，适合系统规划基础教育与技能进阶。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/ossu/computer-science/HEAD/README.md"
+        }
+      ]
+    },
+    "DigitalPlatDev/FreeDomain": {
+      "overview": "提供免费域名登记及 DNS 学习资料的项目，适合了解域名解析和配置个人站点入口。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/DigitalPlatDev/FreeDomain/HEAD/README.md"
+        }
+      ]
+    },
+    "vuejs/vue": {
+      "overview": "Vue 2 的已结束维护源码仓库，适合理解框架实现及维护遗留 Vue 2 应用；最新 Vue 版本使用独立的 Vue Core 仓库。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/vuejs/vue/HEAD/README.md"
+        }
+      ]
+    },
+    "massgravel/Microsoft-Activation-Scripts": {
+      "overview": "面向 Windows 与 Office 授权激活及故障排查的脚本集合，适合了解相关激活机制和维护情境。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/massgravel/Microsoft-Activation-Scripts/HEAD/README.md"
+        }
+      ]
+    },
+    "microsoft/markitdown": {
+      "overview": "将多种文件和办公文档转换为 Markdown 的 Python 工具，适合把文档整理成便于阅读或 AI 处理的文本。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/microsoft/markitdown/HEAD/README.md"
+        }
+      ]
+    },
+    "tensorflow/tensorflow": {
+      "overview": "开源机器学习框架，提供模型构建、训练与推理能力，适合开展机器学习实验和应用开发。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/tensorflow/tensorflow/HEAD/README.md"
+        }
+      ]
+    },
+    "avelino/awesome-go": {
+      "overview": "精选 Go 语言框架、库和软件的资源清单，适合 Go 项目进行技术选型。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/avelino/awesome-go/HEAD/README.md"
+        }
+      ]
+    },
+    "trekhleb/javascript-algorithms": {
+      "overview": "使用 JavaScript 实现的数据结构与算法集合，附解释和阅读链接，适合学习和练习算法。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/trekhleb/javascript-algorithms/HEAD/README.md"
+        }
+      ]
+    },
+    "521xueweihan/HelloGitHub": {
+      "overview": "用中文整理有趣且适合入门的 GitHub 开源项目，适合定期发现可学习的工具与案例。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/521xueweihan/HelloGitHub/HEAD/README.md"
+        }
+      ]
+    },
+    "microsoft/vscode": {
+      "overview": "Visual Studio Code 的编辑器源码，适合开发和扩展跨语言代码编辑工作环境。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/microsoft/vscode/HEAD/README.md"
+        }
+      ]
+    },
+    "ultraworkers/claw-code": {
+      "overview": "由智能体管理和维护的 Rust 实验性数字展览项目，适合观察代理驱动的软件开发与运维实践。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/ultraworkers/claw-code/HEAD/README.md"
+        }
+      ]
+    },
+    "ohmyzsh/ohmyzsh": {
+      "overview": "管理 Zsh 配置的社区框架，提供插件和主题生态，适合扩展终端交互和命令行工作流。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/HEAD/README.md"
+        }
+      ]
+    },
+    "ollama/ollama": {
+      "overview": "用于在本地运行多种开源模型的工具，适合下载模型并在本机开展推理和 AI 应用测试。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/ollama/ollama/HEAD/README.md"
+        }
+      ]
+    },
+    "Significant-Gravitas/AutoGPT": {
+      "overview": "用于构建和运行自动化 AI 工作团队的平台，支持自托管与托管方式，适合编排研究、内容及运营任务。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/Significant-Gravitas/AutoGPT/HEAD/README.md"
+        }
+      ]
+    },
+    "jackfrued/Python-100-Days": {
+      "overview": "面向 Python 自学者的百日课程，按阶段组织知识和练习，适合从语法入门逐步提升开发能力。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/jackfrued/Python-100-Days/HEAD/README.md"
+        }
+      ]
+    },
+    "CyC2018/CS-Notes": {
+      "overview": "中文计算机基础及技术面试笔记，覆盖算法、操作系统、网络和系统设计，适合查漏补缺与复习。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/CyC2018/CS-Notes/HEAD/README.md"
+        }
+      ]
+    },
+    "getify/You-Dont-Know-JS": {
+      "overview": "专注 JavaScript 语言机制的系列书籍，适合深入学习作用域、类型和运行行为等基础知识。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/getify/You-Dont-Know-JS/HEAD/README.md"
+        }
+      ]
+    },
+    "flutter/flutter": {
+      "overview": "用于多平台应用开发的界面框架，适合使用共享代码构建移动端及其他平台应用。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/flutter/flutter/HEAD/README.md"
+        }
+      ]
+    },
+    "f/prompts.chat": {
+      "overview": "开源提示词分享与收藏平台，支持自托管，适合发现、整理和在团队中复用提示词。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/f/prompts.chat/HEAD/README.md"
+        }
+      ]
+    },
+    "msitarzewski/agency-agents": {
+      "overview": "为不同专业领域准备的 AI 代理角色及工作流程集合，适合根据任务选择和配置专项智能体。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/msitarzewski/agency-agents/HEAD/README.md"
+        }
+      ]
+    },
+    "github/gitignore": {
+      "overview": "面向多种语言与开发工具的 .gitignore 模板集合，适合初始化仓库时排除无关文件。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/github/gitignore/HEAD/README.md"
+        }
+      ]
+    },
+    "twbs/bootstrap": {
+      "overview": "以 HTML、CSS 和 JavaScript 构建响应式网站的前端框架，适合快速搭建移动优先的 Web 页面。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/twbs/bootstrap/HEAD/README.md"
+        }
+      ]
+    },
+    "huggingface/transformers": {
+      "overview": "支持文本、视觉、音频和多模态模型的机器学习库，适合加载、推理和训练常见模型架构。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/huggingface/transformers/HEAD/README.md"
+        }
+      ]
+    },
+    "clash-verge-rev/clash-verge-rev": {
+      "overview": "基于 Tauri 的跨平台代理客户端界面，适合在 Windows、macOS 和 Linux 管理自有授权网络配置。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/clash-verge-rev/clash-verge-rev/HEAD/README.md"
+        }
+      ]
+    },
+    "AUTOMATIC1111/stable-diffusion-webui": {
+      "overview": "Stable Diffusion 图像生成的 Web 界面，适合通过交互式页面调整模型参数并开展图像生成实验。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/AUTOMATIC1111/stable-diffusion-webui/HEAD/README.md"
+        }
+      ]
+    },
+    "nextlevelbuilder/ui-ux-pro-max-skill": {
+      "overview": "为编码智能体提供界面设计知识的技能包，适合在多平台开发中参考 UI/UX 设计规则和样式。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/HEAD/README.md"
+        }
+      ]
+    },
+    "langgenius/dify": {
+      "overview": "用于构建智能体工作流和 RAG 管线的协作平台，连接模型与工具，适合从 AI 应用原型推进到部署。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/langgenius/dify/HEAD/README.md"
+        }
+      ]
+    },
+    "jlevy/the-art-of-command-line": {
+      "overview": "命令行知识和实践技巧的单页指南，适合学习常用 Shell 操作并查阅命令组合方式。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://github.com/jlevy/the-art-of-command-line/blob/master/README.md"
+        }
+      ]
+    },
+    "farion1231/cc-switch": {
+      "overview": "用于配置多种编码智能体的跨平台桌面助手，适合集中管理 Claude Code、Codex 等工具的使用设置。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/farion1231/cc-switch/HEAD/README.md"
+        }
+      ]
+    },
+    "Graphify-Labs/graphify": {
+      "overview": "将源码、文档和结构化配置转成可查询知识图谱的工具，适合分析项目结构与代码依赖关系。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/Graphify-Labs/graphify/HEAD/README.md"
+        }
+      ]
+    },
+    "open-webui/open-webui": {
+      "overview": "面向 Ollama、OpenAI API 等模型服务的 AI Web 界面，适合部署个人或团队的模型交互工作区。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/open-webui/open-webui/HEAD/README.md"
+        }
+      ]
+    },
+    "Snailclimb/JavaGuide": {
+      "overview": "面向 Java 和通用后端开发的中文面试指南，涵盖基础知识、数据库、并发和系统设计，适合系统复习。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/HEAD/README.md"
+        }
+      ]
+    },
+    "anthropics/claude-code": {
+      "overview": "在终端中运行的编码智能体，支持理解代码库和执行开发任务，适合通过自然语言协助编码及 Git 工作流。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/anthropics/claude-code/HEAD/README.md"
+        }
+      ]
+    },
+    "Genymobile/scrcpy": {
+      "overview": "用于显示和控制 Android 设备的开源工具，适合在电脑上观察手机界面与开展应用调试。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/Genymobile/scrcpy/HEAD/README.md"
+        }
+      ]
+    },
+    "langflow-ai/langflow": {
+      "overview": "用于可视化构建和部署 AI 智能体及工作流的工具，适合快速编排模型和应用逻辑。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/langflow-ai/langflow/HEAD/README.md"
+        }
+      ]
+    },
+    "github/spec-kit": {
+      "overview": "支持规格驱动开发等工程流程的工具集，适合用需求、规格和实施步骤组织编码工作。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/github/spec-kit/HEAD/README.md"
+        }
+      ]
+    },
+    "Comfy-Org/ComfyUI": {
+      "overview": "采用节点图组织扩散模型工作流的图形界面及后端，适合搭建本地图像生成和推理管线。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/Comfy-Org/ComfyUI/HEAD/README.md"
+        }
+      ]
+    },
+    "langchain-ai/langchain": {
+      "overview": "面向 AI 智能体应用的开发平台与组件，适合构建基于模型和外部工具的应用工作流。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/langchain-ai/langchain/HEAD/README.md"
+        }
+      ]
+    },
+    "harry0703/MoneyPrinterTurbo": {
+      "overview": "通过 AI 模型及自动化流程从主题或关键词生成短视频的工具，适合辅助制作结构化视频内容。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/harry0703/MoneyPrinterTurbo/HEAD/README.md"
+        }
+      ]
+    },
+    "Shubhamsaboo/awesome-llm-apps": {
+      "overview": "汇集 AI 智能体、技能和 RAG 应用的实践案例，适合学习如何搭建不同类型的模型应用。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/Shubhamsaboo/awesome-llm-apps/HEAD/README.md"
+        }
+      ]
+    },
+    "airbnb/javascript": {
+      "overview": "Airbnb 的 JavaScript 编码风格指南，适合团队统一日常代码格式与语言实践。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/airbnb/javascript/HEAD/README.md"
+        }
+      ]
+    },
+    "iptv-org/iptv": {
+      "overview": "公开可访问的 IPTV 频道链接目录，适合在来源及授权允许的范围内浏览电视流媒体入口。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/README.md"
+        }
+      ]
+    },
+    "ripienaar/free-for-dev": {
+      "overview": "汇总开发和运维相关免费层 SaaS、PaaS 及 IaaS 服务的清单，适合寻找低成本项目基础设施。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/ripienaar/free-for-dev/HEAD/README.md"
+        }
+      ]
+    },
+    "x1xhlol/system-prompts-and-models-of-ai-tools": {
+      "overview": "汇总各类 AI 产品提示词及模型相关公开资料的仓库，适合对照研究产品的提示设计和工作流程。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/x1xhlol/system-prompts-and-models-of-ai-tools/HEAD/README.md"
+        }
+      ]
+    },
+    "garrytan/gstack": {
+      "overview": "用于编码智能体的代码审查、质量验收和操作保护工具链，适合给代理生成的代码安排复核流程。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/garrytan/gstack/HEAD/README.md"
+        }
+      ]
+    },
+    "vercel/next.js": {
+      "overview": "基于 React 的 Web 应用框架，提供路由、渲染等全栈开发能力，适合构建网站应用。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/vercel/next.js/HEAD/readme.md"
+        }
+      ]
+    },
+    "yangshun/tech-interview-handbook": {
+      "overview": "面向软件工程师的技术面试准备资料，适合在有限时间内复习算法和求职技能。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/yangshun/tech-interview-handbook/HEAD/README.md"
+        }
+      ]
+    },
+    "microsoft/PowerToys": {
+      "overview": "微软维护的 Windows 实用工具集合，提供多种生产效率和系统定制能力，适合改进日常桌面工作流。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/microsoft/PowerToys/HEAD/README.md"
+        }
+      ]
+    },
+    "ytdl-org/youtube-dl": {
+      "overview": "支持 YouTube 等视频网站的命令行视频下载工具，适合在授权允许时处理媒体下载任务。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/ytdl-org/youtube-dl/HEAD/README.md"
+        }
+      ]
+    },
+    "ggml-org/llama.cpp": {
+      "overview": "面向大语言模型的 C/C++ 推理引擎，适合在本地环境进行模型推理和性能实验。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/HEAD/README.md"
+        }
+      ]
+    },
+    "openai/codex": {
+      "overview": "在终端运行的 Codex 编码智能体，适合读取项目上下文、执行代码变更和开发任务验证。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/openai/codex/HEAD/README.md"
+        }
+      ]
+    },
+    "golang/go": {
+      "overview": "Go 语言及标准库的官方源码，适合开发、构建 Go 工具链及研究语言运行时。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/golang/go/HEAD/README.md"
+        }
+      ]
+    },
+    "excalidraw/excalidraw": {
+      "overview": "提供手绘风格图形的虚拟白板，适合绘制流程图、架构草图和交流设计想法。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/excalidraw/excalidraw/HEAD/README.md"
+        }
+      ]
+    },
+    "rustdesk/rustdesk": {
+      "overview": "支持自托管的远程桌面应用，适合在自有设备之间建立远程访问和技术支持。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/rustdesk/rustdesk/HEAD/README.md"
+        }
+      ]
+    },
+    "labuladong/fucking-algorithm": {
+      "overview": "围绕 LeetCode 算法题组织的学习资料，突出解题思路和原理，适合进行算法训练。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/labuladong/fucking-algorithm/HEAD/README.md"
+        }
+      ]
+    },
+    "krahets/hello-algo": {
+      "overview": "提供动画图解和可运行示例的数据结构与算法教程，支持多语言实现，适合入门学习。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/krahets/hello-algo/HEAD/README.md"
+        }
+      ]
+    },
+    "shadcn-ui/ui": {
+      "overview": "可组合和自定义的界面组件集合，适合在项目中直接维护、扩展自己的前端组件库。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/shadcn-ui/ui/HEAD/README.md"
+        }
+      ]
+    },
+    "Leonxlnx/taste-skill": {
+      "overview": "面向编码智能体的界面设计技能，结合视觉方向、图片参考和浏览器检查，适合改善生成页面的设计质量。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/Leonxlnx/taste-skill/HEAD/README.md"
+        }
+      ]
+    },
+    "Chalarangelo/30-seconds-of-code": {
+      "overview": "面向软件开发者的编程技巧文章库，适合通过短篇实例复习语言和框架知识。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/Chalarangelo/30-seconds-of-code/HEAD/README.md"
+        }
+      ]
+    },
+    "debpalash/VoiceStudio": {
+      "overview": "本地优先的语音制作应用，提供声音生成与编辑、配音、转录等功能，适合制作本地音频内容。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/debpalash/VoiceStudio/HEAD/README.md"
+        }
+      ]
+    },
+    "Hack-with-Github/Awesome-Hacking": {
+      "overview": "按网络安全领域汇集精选资源清单，适合在合法授权范围内学习安全研究和测试工具。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/Hack-with-Github/Awesome-Hacking/HEAD/README.md"
+        }
+      ]
+    },
+    "pbakaus/impeccable": {
+      "overview": "为编码智能体提供设计词汇及体验审查的技能集合，适合对界面实施视觉和质量评估。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/pbakaus/impeccable/HEAD/README.md"
+        }
+      ]
+    },
+    "kubernetes/kubernetes": {
+      "overview": "面向生产环境的容器调度与管理系统，适合编排、部署和管理容器化应用。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/kubernetes/kubernetes/HEAD/README.md"
+        }
+      ]
+    },
+    "earendil-works/pi": {
+      "overview": "AI 智能体开发工具集，包含统一模型 API、代理循环、终端界面和编码 CLI，适合构建代理应用。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/earendil-works/pi/HEAD/README.md"
+        }
+      ]
+    },
+    "JuliusBrussee/caveman": {
+      "overview": "面向编码智能体的精简输出技能及本地代理工具，适合减少工具输出体积和交互中的冗余信息。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/JuliusBrussee/caveman/HEAD/README.md"
+        }
+      ]
+    },
+    "react/react-native": {
+      "overview": "使用 React 构建原生应用界面的框架，适合复用前端开发经验开发移动应用。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/react/react-native/HEAD/README.md"
+        }
+      ]
+    },
+    "TauricResearch/TradingAgents": {
+      "overview": "面向金融研究的多智能体框架，适合研究不同分析角色协作的决策与交易模拟流程。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/TauricResearch/TradingAgents/HEAD/README.md"
+        }
+      ]
+    },
+    "microsoft/generative-ai-for-beginners": {
+      "overview": "微软的生成式 AI 入门课程，按多节课程组织概念和实践，适合系统学习生成式 AI 应用。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/microsoft/generative-ai-for-beginners/HEAD/README.md"
+        }
+      ]
+    },
+    "walidboulanouar/freefall": {
+      "overview": "面向 macOS 的开源语音及屏幕智能体，支持以语音驱动本机电脑操作，适合探索授权的桌面自动化。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/walidboulanouar/freefall/HEAD/README.md"
+        }
+      ]
+    },
+    "saadkamal/opensky": {
+      "overview": "面向 macOS、Windows 和 Linux 的开源桌面语音及文字助手，支持接入云端或本地模型，适合自动化授权的电脑操作。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/saadkamal/opensky/HEAD/README.md"
+        }
+      ]
+    },
+    "lymvista/DeskDive": {
+      "overview": "使用 Rust 实现的跨平台电脑操控助手，支持屏幕捕获、多种模型及 MCP 接入，适合低开销桌面交互实验。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/lymvista/DeskDive/HEAD/README.md"
+        }
+      ]
+    },
+    "anomalyco/blood": {
+      "overview": "强调安全的系统编程语言及自举编译器，支持类型化效果及值语义，适合研究系统软件语言设计。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/anomalyco/blood/HEAD/README.md"
+        }
+      ]
+    },
+    "azakhary/humanoit": {
+      "overview": "开源 3D 人物编辑器，涵盖身体与面部雕刻、发丝、服装及动画，适合制作可编辑的人物资产。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/azakhary/humanoit/HEAD/README.md"
+        }
+      ]
+    },
+    "SirilLM/siri-llm": {
+      "overview": "把 Siri 的通用问答与画图请求接入用户选择的大模型，适合配置个人语音 AI 助手。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/SirilLM/siri-llm/HEAD/README.md"
+        }
+      ]
+    },
+    "nexu-io/opentv": {
+      "overview": "面向短剧和动态漫画制作的开源 AI 创作工具，通过模板及可重用工作流组织生成过程，适合视频创作流程实验。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/nexu-io/opentv/HEAD/README.md"
+        }
+      ]
+    },
+    "huami1314/Facet": {
+      "overview": "面向 iOS 钱包卡面、状态栏和系统外观的自定义工具，适合研究兼容系统上的个性化界面。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/huami1314/Facet/HEAD/README.md"
+        }
+      ]
+    },
+    "cayden970207/nb3-pixel-character-craft": {
+      "overview": "用于生成像素风 2D 游戏角色素材的 Agent Skill，包含角色姿态参考和精灵图网格整理能力，适合制作游戏美术资源。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/cayden970207/nb3-pixel-character-craft/HEAD/README.md"
+        }
+      ]
+    },
+    "zhenbai123/GPT-code-video-skills": {
+      "overview": "汇集纯代码视频生成相关技能、分类文档和本地脚本的资料库，适合让编码智能体参考现有视频制作流程。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://github.com/zhenbai123/GPT-code-video-skills/blob/main/README.md"
+        }
+      ]
+    },
+    "hejingzhouai/geminidock": {
+      "overview": "把 macOS 本机 Gemini 应用接入 CLI 和 MCP 的后台代理工具，适合在编码助手中组织多模型协作任务。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/hejingzhouai/geminidock/HEAD/README.md"
+        }
+      ]
+    },
+    "lovisdotio/cloud-lab": {
+      "overview": "基于 WebGL 2 的体积云渲染实验，包含随机云形、气流动画和实时光照，适合研究浏览器中的图形效果。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/lovisdotio/cloud-lab/HEAD/README.md"
+        }
+      ]
+    },
+    "Exploit-Garbage/Plumb": {
+      "overview": "用于闭源及自托管软件漏洞研究的多智能体实验系统，适合在明确授权的测试环境中评估软件安全。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/Exploit-Garbage/Plumb/HEAD/README.md"
+        }
+      ]
+    },
+    "11charts/11charts-app": {
+      "overview": "用于数字资产订单流分析的桌面终端，包含足迹图、成交差量、市场深度和逐笔回放，适合研究市场微观结构。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/11charts/11charts-app/HEAD/README.md"
+        }
+      ]
+    },
+    "vanwayplus/open_solved_jepa": {
+      "overview": "围绕 JEPA 相关研究的非官方社区复现与实证评估项目，适合对照其方法和压力测试结果开展复现研究。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/vanwayplus/open_solved_jepa/HEAD/README.md"
+        }
+      ]
+    },
+    "xzx34/PaperDraw": {
+      "overview": "面向论文图表绘制的智能体工作工具，支持通过编码代理组织图和表的制作过程，适合科研可视化。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/xzx34/PaperDraw/HEAD/README.md"
+        }
+      ]
+    },
+    "yushu-ing/MacOverseas": {
+      "overview": "原生 macOS 的跨区 Apple 生态配置辅助工具，适合检查账号、设备与服务的地区相关状态。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/yushu-ing/MacOverseas/HEAD/README.md"
+        }
+      ]
+    },
+    "TiElixir/blender-anything": {
+      "overview": "将手机拍摄场景转为 Blender 中具有尺度依据的重建辅助技能，适合制作场景草模和校对尺寸。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/TiElixir/blender-anything/HEAD/README.md"
+        }
+      ]
+    },
+    "xsser/agx": {
+      "overview": "提供 Gemini 网页代理与 Antigravity 子代理之间的集成工具，结合 MCP、SDK 及命令行界面，适合研究代理间协作配置。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/xsser/agx/HEAD/README.md"
+        }
+      ]
+    },
+    "naklecha/caramel-2": {
+      "overview": "可在 MacBook 上运行的语音模型项目，适合本地语音生成或语音模型实验。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/naklecha/caramel-2/HEAD/README.md"
+        }
+      ]
+    },
+    "ds-kimi/keytremor": {
+      "overview": "研究笔记本运动传感器能否泄露击键信息的安全实验项目，包含评估、浏览器演示及防御研究。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/ds-kimi/keytremor/HEAD/README.md"
+        }
+      ]
+    },
+    "jonathanmuller/NoModem": {
+      "overview": "探索用 ESP32-S3 软件实现部分 LTE 通信功能的实验性项目，适合研究无线通信和软件定义无线电原理。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/jonathanmuller/NoModem/HEAD/README.md"
+        }
+      ]
+    },
+    "IdentityCop/car-negotiation-skill": {
+      "overview": "面向购车议价的 Claude Skill，通过资料研究和邮件工作流整理报价、优惠与沟通信息，适合辅助比较购车方案。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/IdentityCop/car-negotiation-skill/HEAD/README.md"
+        }
+      ]
+    },
+    "flowith-ai/awesome-gpt-6.3-astra": {
+      "overview": "收录 GPT-6.3 Astra 相关创作案例、素材和资源的参考库，并提供智能体检索技能，适合查找创作范例。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/HEAD/README.md"
+        }
+      ]
+    },
+    "51bodila/101-percent-of-astra-6.3": {
+      "overview": "汇集 GPT-6.3 Astra 使用配置及 AGENTS.md 工作规则的社区资料项目，适合参考其编码代理配置方式。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/51bodila/101-percent-of-astra-6.3/HEAD/README.md"
+        }
+      ]
+    },
+    "jd-opensource/AnyDive": {
+      "overview": "面向电脑、手机及机器人控制的统一智能体框架，支持实时可中断语音交互，适合研究跨设备人机交互。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/jd-opensource/AnyDive/HEAD/README.md"
+        }
+      ]
+    },
+    "icodehq/icode-dive": {
+      "overview": "语音优先、本地优先的电脑操控智能体框架，面向多种编码代理接入，适合通过语音协调授权的桌面任务。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/icodehq/icode-dive/HEAD/README.md"
+        }
+      ]
+    },
+    "Dgkncn/antigravity-breakarmor": {
+      "overview": "面向 Antigravity 的社区部署配置套件，包含 Hook、运行状态监测及回滚工具，适合研究和维护兼容环境的配置。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/Dgkncn/antigravity-breakarmor/HEAD/README.md"
+        }
+      ]
+    },
+    "huizhi-ai/AI-IAM": {
+      "overview": "面向人员和 AI 智能体的企业身份、权限及网关治理系统，涉及 OIDC、JWT 和 MCP 网关，适合统一访问管理。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/huizhi-ai/AI-IAM/HEAD/README.md"
+        }
+      ]
+    },
+    "A7s-AI/a7s-builder": {
+      "overview": "面向代理开发的全栈应用构建工具，围绕 Cloudflare Workers 及相关数据和存储服务组织项目，适合开发云端应用。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/A7s-AI/a7s-builder/HEAD/README.md"
+        }
+      ]
+    },
+    "arkanapatrick/AI-Waifu-Generator": {
+      "overview": "项目介绍面向成年用户的 AI 虚拟角色互动与图像服务，适合了解该类应用的公开产品定位；具体开源实现待核实。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/arkanapatrick/AI-Waifu-Generator/HEAD/README.md"
+        }
+      ]
+    },
+    "erlansandi76/AI-Futa-Manhwa-Generator": {
+      "overview": "项目介绍面向成年用户的 AI 角色内容生成服务，提供角色互动和视觉内容相关说明；具体开源实现待核实。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/erlansandi76/AI-Futa-Manhwa-Generator/HEAD/README.md"
+        }
+      ]
+    },
+    "anbianpatrick/AI-Manga-Girl-Generator": {
+      "overview": "项目介绍基于浏览器的成年用户虚拟角色及图片互动服务，适合了解其公开产品定位；具体开源实现待核实。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/anbianpatrick/AI-Manga-Girl-Generator/HEAD/README.md"
+        }
+      ]
+    },
+    "bharinosha/portfolio-analysis": {
+      "overview": "基于 Python 的美股投资组合分析工具，包含回报风险指标、有效前沿和组合配置实验，适合开展历史数据量化研究。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/bharinosha/portfolio-analysis/HEAD/README.md"
+        }
+      ]
+    },
+    "os6/nocamera": {
+      "overview": "利用 MacBook 屏幕相关感知能力探测物体颜色的实验项目，适合研究无摄像头的颜色测量交互方式。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/os6/nocamera/HEAD/README.md"
+        }
+      ]
+    },
+    "xuliang2024/lowb": {
+      "overview": "提供 AI 服务订阅价格及 API 中转服务可用性观察的聚合工具，适合查阅公开报价与价格历史。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/xuliang2024/lowb/HEAD/README.md"
+        }
+      ]
+    },
+    "geohot0199/JEPA": {
+      "overview": "围绕 INTACT 的 JEPA 世界模型研究项目，目标是在目标条件下进行机器人控制，适合研究世界建模及动作学习。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/geohot0199/JEPA/HEAD/README.md"
+        }
+      ]
+    },
+    "teee000/Roll-JEPA": {
+      "overview": "用于多任务机器人策略学习的 Roll-JEPA 研究项目，涉及 LIBERO 基准及模型训练，适合复现机器人控制实验。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/teee000/Roll-JEPA/HEAD/README.md"
+        }
+      ]
+    },
+    "web-casa/divemakeup": {
+      "overview": "使用 Go 实现的跨平台语音电脑助手，包含屏幕标注及可配置模型接入，适合辅助授权的桌面交互。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/web-casa/divemakeup/HEAD/README.md"
+        }
+      ]
+    },
+    "crispens/fanqiecli": {
+      "overview": "提供小说查阅及文件处理的命令行工具与 Agent Skill，适合在来源许可范围内进行阅读资源管理。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/crispens/fanqiecli/HEAD/README.md"
+        }
+      ]
+    },
+    "julianpatrick73/Anime-AI-Image-Video-Generator": {
+      "overview": "项目介绍浏览器中的 AI 动漫角色互动与图像、视频生成服务，具体开源实现及服务能力待核实。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/julianpatrick73/Anime-AI-Image-Video-Generator/HEAD/README.md"
+        }
+      ]
+    },
+    "RitOnchain/awesome-free-fable": {
+      "overview": "关于本地编码 AI 模型及 llama.cpp、VS Code 等运行配置的社区指南，适合研究本地辅助编码部署方式。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/RitOnchain/awesome-free-fable/HEAD/README.md"
+        }
+      ]
+    },
+    "felixpy/tailfin": {
+      "overview": "在浏览器运行的 WebGPU 飞行模拟器，支持地球场景、天气和航线探索，适合体验实时三维飞行模拟。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/felixpy/tailfin/HEAD/README.md"
+        }
+      ]
+    },
+    "IA-pour-adultes/ai-best-video-tool": {
+      "overview": "项目介绍面向成年用户的 AI 视觉生成服务，主要为公开服务说明，具体实现及宣传指标未核实。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/IA-pour-adultes/ai-best-video-tool/HEAD/README.md"
+        }
+      ]
+    },
+    "EschatiaLabs/localdive": {
+      "overview": "面向 macOS、Windows 和 Linux 的本地语音电脑操控工具，支持本地模型，适合探索无需云端模型的桌面助手。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/EschatiaLabs/localdive/HEAD/README.md"
+        }
+      ]
+    },
+    "Lunarion31/Sweep": {
+      "overview": "面向 Mac 的免费存储监测与清理工具，适合查看磁盘使用并管理不需要的本机文件。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/Lunarion31/Sweep/HEAD/README.md"
+        }
+      ]
+    },
+    "voyager-so/physika": {
+      "overview": "面向 AI 智能体的 Blender 物理引擎工具，提供刚体、破碎和破坏模拟能力，适合制作物理动画场景。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/voyager-so/physika/HEAD/README.md"
+        }
+      ]
+    },
+    "ampm801031-ux/ninebot-tft-miui-firmware": {
+      "overview": "特定 TFT 仪表主题的固件归档仓库，适合在兼容硬件上研究相关固件版本与外观资源。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/ampm801031-ux/ninebot-tft-miui-firmware/HEAD/README.md"
+        }
+      ]
+    },
+    "ZSeven-W/craft-flow": {
+      "overview": "面向 Antigravity 的 AI 创作工作区，结合图层、SVG 文字和时间线编辑，适合组织图片与视频创作流程。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/ZSeven-W/craft-flow/HEAD/README.md"
+        }
+      ]
+    },
+    "Send-from-my-Claude/AI-book": {
+      "overview": "汇集线性代数和高等数学的 PDF 自学教材，并包含面向化学、机械工程、经济学的线性代数版本，适合按专业选择数学学习资料。",
+      "evidence": [
+        {
+          "title": "GitHub 官方仓库文件清单（无 README）",
+          "url": "https://github.com/Send-from-my-Claude/AI-book/tree/main"
+        }
+      ]
+    },
+    "BraDeep-AI/AI-HotStuff": {
+      "overview": "项目介绍面向成年用户的 AI 图片与视频生成服务，主要为服务宣传资料，具体能力和用户量未核实。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/BraDeep-AI/AI-HotStuff/HEAD/README.md"
+        }
+      ]
+    },
+    "challmy/Sharkode": {
+      "overview": "用于通过手机或平板查看和远程操作桌面 Codex、Cursor 会话的工具，适合接续个人编码任务。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/challmy/Sharkode/HEAD/README.md"
+        }
+      ]
+    },
+    "cr545l/offidia": {
+      "overview": "单 HTML 文件形式的独立笔记应用，支持无服务器使用，适合离线整理和保存个人笔记。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/cr545l/offidia/HEAD/README.md"
+        }
+      ]
+    },
+    "tangerineturtle1/Faceship": {
+      "overview": "使用 Rust 静态重编译特定 Wii 游戏的技术实验，包含 Vulkan 渲染与启动程序，适合研究控制台程序移植。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/tangerineturtle1/Faceship/HEAD/README.md"
+        }
+      ]
+    },
+    "Valen-Team/open-skydive": {
+      "overview": "面向多桌面系统的语音和文字操控助手，含本地语音识别、OCR 及点击批准，适合受控桌面自动化。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://github.com/Valen-Team/open-skydive/blob/main/README.md"
+        }
+      ]
+    },
+    "kesnsandi/Uncensored-AI-Image-Video-Generator": {
+      "overview": "整理面向成年用户的 AI 图片及视频生成服务对比资料，适合了解相关产品的公开介绍；评测结论和实际能力待核实。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/kesnsandi/Uncensored-AI-Image-Video-Generator/HEAD/README.md"
+        }
+      ]
+    },
+    "jasersandi/AI-Girlfriend-Photo-Video-Generator": {
+      "overview": "整理面向成年用户的虚拟角色图片与视频服务对比资料，主要为公开产品说明，评测结论与实际能力待核实。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/jasersandi/AI-Girlfriend-Photo-Video-Generator/HEAD/README.md"
+        }
+      ]
+    },
+    "anissasandi17/NSFW-AI-Image-Generator": {
+      "overview": "项目介绍面向成年用户的 AI 角色图像服务及相关提示资料，具体开源实现待核实。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/anissasandi17/NSFW-AI-Image-Generator/HEAD/README.md"
+        }
+      ]
+    },
+    "z1k1z/school-widget": {
+      "overview": "为 iPhone Scriptable 编写的课程表小组件，显示教室、上下课倒计时及下一节课程，适合日常课程查看。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/z1k1z/school-widget/HEAD/README.md"
+        }
+      ]
+    },
+    "yrlmz14/MacOS-on-Raspberry-Pi": {
+      "overview": "在 Raspberry Pi 5 上研究运行 macOS 用户态及相关图形兼容层的实验项目，适合了解跨平台兼容技术。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/yrlmz14/MacOS-on-Raspberry-Pi/HEAD/README.md"
+        }
+      ]
+    },
+    "nyosegawa/irodori-cpu": {
+      "overview": "面向 Irodori-TTS v5 的 CPU 运行时，适合在无专用 GPU 的环境开展语音合成测试。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/nyosegawa/irodori-cpu/HEAD/README.md"
+        }
+      ]
+    },
+    "kunchenguid/reav": {
+      "overview": "用于分析视频节奏、镜头、剪辑、文字和声音的 Agent Skill，生成带时间依据的分解资料，适合视频制作研究。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/kunchenguid/reav/HEAD/README.md"
+        }
+      ]
+    },
+    "cth9191/cpp-motion-guide": {
+      "overview": "用于规划 AI 视频镜头运动与剪辑的 C++ 起步项目，包含 Mac 和 Windows 图形实现示例，适合构建镜头预演。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/cth9191/cpp-motion-guide/HEAD/README.md"
+        }
+      ]
+    },
+    "PlaySixM/launcher": {
+      "overview": "SixM 的 Windows 安装与更新启动器源码，适合研究项目的安装及版本更新流程。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/PlaySixM/launcher/HEAD/README.md"
+        }
+      ]
+    },
+    "current/matter": {
+      "overview": "用于从其他电脑或手机控制 Claude Code、Codex 等编码会话的工具，适合授权情况下接续远程开发任务。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/current/matter/HEAD/README.md"
+        }
+      ]
+    },
+    "earthtojake/swingverse": {
+      "overview": "基于 Three.js 的浏览器摆荡游戏，适合体验三维城市探索及计时挑战。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/earthtojake/swingverse/HEAD/README.md"
+        }
+      ]
+    },
+    "RitOnchain/awesome-claude-certifications": {
+      "overview": "汇集 Claude 相关认证、课程、徽章和练习题的社区学习指南，适合规划认证准备及自主学习。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/RitOnchain/awesome-claude-certifications/HEAD/README.md"
+        }
+      ]
+    },
+    "wesbos/freshbos": {
+      "overview": "自托管的开票与会计软件，适合在个人或小型业务场景管理账单和会计记录。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/wesbos/freshbos/HEAD/README.md"
+        }
+      ]
+    },
+    "facebookincubator/origami-oss": {
+      "overview": "Origami Studio 的开源软件仓库，提供交互式设计和原型制作相关实现，适合探索产品交互与原型测试。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/facebookincubator/origami-oss/HEAD/README.md"
+        }
+      ]
+    },
+    "joranemla/hotd0g-files": {
+      "overview": "面向 iOS 的文件浏览工具，适合研究兼容设备上的文件查看与管理功能。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://github.com/joranemla/hotd0g-files/blob/main/README.md"
+        }
+      ]
+    },
+    "ardov/lumos-ar": {
+      "overview": "面向 Meta Quest 的 OpenXR 混合现实灯光交互实验，支持模拟灯光和智能家居接口，适合研究空间交互。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/ardov/lumos-ar/HEAD/README.md"
+        }
+      ]
+    },
+    "CharlieDreemur/Anyone3D": {
+      "overview": "从人像制作可编辑 Blender 三维头部资产的智能体技能，涉及表情参考、面部拟合和形态键，适合角色建模。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/CharlieDreemur/Anyone3D/HEAD/README.md"
+        }
+      ]
+    },
+    "budongdaimadejilao/BandPilot": {
+      "overview": "用于移动设备蜂窝频段查看及设置的工具，部分功能依赖系统权限，适合在兼容设备上研究网络频段配置。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://github.com/budongdaimadejilao/BandPilot/blob/main/README.md"
+        }
+      ]
+    },
+    "Prithvi-Web/cinematic-city-blender": {
+      "overview": "通过 Blender 代码生成城市短片的项目，提供源码及制作说明，适合学习程序化场景和电影镜头制作。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/Prithvi-Web/cinematic-city-blender/HEAD/README.md"
+        }
+      ]
+    },
+    "thita-ai/take-home-assignments": {
+      "overview": "汇集企业编程实践任务和可运行起步项目的资料库，适合以实际编程任务练习工程能力。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/thita-ai/take-home-assignments/HEAD/README.md"
+        }
+      ]
+    },
+    "DanielOu1208/stardive": {
+      "overview": "运行于 iPhone 的语音驱动智能体，面向实时手机操作，适合研究授权的人机交互与移动设备自动化。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/DanielOu1208/stardive/HEAD/README.md"
+        }
+      ]
+    },
+    "FONSmartChain/fsc-signet": {
+      "overview": "使用 Elixir 实现的轻量 Ethereum 密钥管理及 RPC 客户端，适合研究区块链应用的密钥和节点交互。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/FONSmartChain/fsc-signet/HEAD/README.md"
+        }
+      ]
+    },
+    "Leonxlnx/watershed": {
+      "overview": "基于 Python、ModernGL 和 GLSL 的程序化三维景观短片项目，适合研究地形生成和实时渲染制作流程。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/Leonxlnx/watershed/HEAD/README.md"
+        }
+      ]
+    },
+    "w1379/Edinburgh-Through-the-Lens": {
+      "overview": "使用 Blender、Python 和地图高程数据制作城市街景与全景的项目，适合研究程序化城市场景重建。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/w1379/Edinburgh-Through-the-Lens/HEAD/README.md"
+        }
+      ]
+    },
+    "inspatio/InSpatio-R2S2R": {
+      "overview": "面向机器人操作的 Real-to-Sim-to-Real 开源系统，涵盖工作空间重建、仿真演示和实体部署，适合机器人操作研究。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/inspatio/InSpatio-R2S2R/HEAD/README.md"
+        }
+      ]
+    },
+    "Linus-Ma/CryptoPerpML": {
+      "overview": "面向加密货币永续合约的 PyTorch 深度学习量化研究系统，包含滚动验证、回测和模拟交易，适合研究风险控制与策略实验。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/Linus-Ma/CryptoPerpML/HEAD/README.md"
+        }
+      ]
+    },
+    "rustyardorg/rustyard": {
+      "overview": "面向 Rust 应用的软件目录及包管理工具，支持跨平台安装、开放注册表和 MCP，适合发现同类 Rust 工具。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/rustyardorg/rustyard/HEAD/README.md"
+        }
+      ]
+    },
+    "fundotinc/joyride": {
+      "overview": "面向 Android 的桌面操控助手实验移植，适合研究手机端智能体与系统交互能力。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/fundotinc/joyride/HEAD/README.md"
+        }
+      ]
+    },
+    "skicarver522/VI-Emotes": {
+      "overview": "针对特定游戏的动作表情轮及骨骼姿势引擎项目，适合在兼容和授权的游戏环境中研究动画扩展。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/skicarver522/VI-Emotes/HEAD/README.md"
+        }
+      ]
+    },
+    "distinctperspective/neos-home-assistant-dashboard-kit": {
+      "overview": "用于为 Home Assistant 构建各类设备原生仪表盘的开发套件，适合设计自有智能家居控制界面。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/distinctperspective/neos-home-assistant-dashboard-kit/HEAD/README.md"
+        }
+      ]
+    },
+    "openwaka/openwaka": {
+      "overview": "面向工作任务的开源 AI 代理项目，适合研究以自主智能体辅助日常业务流程的实现方式。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/openwaka/openwaka/HEAD/README.md"
+        }
+      ]
+    },
+    "jidouqie/goldcage": {
+      "overview": "基于 Docker 和桌面环境的隔离式编码助手工作区，适合研究独立会话及容器内桌面环境配置。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/jidouqie/goldcage/HEAD/README.md"
+        }
+      ]
+    },
+    "soflomart/proof-of-humanity": {
+      "overview": "围绕人类身份验证、内容过程证明及 AI 爬虫访问控制的实验项目，适合研究内容来源验证与网络身份机制。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/soflomart/proof-of-humanity/HEAD/README.md"
+        }
+      ]
+    },
+    "xoreaxeaxeax/brainfuck-inside": {
+      "overview": "研究硬件加速 Brainfuck 语言执行的实验项目，适合探索特殊指令语言与硬件计算实现。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/xoreaxeaxeax/brainfuck-inside/HEAD/README.md"
+        }
+      ]
+    },
+    "grahamhelton/atel": {
+      "overview": "以 SQLite 保存项目本地智能体遥测记录的工具，适合观察和分析编码代理运行行为。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/grahamhelton/atel/HEAD/README.md"
+        }
+      ]
+    },
+    "bangkisandi4/NSFW-AI-Video-Generator": {
+      "overview": "项目介绍面向成年用户的 AI 视频生成服务及本地模型路线，具体服务和开源实现待核实。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/bangkisandi4/NSFW-AI-Video-Generator/HEAD/README.md"
+        }
+      ]
+    },
+    "loris23-byte/windows-app-volume-mixer": {
+      "overview": "Windows 应用音量混合器，提供按应用调节音量、播放设备和快捷键管理，适合日常音频控制。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/loris23-byte/windows-app-volume-mixer/HEAD/README.md"
+        }
+      ]
+    },
+    "apple-aiml-research/ml-flito": {
+      "overview": "面向 Mac 或 GPU 的快速图像转三维模型研究工具，采用图像监督生成三维资产，适合研究单图三维重建。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/apple-aiml-research/ml-flito/HEAD/README.md"
+        }
+      ]
+    },
+    "amElnagdy/design-hillclimb": {
+      "overview": "通过多模型评价截图、迭代修改并回退退化结果的界面设计技能，适合使用代理开展多轮 UI 评估。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/amElnagdy/design-hillclimb/HEAD/README.md"
+        }
+      ]
+    },
+    "maxdeg0/awesome-astra-trading": {
+      "overview": "围绕 GPT-6.3 Astra 的量化策略、回测示例和提示词资料集合，适合研究交易策略实验和风险控制。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/maxdeg0/awesome-astra-trading/HEAD/README.md"
+        }
+      ]
+    },
+    "castor639/airglide": {
+      "overview": "原生桌面语音和文字助手，支持云端、本地模型或自定义服务端，适合受控的屏幕辅助和桌面任务。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/castor639/airglide/HEAD/README.md"
+        }
+      ]
+    },
+    "Loop16-art/specialk-windows-game-mod-framework": {
+      "overview": "面向 Windows PC 游戏的图形增强与模组框架，涉及 DirectX、HDR、帧率和延迟分析，适合研究游戏渲染性能。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/Loop16-art/specialk-windows-game-mod-framework/HEAD/README.md"
+        }
+      ]
+    },
+    "flux1811/universal-x86-tuning-utility": {
+      "overview": "面向 Windows 的处理器与 GPU 调校工具，涉及兼容 AMD、Intel 硬件的电压与功耗管理，适合研究性能调节。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/flux1811/universal-x86-tuning-utility/HEAD/README.md"
+        }
+      ]
+    },
+    "veda72/rawaccel-windows": {
+      "overview": "面向 Windows 的鼠标加速度驱动，支持自定义响应曲线与灵敏度，适合研究和调整指针输入行为。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://github.com/veda72/rawaccel-windows/blob/main/ReadMe.md"
+        }
+      ]
+    },
+    "shino369/live2d-from-image": {
+      "overview": "从插画制作 Live2D 角色的 Agent Skill，涵盖 PSD 图层整理、注册、绑定校准和动作验收，适合制作可动角色素材。",
+      "evidence": [
+        {
+          "title": "GitHub 官方 README",
+          "url": "https://raw.githubusercontent.com/shino369/live2d-from-image/HEAD/README.md"
+        }
+      ]
     }
   }
 }

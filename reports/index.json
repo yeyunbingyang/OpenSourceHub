@@ -2,6 +2,21 @@
   "schema_version": 1,
   "reports": [
     {
+      "report_id": "monthly-2026-12-01-probe-20261218T125007Z-local-1",
+      "period_key": "monthly-2026-12-01",
+      "period": "monthly",
+      "title": "开源月报 · 2026-12-01 至 2026-12-31",
+      "coverage_start": "2026-12-01",
+      "coverage_end": "2026-12-31",
+      "data_cutoff_at": "2026-12-18T12:50:07+00:00",
+      "observed_days": 1,
+      "expected_days": 31,
+      "finalized": false,
+      "state_label": "周期进行中 · 覆盖不完整",
+      "path": "reports/monthly/monthly-2026-12-01-probe-20261218T125007Z-local-1.json",
+      "markdown_path": "reports/monthly/monthly-2026-12-01-probe-20261218T125007Z-local-1.md"
+    },
+    {
       "report_id": "monthly-2026-12-01-probe-20261218T033525Z-50218271089-1",
       "period_key": "monthly-2026-12-01",
       "period": "monthly",
@@ -17,6 +32,21 @@
       "markdown_path": "reports/monthly/monthly-2026-12-01-probe-20261218T033525Z-50218271089-1.md"
     },
     {
+      "report_id": "weekly-2026-12-14-probe-20261218T125007Z-local-1",
+      "period_key": "weekly-2026-12-14",
+      "period": "weekly",
+      "title": "开源周报 · 2026-12-14 至 2026-12-20",
+      "coverage_start": "2026-12-14",
+      "coverage_end": "2026-12-20",
+      "data_cutoff_at": "2026-12-18T12:50:07+00:00",
+      "observed_days": 1,
+      "expected_days": 7,
+      "finalized": false,
+      "state_label": "周期进行中 · 覆盖不完整",
+      "path": "reports/weekly/weekly-2026-12-14-probe-20261218T125007Z-local-1.json",
+      "markdown_path": "reports/weekly/weekly-2026-12-14-probe-20261218T125007Z-local-1.md"
+    },
+    {
       "report_id": "weekly-2026-12-14-probe-20261218T033525Z-50218271089-1",
       "period_key": "weekly-2026-12-14",
       "period": "weekly",
@@ -30,6 +60,21 @@
       "state_label": "周期进行中 · 覆盖不完整",
       "path": "reports/weekly/weekly-2026-12-14-probe-20261218T033525Z-50218271089-1.json",
       "markdown_path": "reports/weekly/weekly-2026-12-14-probe-20261218T033525Z-50218271089-1.md"
+    },
+    {
+      "report_id": "daily-2026-12-18-probe-20261218T125007Z-local-1",
+      "period_key": "daily-2026-12-18",
+      "period": "daily",
+      "title": "开源日报 · 2026-12-18",
+      "coverage_start": "2026-12-18",
+      "coverage_end": "2026-12-18",
+      "data_cutoff_at": "2026-12-18T12:50:07+00:00",
+      "observed_days": 1,
+      "expected_days": 1,
+      "finalized": false,
+      "state_label": "周期进行中",
+      "path": "reports/daily/daily-2026-12-18-probe-20261218T125007Z-local-1.json",
+      "markdown_path": "reports/daily/daily-2026-12-18-probe-20261218T125007Z-local-1.md"
     },
     {
       "report_id": "daily-2026-12-18-probe-20261218T033525Z-50218271089-1",
