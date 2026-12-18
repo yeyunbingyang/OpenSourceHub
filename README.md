@@ -6,7 +6,7 @@
 
 [进入在线页面](https://yeyunbingyang.github.io/OpenSourceHub/) · [Pages 部署记录](https://github.com/yeyunbingyang/OpenSourceHub/actions/workflows/pages.yml)
 
-> 数据源：每项资源一份 Markdown 档案 + `registry.json` 结构化索引；`index.html` 由构建脚本生成，可离线直接打开，不依赖服务器或第三方 CDN。当前共登记 **42** 个项目，覆盖 **12** 个功能分类。
+> 数据源：每项资源一份 Markdown 档案 + `registry.json` 结构化索引；`index.html` 由构建脚本生成，可离线直接打开，不依赖服务器或第三方 CDN。当前共登记 **43** 个项目，覆盖 **12** 个功能分类。
 
 ## 界面与功能
 
