@@ -2,7 +2,7 @@
 
 - 编号：OSH-000045
 - 登记时间：2026-12-19T00:00:00+08:00
-- 一级分类 / 二级分类：知识与资源 / tutorials
+- 一级分类 / 二级分类：游戏开发 / pixel-art
 - 资源类型：知识资源
 - 平台：Windows、Web
 - 标签：像素游戏、像素艺术、HD-2D、Sprite Sheet、等距地图、2.5D、Three.js、Godot、Agent Workflow
