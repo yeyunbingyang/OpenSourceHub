@@ -162,6 +162,15 @@ def main():
         if c["status"]=="approved":
             require(any(p["id"]==c.get("resource_id") for p in data["resources"]),"Missing approved resource")
     page=page.replace("__BUNDLE__",json.dumps(bundle,ensure_ascii=False,indent=2).replace("<",r"\u003c"))
+    prompts=json.loads((ROOT/"prompts/prompts.json").read_text(encoding="utf-8"))
+    require(prompts.get("schema_version")==1 and isinstance(prompts.get("prompts"),list),"Invalid prompt library schema")
+    prompt_ids=set()
+    for item in prompts["prompts"]:
+        require(all(isinstance(item.get(k),str) and item[k].strip() for k in ("id","title","category","description","content")),"Invalid prompt entry")
+        require(item["id"] not in prompt_ids,"Duplicate prompt ID")
+        prompt_ids.add(item["id"])
+        require(isinstance(item.get("tags"),list) and all(isinstance(tag,str) and tag.strip() for tag in item["tags"]),"Invalid prompt tags")
+    page=page.replace("__PROMPTS__",json.dumps(prompts,ensure_ascii=False,indent=2).replace("<",r"\u003c"))
     target=ROOT/"index.html"
     if args.check:
         require(target.is_file(), "Missing index.html; run python scripts/build.py")
