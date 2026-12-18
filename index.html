@@ -18871,11 +18871,11 @@ function graph(){
  const cv=$('#atlas'),ctx=cv.getContext('2d'),note=$('#graph-note');
  let W=1,H=1,dpr=1,yaw=.2,pitch=.10,zoom=1,auto=!matchMedia('(prefers-reduced-motion: reduce)').matches,raf,drag=null,hover=null,drawn=[],time=0;
  const counts=cats.map(c=>resources.filter(p=>p.category===c).length),maxCount=Math.max(1,...counts);
- const nodes=cats.map((c,i)=>{const theta=i*Math.PI*(3-Math.sqrt(5)),yy=1-2*(i+.5)/cats.length,rr=Math.sqrt(1-yy*yy),count=counts[i];return {label:c,count,x:Math.cos(theta)*150,y:yy*150,z:Math.sin(theta)*150,r:count?7+18*Math.sqrt(count/maxCount):5,color:palette[i%palette.length],href:lib(c),empty:count===0}});
+ const nodes=cats.map((c,i)=>{const theta=i*Math.PI*(3-Math.sqrt(5)),yy=1-2*(i+.5)/cats.length,rr=Math.sqrt(1-yy*yy),count=counts[i];return {label:c,count,x:Math.cos(theta)*150,y:yy*150,z:Math.sin(theta)*150,r:count?7+11*Math.sqrt(count/maxCount):5,color:palette[i%palette.length],href:lib(c),empty:count===0}});
  drawCategoryPie();
  function resize(){const rect=cv.getBoundingClientRect();W=rect.width;H=rect.height;dpr=Math.min(devicePixelRatio||1,2);cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr)}
  const ro=new ResizeObserver(resize);ro.observe(cv);resize();
- function project(n){let x=n.x*Math.cos(yaw)+n.z*Math.sin(yaw),z=-n.x*Math.sin(yaw)+n.z*Math.cos(yaw),y=n.y*Math.cos(pitch)-z*Math.sin(pitch);z=n.y*Math.sin(pitch)+z*Math.cos(pitch);const s=460/(460+z)*zoom*Math.min(W/520,H/365);return {...n,s,sx:W*.5+x*s,sy:H*.5+y*s,z,r:Math.max(4,n.r*s)}}
+ function project(n){let x=n.x*Math.cos(yaw)+n.z*Math.sin(yaw),z=-n.x*Math.sin(yaw)+n.z*Math.cos(yaw),y=n.y*Math.cos(pitch)-z*Math.sin(pitch);z=n.y*Math.sin(pitch)+z*Math.cos(pitch);const s=460/(460+z)*zoom*Math.min(W/520,H/365);return {...n,s,sx:W*.5+x*s,sy:H*.5+y*s,z,r:Math.min(18,Math.max(4,n.r*s))}}
  function paint(ts){
   if(auto&&!drag&&!hover)yaw+=Math.min(35,ts-(time||ts))*.00024;time=ts;
   ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);
