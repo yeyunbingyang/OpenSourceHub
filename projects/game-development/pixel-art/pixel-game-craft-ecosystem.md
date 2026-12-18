@@ -45,7 +45,7 @@ Pixel Game Craft 是 OpenSourceHub 内部的像素游戏制作专题，不是一
 
 ### 5. 既有像素 Agent Skill
 
-[Pixelcore（OSH-000027）](../../../ai-agents/skills-mcp/pixelcore.md) 仍作为通用像素艺术 Agent Skill 入口保留。它与三个专用制作项目互补，不重复登记或替代它们。
+[Pixelcore（OSH-000027）](../../ai-agents/skills-mcp/pixelcore.md) 仍作为通用像素艺术 Agent Skill 入口保留。它与三个专用制作项目互补，不重复登记或替代它们。
 
 ## 官方仓库、网站及软件下载
 
@@ -91,4 +91,4 @@ Pixel Game Craft 是 OpenSourceHub 内部的像素游戏制作专题，不是一
 - [OSH-000042 动态环境](pixel-water-and-25d-layers.md)
 - [OSH-000043 Three.js](../../graphics-3d/threejs/threejs.md)
 - [OSH-000044 Godot](../engines/godot.md)
-- [OSH-000027 Pixelcore](../../../ai-agents/skills-mcp/pixelcore.md)
+- [OSH-000027 Pixelcore](../../ai-agents/skills-mcp/pixelcore.md)
