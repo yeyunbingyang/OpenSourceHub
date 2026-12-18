@@ -65,7 +65,7 @@ V3 除了人形角色，还加入参数化四足动物角色工作流，覆盖�
 
 - 场景制作：[OSH-000041 nb3-pixel-scene-craft](nb3-pixel-scene-craft.md)
 - 水面与 2.5D：[OSH-000042 pixel-water-and-25d-layers](pixel-water-and-25d-layers.md)
-- 像素艺术 Agent 技能：[OSH-000027 Pixelcore](../../../ai-agents/skills-mcp/pixelcore.md)
-- 引擎：[OSH-000043 Three.js](../../../../graphics-3d/threejs/threejs.md)、[OSH-000044 Godot](../../engines/godot.md)
+- 像素艺术 Agent 技能：[OSH-000027 Pixelcore](../../ai-agents/skills-mcp/pixelcore.md)
+- 引擎：[OSH-000043 Three.js](../../graphics-3d/threejs/threejs.md)、[OSH-000044 Godot](../../engines/godot.md)
 - 专题总览：[OSH-000045 Pixel Game Craft](pixel-game-craft-ecosystem.md)
 - 上游许可证：https://github.com/cayden970207/nb3-pixel-character-craft/blob/main/LICENSE
