@@ -6,23 +6,28 @@
 
 [进入在线页面](https://yeyunbingyang.github.io/OpenSourceHub/) · [Pages 部署记录](https://github.com/yeyunbingyang/OpenSourceHub/actions/workflows/pages.yml)
 
-首次使用须完成 GitHub Pages 部署；若出现 404，请检查部署工作流是否成功。
+> 数据源：每项资源一份 Markdown 档案 + `registry.json` 结构化索引；`index.html` 由构建脚本生成，可离线直接打开，不依赖服务器或第三方 CDN。当前共登记 **36** 个项目，覆盖 **12** 个功能分类。
 
-## 阶段 05 · 智能资源管理
+## 界面与功能
 
-保留原有界面与上游版本追踪；新增公开 Stars / URL 批量采集、分类建议、待审核中心、显式批准及导出。
+- **发现（首页）**：浅蓝主题与 Canvas 三维资源图谱，支持搜索、按分类和平台浏览；图谱最多显示最近收录的 80 项。
+- **资源库**：双列卡片网格，支持关键词、子分类、资源类型、平台、状态筛选与排序；卡片展示 Stars 快照、分类标签、版本、协议、平台与收录日期，点击进入离线详情档案。
+- **GitHub 热门项目**：左侧榜单导航（日榜 / 周榜 / 月榜 / 新项目 / 总榜 / 全部历史），右侧为排名卡片与可展开的 GPT 项目研究报告；仅展示 GitHub Trending 日/周/月榜、Stars 总榜、新项目搜索与历史报告，标注快照时间、统计口径与数据来源链接。
+- **详情与档案**：完整离线 Markdown 档案、官方来源、安装包信息与相关项目；未登记已核实 Windows 安装包时明确提示。
+- **维护入口**：软件中心、下载中心、版本中心、待审核中心与管理规范保留在页脚，旧入口继续兼容。
 
 ## 快速入口
 
-- [HTML 可视化资源库](index.html)
 - [在线资源中心（GitHub Pages）](https://yeyunbingyang.github.io/OpenSourceHub/)
+- [HTML 可视化资源库](index.html)
 - [项目与软件分类规范](categories/README.md)
 - [统一注册索引](registry.json)
 - [新增资源模板](templates/resource.md)
-- [Agent 统一维护入口](AGENTS.md)
-- [开发工作流与技能来源](docs/development-workflow.md)
+- [Agent 维护入口](AGENTS.md)
 - [界面设计规范](DESIGN.md)
 - [维护与 Pages 部署手册](docs/maintenance.md)
+- [开发工作流与技能来源](docs/development-workflow.md)
+- [界面模板](templates/index.html)
 - [建设版本记录](docs/versions.json)
 - [上游检测快照](updates.json)
 - [待审核队列](inbox.json)
@@ -31,6 +36,8 @@
 - [自动校验记录](https://github.com/yeyunbingyang/OpenSourceHub/actions)
 
 ## 已登记资源
+
+下表由 `python scripts/build.py` 根据 `registry.json` 自动同步，请勿手工修改。每行“名称”链接指向对应 Markdown 档案。
 
 <!-- catalog:begin -->
 | 名称 | 项目说明 | 使用场景 | 功能分类 | 资源类型 | 登记日期 | 下载 |
@@ -75,6 +82,26 @@
 
 ## 维护方式
 
-每个资源只建立一份 Markdown 档案；`registry.json` 管理项目说明、使用场景、分类、平台、登记时间及下载等结构化字段。README 的已登记资源表由构建脚本自动同步。编辑后运行 `python scripts/build.py` 重新生成 `index.html`，并执行 `python scripts/build.py --check`。GitHub Actions 自动检查并构建 HTML artifact。HTML 支持直接在本地浏览器打开，不依赖服务器或第三方 CDN。GitHub Pages 使用专用 pages.yml 工作流发布，首次部署需在 Settings → Pages 选择 GitHub Actions。
+1. 先阅读 [AGENTS.md](AGENTS.md)、[分类规范](categories/README.md)、[registry.json](registry.json) 与 [新增资源模板](templates/resource.md)。
+2. 新增资源时在 `projects/<一级分类>/<二级分类>/<slug>.md` 建立档案（须含“## 使用场景”），并在 `registry.json` 追加登记；更新资源时保留首次登记时间与历史版本。
+3. 修改后运行构建与校验：
 
-不在本仓库转载第三方安装包，仅登记官方来源。登记不代表已安装或通过安全审计。
+```bash
+python scripts/build.py
+python scripts/build.py --check
+python -m unittest discover -s scripts -p 'test_*.py'
+```
+
+4. 本地预览：在仓库根目录运行 `python -m http.server 8765`，浏览 `http://127.0.0.1:8765/index.html`。
+
+### 数据原则
+
+- 每个资源只建立一份 Markdown 档案，`registry.json` 维护名称、说明、使用场景、分类、类型、平台、标签、协议、版本与官方来源等结构化字段。
+- 不在本仓库转载第三方安装包，只登记官方来源与已核实的固定版本下载；登记不代表已安装、实机测试或安全审计，新资源默认状态为「待测试」。
+- Stars、Forks 与周期增量为查询快照，非实时值；下载前请核对官方发布说明、签名、哈希与系统兼容性。
+
+### 自动化
+
+- **Catalog validation**（`.github/workflows/catalog.yml`）：推送与 PR 时运行单元测试、`build.py --check`、重建一致性检查与浏览器走查，并上传 HTML 产物。
+- **Deploy OpenSourceHub to Pages**（`.github/workflows/pages.yml`）：`index.html` 或工作流文件变更推送至 `main`、或手动触发时，发布静态站点到 GitHub Pages。首次部署需在仓库 Settings → Pages 将来源设为 **GitHub Actions**。
+- `updates.json` 不再由定时工作流刷新；需要更新版本与 Stars 快照时，在本地运行 `python scripts/track_releases.py` 后执行 `python scripts/build.py`，并一并提交 `updates.json` 与 `index.html`。
