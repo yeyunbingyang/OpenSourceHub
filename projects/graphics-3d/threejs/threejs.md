@@ -1,6 +1,6 @@
 # Three.js｜Web 端 3D 图形引擎
 
-- 编号：OSH-000040
+- 编号：OSH-000043
 - 登记时间：2026-12-19T00:00:00+08:00
 - 一级分类 / 二级分类：3D 与图形 / threejs
 - 资源类型：开源项目、框架/库
@@ -64,7 +64,7 @@ WebGL / WebGPU 实际能力受浏览器、显卡驱动、系统图形设置和�
 
 ## 相关项目及官方来源
 
-- 场景制作：[OSH-000038 nb3-pixel-scene-craft](../../game-development/pixel-art/nb3-pixel-scene-craft.md)
-- 水面与 2.5D：[OSH-000039 pixel-water-and-25d-layers](../../game-development/pixel-art/pixel-water-and-25d-layers.md)
-- 专题总览：[OSH-000042 Pixel Game Craft](../../game-development/pixel-art/pixel-game-craft-ecosystem.md)
+- 场景制作：[OSH-000041 nb3-pixel-scene-craft](../../game-development/pixel-art/nb3-pixel-scene-craft.md)
+- 水面与 2.5D：[OSH-000042 pixel-water-and-25d-layers](../../game-development/pixel-art/pixel-water-and-25d-layers.md)
+- 专题总览：[OSH-000045 Pixel Game Craft](../../game-development/pixel-art/pixel-game-craft-ecosystem.md)
 - 上游许可证：https://github.com/mrdoob/three.js/blob/dev/LICENSE
