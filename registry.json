@@ -2352,6 +2352,106 @@
         ]
       },
       "downloads": []
+    },
+    {
+      "id": "OSH-000046",
+      "name": "Cinetic",
+      "category": "ai-agents",
+      "subcategory": "skills-mcp",
+      "types": [
+        "开源项目",
+        "插件",
+        "知识资源"
+      ],
+      "platforms": [
+        "Codex CLI",
+        "Claude Code",
+        "Agent Skills"
+      ],
+      "tags": [
+        "Motion Design",
+        "视频制作",
+        "Agent Skill",
+        "Remotion",
+        "FFmpeg",
+        "动画",
+        "产品发布视频"
+      ],
+      "registered_at": "2026-12-19T01:12:00+08:00",
+      "status": "待测试",
+      "license": "MIT",
+      "version": "v3.0.0",
+      "description": "面向编码代理的运动设计技能与工具包。Cinetic Studio 可根据自然语言 brief 辅助完成视频脚本、动画、配乐剪辑与导出检查，并交付可编辑源代码；同时提供 Codex、Claude Code 插件及 Remotion 工具包。",
+      "repository": "https://github.com/Leonxlnx/cinetic",
+      "release": "https://github.com/Leonxlnx/cinetic/releases/tag/v3.0.0",
+      "latest": "https://github.com/Leonxlnx/cinetic/releases/latest",
+      "download": "https://github.com/Leonxlnx/cinetic/releases/download/v3.0.0/cinetic-studio.skill",
+      "sha256": "ba8372e6d859de1923996a1ce0d093725564d9da356bb9c6fb852bbfe5386be0",
+      "document": "projects/ai-agents/skills-mcp/cinetic.md",
+      "use_cases": [
+        "让 Codex 或 Claude Code 根据产品 brief 制作发布视频、功能演示和产品更新短片",
+        "将产品概念、技术原理或功能差异转化为带动画、配乐和字幕的解释视频",
+        "在已有 Remotion 项目中复用 Cinetic 2 工具包，或用 Studio 创建可编辑的动画源文件",
+        "在本地通过示例工程学习动效、合成、节奏审查、音频对比与视频导出检查"
+      ],
+      "summary": "面向编码代理的运动设计技能与工具包。Cinetic Studio 可根据自然语言 brief 辅助完成视频脚本、动画、配乐剪辑与导出检查，并交付可编辑源代码。",
+      "content_updated_at": "2026-12-19T01:12:00+08:00",
+      "media": [],
+      "related_ids": [],
+      "tag_groups": {
+        "function": [
+          "Motion Design",
+          "视频制作",
+          "动画",
+          "产品发布视频"
+        ],
+        "technology": [
+          "Agent Skill",
+          "Remotion",
+          "FFmpeg",
+          "Codex",
+          "Claude Code"
+        ]
+      },
+      "highlights": [
+        "自然语言 brief 转视频脚本与镜头规划",
+        "动效、文字排版、合成与遮罩工具",
+        "配乐、音效试听与节奏审查",
+        "导出检查并保留可编辑源代码",
+        "提供 Codex CLI、Claude Code 与独立 Skill 安装方式"
+      ],
+      "requirements": [
+        "Python 3.10+",
+        "FFmpeg（包含 libx264 与 ffprobe）",
+        "完整本地工具依赖可选：numpy、scipy、skia-python、uharfbuzz、opencv-python-headless"
+      ],
+      "downloads": [
+        {
+          "name": "cinetic-studio.skill",
+          "url": "https://github.com/Leonxlnx/cinetic/releases/download/v3.0.0/cinetic-studio.skill",
+          "platform": "Agent Skills",
+          "arch": "any",
+          "kind": "skill",
+          "version": "v3.0.0",
+          "sha256": "ba8372e6d859de1923996a1ce0d093725564d9da356bb9c6fb852bbfe5386be0",
+          "sha256_source": "official_release_metadata",
+          "primary": true,
+          "release": "https://github.com/Leonxlnx/cinetic/releases/tag/v3.0.0"
+        },
+        {
+          "name": "cinetic-studio.zip",
+          "url": "https://github.com/Leonxlnx/cinetic/releases/download/v3.0.0/cinetic-studio.zip",
+          "platform": "Agent Skills",
+          "arch": "any",
+          "kind": "archive",
+          "version": "v3.0.0",
+          "size_bytes": 227749,
+          "sha256": "ba8372e6d859de1923996a1ce0d093725564d9da356bb9c6fb852bbfe5386be0",
+          "sha256_source": "official_release_metadata",
+          "primary": false,
+          "release": "https://github.com/Leonxlnx/cinetic/releases/tag/v3.0.0"
+        }
+      ]
     }
   ]
 }
