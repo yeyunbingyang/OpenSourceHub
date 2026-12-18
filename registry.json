@@ -787,7 +787,7 @@
       "website": "https://learn.microsoft.com/windows/powertoys/",
       "release": "https://github.com/microsoft/PowerToys/releases/tag/v0.102.3290",
       "latest": "https://github.com/microsoft/PowerToys/releases/latest",
-      "document": "projects/system-tools/utilities/PowerToys.md",
+      "document": "projects/system-tools/utilities/powertoys.md",
       "use_cases": [
         "自定义窗口布局和多显示器工作区",
         "快速启动应用、文件和命令",
@@ -1163,6 +1163,73 @@
         "需要 Google Stitch 服务与 Stitch MCP",
         "需按官方说明配置 API Key 或 OAuth，密钥只保存在本地配置/环境变量，不得提交到仓库",
         "服务可用性及配额以 Google Stitch 官方说明为准"
+      ],
+      "downloads": []
+    },
+    {
+      "id": "OSH-000014",
+      "name": "Frontend Design（Anthropic Skills）",
+      "category": "frontend-design",
+      "subcategory": "design-systems",
+      "types": [
+        "知识资源",
+        "开源项目"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "Frontend Design",
+        "Agent Skill",
+        "UI 设计",
+        "视觉层级",
+        "排版"
+      ],
+      "registered_at": "2026-12-18T12:00:00+08:00",
+      "status": "待测试",
+      "license": "具体技能目录未单独声明（以仓库说明为准）",
+      "version": "main（滚动分支）",
+      "description": "Anthropic Skills 仓库中的 frontend-design 技能，指导 Agent 在实现界面前先明确产品内容、视觉方向、排版和设计约束，再完成实现与自评。",
+      "repository": "https://github.com/anthropics/skills",
+      "latest": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+      "document": "projects/frontend-design/design-systems/frontend-design.md",
+      "use_cases": [
+        "在前端开发开始前明确视觉方向和页面结构",
+        "避免套用通用模板、默认渐变和无差异卡片布局",
+        "将内容层级、排版、色彩和交互要求纳入实现计划",
+        "在完成界面后进行设计自评并结合浏览器验收"
+      ],
+      "summary": "Anthropic Skills 仓库中的 frontend-design 技能，指导 Agent 在实现界面前先明确产品内容、视觉方向、排版和设计约束，再完成实现与自评。",
+      "content_updated_at": "2026-12-18T12:00:00+08:00",
+      "media": [],
+      "related_ids": [
+        "OSH-000011",
+        "OSH-000012",
+        "OSH-000013"
+      ],
+      "tag_groups": {
+        "function": [
+          "Frontend Design",
+          "UI 设计",
+          "视觉层级"
+        ],
+        "technology": [
+          "Agent Skill",
+          "排版"
+        ]
+      },
+      "highlights": [
+        "内容与真实用户任务优先",
+        "先确定风格方向，再制定排版和视觉系统",
+        "关注层级、空间、组件与真实内容",
+        "实现后进行视觉自评，不替代真实用户路径测试"
+      ],
+      "requirements": [
+        "按 Agent 平台官方 Skills 规范获取和安装",
+        "安装前阅读技能指令及其引用资源",
+        "技能目录独立许可证和固定版本尚未核实"
       ],
       "downloads": []
     }
