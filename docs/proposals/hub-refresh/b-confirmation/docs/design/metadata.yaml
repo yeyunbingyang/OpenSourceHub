@@ -1,0 +1,16 @@
+{
+  "version": "b-1.1-draft",
+  "source": "用户选择 B，保留原首页首屏；最新要求取消饼图及图例；设计确认待定",
+  "cover": {
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    }
+  },
+  "sha256": {
+    "DESIGN.md": "1108a8bfe675fb22d8c248d54368985cea1db545391ac58871e630d6b18093e1",
+    "DESIGN.zh.md": "10e83740d3e73640ff91771d3ea91695c2391e2357722602c67d5cf60f40a381",
+    "index.html": "967f90aa86be6440c2ef8404034174b4d186d47112ed00ee071cc53b129d2eff",
+    "cover.webp": "8baadf0fcffdb3065b0df5866dbdca4e419b0018cbdd0b2ed7b1a68a9a8e8818"
+  }
+}

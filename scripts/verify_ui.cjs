@@ -15,7 +15,13 @@ const path=require('node:path'),fs=require('node:fs'),assert=require('node:asser
  await page.goto(root);
  await page.getByRole('heading',{name:'探索开源世界'}).waitFor();
  await page.locator('#atlas').waitFor();
- await page.locator('#pause').click();await page.locator('#zoomin').click();await page.locator('#zoomout').click();await page.locator('#reset').click();
+ assert.equal(await page.locator('#category-pie,#category-legend,.graph-insights').count(),0);
+ assert.equal(await page.locator('#search').count(),1);
+ assert((await page.locator('.hero p').first().innerText()).includes('发现值得收藏的开源项目与软件'));
+ await page.locator('#reset').click();
+ const box=await page.locator('#atlas').boundingBox();
+ if(box){await page.mouse.move(box.x+box.width*0.5,box.y+box.height*0.5);await page.mouse.move(box.x+box.width*0.8,box.y+box.height*0.3);}
+ await page.locator('#reset').click();
  assert.equal(await page.locator('#category-nav a').count(),data.categories.length+1);
  fs.mkdirSync('verification',{recursive:true});await page.screenshot({path:'verification/desktop.png',fullPage:true});
  await page.getByRole('textbox',{name:'全局搜索'}).fill(p.name);
@@ -57,12 +63,18 @@ const path=require('node:path'),fs=require('node:fs'),assert=require('node:asser
    if(hash==='rules'){await frame.getByRole('button',{name:'登记模板'}).click();await frame.locator('#rulebody').getByRole('heading',{name:'资源名称',exact:true}).waitFor()}
  }
  await page.goto(root+'#prompts');
- await page.getByRole('heading',{name:'提示词库',exact:true}).waitFor();
- assert.equal(await page.locator('.prompt-card').count(),JSON.parse(fs.readFileSync('prompts/prompts.json','utf8')).prompts.length);
- await page.locator('[data-copy-prompt]').first().click();
+ await page.getByRole('heading',{name:'提示词',exact:true}).waitFor({timeout:2500});
+ const prompts=JSON.parse(fs.readFileSync('prompts/prompts.json','utf8')).prompts;
+ assert.equal(prompts.length,1);
+ assert.equal(await page.locator('#prompt-q,#prompt-category,#prompt-copy-visible').count(),0);
+ assert.equal(await page.locator('#prompt-text').textContent(),prompts[0].content);
+ await page.evaluate(()=>Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:async text=>{window.copiedPrompt=text}}}));
+ await page.locator('#copy-current').focus();await page.keyboard.press('Enter');
  await page.getByRole('status').filter({hasText:'已复制'}).waitFor();
- await page.locator('#prompt-q').fill('分类图谱');
- assert.equal(await page.locator('.prompt-card').count(),1);
+ assert.equal(await page.evaluate(()=>window.copiedPrompt),prompts[0].content);
+ await page.evaluate(()=>{Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:async()=>{throw new Error('模拟权限拒绝')}}});document.execCommand=()=>false});
+ await page.locator('#copy-current').click();await page.getByRole('status').filter({hasText:'Ctrl+C'}).waitFor();
+ assert.equal(await page.evaluate(()=>getSelection().toString()),prompts[0].content);
  await page.screenshot({path:'verification/prompts.png',fullPage:true});
  await page.setViewportSize({width:390,height:844});await page.goto(root+'#home');
  await page.getByRole('heading',{name:'探索开源世界'}).waitFor();

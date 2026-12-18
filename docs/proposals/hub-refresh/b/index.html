@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenSourceHub · B 阅读式</title>
+<style>
+:root{--ink:#142c49;--muted:#506782;--line:#dce6ef;--blue:#1556bc;--pale:#edf5ff;--paper:#f5f8fc}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--paper);font:15px/1.65 "Microsoft YaHei","PingFang SC",system-ui,sans-serif;color:var(--ink)}
+a{color:var(--blue);text-decoration-thickness:1px;text-underline-offset:3px}
+button,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid #2673de;outline-offset:3px}
+.top{background:white;border-bottom:1px solid var(--line)}
+.bar,.wrap{max-width:1216px;margin:auto;padding-inline:28px}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:66px}
+.brand{font-weight:760;font-size:19px;color:var(--ink);text-decoration:none}
+.nav{display:flex;flex-wrap:wrap;gap:6px;padding-block:10px}
+.nav a{border-radius:6px;color:#43607d;padding:7px 11px;text-decoration:none}
+.nav [aria-current="page"]{background:#e9f2ff;color:#174fa5;font-weight:650}
+.wrap{padding-block:32px 52px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(27px,4vw,43px);line-height:1.2;letter-spacing:-.04em}
+h2{font-size:21px;line-height:1.35}
+h3{font-size:18px;line-height:1.4}
+.lead{color:var(--muted);margin:10px 0 24px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:12px}
+.home{display:grid;grid-template-columns:minmax(0,1fr) 294px;gap:18px;align-items:stretch}
+.chart{padding:21px;min-width:0}
+.title-row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.control{border:1px solid #bbcede;background:#fff;border-radius:6px;padding:5px 12px;color:#26496e}
+.control:hover,.legend button:hover{background:#f0f7ff}
+.plot{position:relative;isolation:isolate;min-height:295px;margin-top:10px;overflow:hidden;background:#f1f7ff;border-radius:9px;touch-action:pan-y}
+.orbit,.core,.bubble{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
+.orbit{width:72%;height:72%;border:1px solid #c7d9ed;border-radius:50%;pointer-events:none}
+.orbit.inner{width:53%;height:50%}
+.core{background:#d8eaff;border:1px solid #afc9ec;padding:7px 12px;border-radius:14px;font-size:13px;text-align:center;pointer-events:none}
+.bubble{height:var(--size);min-width:var(--size);width:max-content;border:2px solid #fff;color:#21466f;background:var(--fill);border-radius:100px;padding:0 9px;font-size:13px;box-shadow:0 2px 8px #234e8020;font-weight:650}
+.bubble[aria-pressed="true"]{outline:2px solid #235a98}
+.feedback{min-height:1.65em;margin-top:9px;color:var(--muted)}
+.share{padding:21px}
+.ring{width:126px;height:126px;border-radius:50%;margin:17px auto 12px;display:grid;place-items:center;background:conic-gradient(#4279db 0 37.5%,#279b90 37.5% 62.5%,#d7833f 62.5% 81.25%,#8a77cb 81.25% 93.75%,#8398ad 93.75%)}
+.ring span{background:#fff;border-radius:50%;width:91px;height:91px;display:grid;place-content:center;text-align:center;line-height:1.25;color:var(--muted);font-size:12px}
+.ring strong{font-size:27px;color:var(--ink)}
+.legend{list-style:none;padding:0;margin:0}
+.legend button{width:100%;background:none;border:0;border-bottom:1px solid #eaf0f6;padding:5px 2px;display:grid;grid-template-columns:10px 1fr auto;align-items:center;gap:9px;text-align:left;font-size:13px}
+.legend i{width:8px;height:8px;border-radius:50%;background:var(--swatch)}
+.legend button[aria-pressed="true"]{color:#184e94;background:#ecf4ff}
+.resource{margin-top:18px;padding:15px 20px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.resource a{white-space:nowrap}
+.reports{display:grid;grid-template-columns:160px minmax(0,1fr);gap:24px;align-items:start}
+.ranks{display:grid;gap:2px}
+.ranks button{text-align:left;background:transparent;border:0;border-radius:7px;padding:8px 11px}
+.ranks button[aria-pressed="true"]{background:#e3efff;color:#194f9f;font-weight:670}
+.report-heading{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px;margin-bottom:13px}
+.meta{color:var(--muted);font-size:13px}
+.record{padding:19px 22px;margin-bottom:12px}
+.record-grid{display:grid;grid-template-columns:38px minmax(0,1fr) 126px;gap:14px;align-items:start}
+.position{font-weight:700;font-size:20px;color:#527cae;font-variant-numeric:tabular-nums}
+.record p{margin-top:6px}
+.record .facts{text-align:right;color:var(--muted);font-size:13px}
+.facts strong{display:block;color:var(--ink);font-size:15px}
+.record details{margin:12px 0 0 52px}
+summary{cursor:pointer;color:var(--blue);width:fit-content}
+details p{color:var(--muted)}
+.prompt-sheet{padding:23px max(18px,3vw);max-width:860px}
+.primary{background:#1657bb;border:1px solid #1657bb;color:white;border-radius:6px;padding:8px 13px;font-weight:670;white-space:nowrap}
+.primary:hover{background:#124891}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f2f6fb;border:1px solid #e0e9f1;border-radius:8px;padding:19px;margin:16px 0 0;font:inherit;line-height:1.75;color:#203b58}
+@media(max-width:840px){.home{grid-template-columns:minmax(0,1fr) 215px}.share,.chart{padding:15px}.record-grid{grid-template-columns:28px minmax(0,1fr) 84px}.record details{margin-left:42px}}
+@media(max-width:620px){.bar,.wrap{padding-inline:15px}.bar{align-items:flex-start;flex-direction:column;padding-block:12px;gap:4px}.nav{padding:0}.nav a{padding:5px 8px}.wrap{padding-top:24px}.home,.reports{grid-template-columns:1fr;gap:11px}.share{display:grid;grid-template-columns:94px 1fr;gap:4px 12px;align-items:center}.share h2{grid-column:1/-1}.ring{width:87px;height:87px;margin:0}.ring span{width:62px;height:62px}.ring strong{font-size:22px}.plot{min-height:245px}.resource{padding:13px}.ranks{display:flex;flex-wrap:wrap}.ranks button{padding:5px 8px}.record{padding:12px}.record-grid{grid-template-columns:26px minmax(0,1fr);gap:5px 9px}.record .facts{grid-column:2;text-align:left}.facts strong{display:inline}.record details{margin-left:35px}.prompt-sheet{padding:14px}.prompt-sheet .title-row{align-items:flex-start;flex-wrap:wrap}}
+</style>
+</head>
+<body>
+<header class="top"><div class="bar"><a class="brand" href="#home">OpenSourceHub</a><nav class="nav" aria-label="预览视图"><a href="#home" data-nav="home">发现</a><a href="#reports" data-nav="reports">GitHub 热门项目</a><a href="#prompts" data-nav="prompts">更新提示词</a></nav></div></header>
+<main class="wrap">
+<section data-view="home">
+<h1>探索开源项目</h1><p class="lead">从功能方向进入资源库。以下使用演示数据。</p>
+<div class="home"><div class="panel chart">
+<div class="title-row"><h2>功能图谱</h2><button class="control" type="button" id="reset">复位视角</button></div>
+<div class="plot" id="plot" aria-label="可水平拖动的分类图谱"><div class="orbit"></div><div class="orbit inner"></div><div class="core">分类图谱</div></div>
+<p class="feedback" id="graph-status" aria-live="polite">拖动调整视角，或选择分类查看项目。</p>
+</div><aside class="panel share" aria-label="分类占比"><h2>分类占比</h2><div class="ring" aria-hidden="true"><span><strong>36</strong>个项目</span></div><ul class="legend" id="legend"></ul></aside>
+</div>
+<div class="panel resource"><div><strong id="selected-name">全部分类</strong><div class="meta" id="selected-caption">36 个项目 · 演示资源索引</div></div><a href="#reports" id="selected-link">查看项目示例</a></div>
+</section>
+<section data-view="reports" hidden>
+<h1>GitHub 热门项目</h1><p class="lead">先读项目是什么、能做什么。需要细节时再展开。</p>
+<div class="reports"><nav class="ranks" id="ranks" aria-label="榜单周期"></nav><div><div class="report-heading"><h2 id="report-title">日榜</h2><span class="meta">演示榜单 · 非实时数据</span></div><div id="records"></div></div></div>
+</section>
+<section data-view="prompts" hidden>
+<h1>更新提示词</h1><p class="lead">复制到具有仓库写入权限的网页端 GPT 会话。</p>
+<div class="panel prompt-sheet"><div class="title-row"><h2>更新 GitHub 热门项目</h2><button class="primary" type="button" id="copy">复制提示词</button></div><pre data-prompt-text>请直接维护 https://github.com/yeyunbingyang/OpenSourceHub 仓库的「GitHub 热门项目」。我会给你 GitHub 仓库链接，或指定日榜、周榜、月榜、新项目榜、Stars 总榜中的一个或多个榜单。
+
+先确认当前会话能读取和写入目标仓库，再读取远端最新默认分支、AGENTS.md、docs/intelligence-v07.md 和相关脚本。确认现有榜单口径、数据格式及页面的说明字段。我的输入只指定仓库链接时，只补这些项目的说明。只指定榜单时，更新指定榜单并为新上榜项目补说明。目标不明确时，先问我要更新哪些项目或榜单。
+
+补写项目说明
+1. 以仓库全名定位项目，核实官方 README、文档或发布说明。用简明中文写清它是什么、解决什么问题和一个典型用途，保留可核查的官方来源。无法核实的功能不要写入。
+2. 按仓库现有结构更新 `intelligence/research.json` 中对应项目，保留其他项目及同一条目已有的有效研究信息。核对当前代码用于卡片默认显示的字段。已支持直接显示时验证卡片简述；如果当前版本仍将研究说明收入折叠区，汇报当前显示位置，界面改动另行处理。
+3. 项目尚未出现在榜单时说明情况。补写研究资料不会产生虚构排名，也不把项目自动加入正式资源库。
+
+更新指定榜单
+1. 按 `intelligence/sources.json` 和现有脚本的来源及时间口径采集公开数据。保留采集时间、榜单来源、周期、原始排名、仓库全名及实际查到的 Stars 等字段。缺失值按现有格式记录；榜单不完整时标记实际状态，保留最近可用快照，不以空或不全的结果冒充成功。
+2. 使用现有批次及归档流程写入采集结果。若使用脚本，先创建符合规范的新批次，再用 `python -B -m scripts.intelligence.archive --input &lt;本次批次文件&gt;` 更新快照和索引。保留历史批次与已归档的 JSON、Markdown；按仓库身份去重，避免覆盖更新期间产生的远端改动。
+
+写入与确认
+1. 按仓库流程运行 `python -B scripts/build.py` 和 `python -B scripts/build.py --check`，检查差异及对应页面。只提交本次的榜单或研究数据，以及脚本要求同步的生成产物。
+2. 使用当前会话已授权的 GitHub 写入方式提交变更。仓库规则要求走拉取请求时，按该流程提交并给我链接；能提交到授权目标时，回读远端提交和变更文件确认写入。若目标分支已更新，先复核最新内容并保留他人的改动，再继续。
+3. 汇报更新了哪些项目或榜单、写到哪个分支、相关提交或拉取请求链接，以及实际执行的检查。会话缺少写权限、无法生成或校验必需文件、或写入失败时，明确说哪些内容未写入；拉取请求待合并和 Pages 待发布均按实际状态说明。</pre><p class="feedback" id="copy-status" role="status"></p></div>
+</section>
+</main>
+<script>
+const groups = [
+  {name:'开发工具', count:12, swatch:'#4279db', fill:'#d6e7ff'},
+  {name:'数据分析', count:8, swatch:'#279b90', fill:'#d4f0ea'},
+  {name:'设计工具', count:6, swatch:'#d7833f', fill:'#f4e4d5'},
+  {name:'效率工具', count:5, swatch:'#8a77cb', fill:'#e5dff6'},
+  {name:'媒体处理', count:3, swatch:'#8398ad', fill:'#dfe8f2'},
+  {name:'系统工具', count:2, swatch:'#5d728c', fill:'#e0e8f1'}
+];
+let cursor=0;document.querySelector('.ring').style.background='conic-gradient('+groups.map(({count,swatch})=>{const begin=cursor;cursor+=count;return `${swatch} ${begin/36*100}% ${cursor/36*100}%`}).join(',')+')';
+const plot = document.querySelector('#plot');
+const legend = document.querySelector('#legend');
+let angle = 0;
+let selected = -1;
+let drag = null;
+let dragged = false;
+const bubbles = groups.map((group,index) => {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'bubble';
+  button.style.setProperty('--fill',group.fill);
+  button.style.setProperty('--size',Math.round(27 + Math.sqrt(group.count) * 8) + 'px');
+  button.textContent = group.name;
+  button.addEventListener('click',() => { if (!dragged) choose(index); });
+  plot.append(button);
+  const li = document.createElement('li');
+  li.innerHTML = '<button type="button"><i></i><span></span><span></span></button>';
+  const key = li.firstElementChild;
+  key.firstElementChild.style.setProperty('--swatch',group.swatch);
+  key.children[1].textContent = group.name;
+  key.children[2].textContent = group.count + ' · ' + Math.round(group.count / 36 * 100) + '%';
+  key.addEventListener('click',() => choose(index));
+  legend.append(li);
+  return {button,key};
+});
+function draw(){
+  bubbles.forEach(({button,key},index) => {
+    const phase = angle + index * Math.PI * 2 / groups.length - 1.15;
+    button.style.left = (50 + 30 * Math.cos(phase)) + '%';
+    button.style.top = (50 + 35 * Math.sin(phase)) + '%';
+    button.setAttribute('aria-pressed',index === selected);
+    key.setAttribute('aria-pressed',index === selected);
+  });
+}
+function choose(index){
+  selected = index;
+  const group = groups[index];
+  document.querySelector('#graph-status').textContent = group.name + ' · ' + group.count + ' 个项目';
+  document.querySelector('#selected-name').textContent = group.name;
+  document.querySelector('#selected-caption').textContent = group.count + ' 个项目 · 演示资源索引';
+  draw();
+}
+plot.addEventListener('pointerdown',event => {
+  drag = {x:event.clientX, angle};
+  dragged = false;
+});
+plot.addEventListener('pointermove',event => {
+  if (!drag) return;
+  const change = event.clientX - drag.x;
+  if (Math.abs(change) > 4) dragged = true;
+  if (dragged){angle = drag.angle + change / 165;draw();}
+});
+window.addEventListener('pointerup',() => {drag = null;setTimeout(() => {dragged = false;},0);});
+plot.addEventListener('pointercancel',() => {drag = null;dragged = false;});
+document.querySelector('#reset').addEventListener('click',() => {angle = 0;draw();});
+const periods = ['日榜','周榜','月榜','新项目','Stars 总榜','历史报告'];
+const projects = [
+  {name:'demo-labs/DataLens', category:'数据分析', description:'把多份表格统一成可查询的数据结构。适合批量整理共享目录，并生成可复核的变更清单。', detail:'重点关注格式支持、转换规则与异常回退路径。', stars:'4,085'},
+  {name:'demo-labs/DocFlow', category:'开发工具', description:'为小型团队生成可离线浏览的技术文档。适合将散落在仓库里的说明汇总为可搜索的项目手册。', detail:'重点关注全文索引、构建规则与离线可用性。', stars:'12,430'},
+  {name:'demo-labs/FrameKit', category:'媒体处理', description:'从视频提取关键帧并制作缩略图，适合批量整理视频素材。', detail:'提供关键帧导出和缩略图队列。', stars:'8,612'}
+];
+const ranks = document.querySelector('#ranks');
+let currentPeriod = 0;
+periods.forEach((period,index) => {
+  const button = document.createElement('button');
+  button.textContent = period;
+  button.type = 'button';
+  button.addEventListener('click',() => renderReports(index));
+  ranks.append(button);
+});
+function renderReports(index){
+  currentPeriod = index;
+  document.querySelector('#report-title').textContent = periods[index];
+  [...ranks.children].forEach((button,position) => button.setAttribute('aria-pressed',position === currentPeriod));
+  const offset = (index+1) % projects.length;
+  const ordered = index===0?[projects[1],projects[2],projects[0]]:[...projects.slice(offset),...projects.slice(0,offset)];
+  document.querySelector('#records').innerHTML = ordered.map((project,position) =>
+    '<article class="panel record"><div class="record-grid"><span class="position">' + (position + 1) + '</span><div><h3>' + project.name + '</h3><p>' + project.description + '</p></div><div class="facts"><strong>★ ' + project.stars + '</strong> ' + project.category + '</div></div><details><summary>展开详细研究</summary><p>' + project.detail + '</p></details></article>'
+  ).join('');
+}
+const route = () => {
+  const name = location.hash.slice(1);
+  const target = ['home','reports','prompts'].includes(name) ? name : 'home';
+  document.querySelectorAll('[data-view]').forEach(view => {view.hidden = view.dataset.view !== target;});
+  document.querySelectorAll('[data-nav]').forEach(link => {
+    if (link.dataset.nav === target) link.setAttribute('aria-current','page');
+    else link.removeAttribute('aria-current');
+  });
+};
+document.querySelector('#copy').addEventListener('click',async () => {
+  const text = document.querySelector('[data-prompt-text]').textContent;
+  const status = document.querySelector('#copy-status');
+  try {
+    if (navigator.clipboard && window.isSecureContext) await navigator.clipboard.writeText(text);
+    else {
+      const input = document.createElement('textarea');
+      input.value = text;
+      input.style.position = 'fixed';
+      input.style.inset = '0 auto auto 0';
+      input.style.opacity = '0';
+      document.body.append(input);
+      input.select();
+      const ok = document.execCommand('copy');
+      input.remove();
+      document.querySelector('#copy').focus();
+      if (!ok) throw Error();
+    }
+    status.textContent = '已复制提示词。';
+  } catch {
+    status.textContent = '未能自动复制，可直接选中文本手动复制。';
+  }
+});
+window.addEventListener('hashchange',route);
+draw();
+renderReports(0);
+route();
+</script>
+</body>
+</html>

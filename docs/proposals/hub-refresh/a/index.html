@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenSourceHub · A 紧凑列表</title>
+<style>
+:root{color-scheme:light;--ink:#163252;--muted:#506a87;--brand:#1558c1;--line:#d5e2f1;--wash:#edf4fd;--paper:#fff;--radius:14px}
+*{box-sizing:border-box}body{margin:0;background:#f6f9fd;color:var(--ink);font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif}button,a,summary{cursor:pointer}button,a{font:inherit}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #2367d3;outline-offset:3px}a{color:var(--brand);text-decoration:none}button{min-height:40px;background:#fff;color:var(--brand);border:1px solid var(--line);border-radius:7px;padding:5px 12px}button:hover,a:hover{background:var(--wash)}button[aria-pressed=true],a[aria-current=page]{background:#deebff;color:#104da9;font-weight:700}header{background:#fff;border-bottom:1px solid var(--line)}.bar,main{width:min(1100px,calc(100% - 56px));margin:auto}.bar{display:flex;align-items:center;gap:22px;min-height:62px;justify-content:space-between}.wordmark{font-size:19px;letter-spacing:-.045em;font-weight:780}.wordmark span{color:var(--brand)}nav{display:flex;gap:5px;flex-wrap:wrap}nav a{display:block;padding:7px 12px;border-radius:8px;color:var(--ink)}main{padding:36px 0 50px}h1,h2,p{margin:0}h1{font-size:clamp(28px,4vw,44px);line-height:1.14;letter-spacing:-.045em}h2{font-size:18px;line-height:1.3}.intro{color:var(--muted);margin:9px 0 20px}.section{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:20px;min-width:0}.home-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(225px,29%);gap:12px}.graph-box{height:300px;position:relative;margin:12px 0 8px;border-radius:9px;background:radial-gradient(ellipse at center,#fff 10%,#eaf3ff 84%);overflow:hidden;isolation:isolate;touch-action:pan-y}.ring{position:absolute;inset:11% 13%;border:1px solid #b9cee9;border-radius:50%;pointer-events:none}.ring.inner{inset:23% 22%;border-style:dashed}.graph-label{position:absolute;top:50%;left:50%;translate:-50% -50%;font-size:13px;font-weight:800;color:#143b71;pointer-events:none}.bubble{position:absolute;translate:-50% -50%;font-size:11px;line-height:1.2;display:grid;place-content:center;min-width:50px;min-height:50px;border-radius:50%;border:1px solid #749bce;color:#163252;background:#e4efff;padding:3px;text-align:center}.bubble span{display:block}.bubble b{font-size:17px}.bubble[aria-pressed=true]{border:2px solid #1765d3;background:#c9e0fd}.graph-footer,.panel-head,.rank-head,.status-row{display:flex;gap:10px;align-items:center;justify-content:space-between}.graph-footer{font-size:13px;color:var(--muted)}.graph-footer div{display:flex;gap:5px}.pie{width:125px;aspect-ratio:1;margin:16px auto;border-radius:100%;display:grid;place-items:center;background:conic-gradient(#2367c8 0 29%,#3d91ac 29% 49%,#6380bd 49% 66%,#5577a0 66% 80%,#9cb1cd 80% 91%,#c7d7e9 91%)}.hole{display:grid;place-content:center;text-align:center;width:81px;aspect-ratio:1;border-radius:100%;background:#fff;color:var(--muted);font-size:11px}.hole strong{font-size:26px;line-height:1;color:var(--ink)}.legend{margin:0;padding:0;list-style:none}.legend button{width:100%;border:0;display:flex;justify-content:space-between;min-height:31px;align-items:center;padding:3px 6px;color:var(--ink);text-align:left}.legend span{display:flex;align-items:center;gap:7px}.legend i{width:9px;height:9px;border-radius:50%;display:inline-block}.legend small{font-size:12px;color:var(--muted)}.focused{margin-top:12px;color:var(--muted)}.tabs{display:flex;gap:5px;flex-wrap:wrap;margin:0 0 12px}.status-row{margin:10px 0 14px;color:var(--muted);font-size:13px}.rows{display:grid;gap:10px}.rank-card{display:grid;grid-template-columns:45px minmax(0,1fr);align-items:start;gap:10px;padding:16px 18px}.rank-no{font:700 22px/1.4 system-ui;color:#315d90;font-variant-numeric:tabular-nums}.rank-head b{font-size:16px}.rank-meta,.tiny{color:var(--muted);font-size:13px}.rank-card p{margin:5px 0}.rank-card details{font-size:13px;color:var(--muted)}.rank-card summary{width:max-content;color:var(--brand);border-radius:4px}.prompt{max-width:850px;margin:0 auto}.primary{background:var(--brand);color:#fff;border-color:var(--brand);font-weight:700}.primary:hover{background:#0c469e;color:#fff}pre{margin:12px 0 0;white-space:pre-wrap;overflow-wrap:anywhere;background:#f0f5fc;border:1px solid var(--line);padding:18px;border-radius:8px;font:14px/1.75 system-ui,"Microsoft YaHei",sans-serif}#copy-state{min-height:1.7em;margin-top:5px}.hidden{display:none!important}
+@media(max-width:700px){.bar,main{width:calc(100% - 28px)}.bar{gap:8px;align-items:flex-start;flex-direction:column;padding:10px 0}.bar a{padding:6px 8px}.home-grid{grid-template-columns:minmax(0,1fr)}main{padding-top:25px}.section{padding:13px}.graph-box{height:245px}.graph-footer{flex-wrap:wrap}.stats{display:grid;grid-template-columns:114px minmax(0,1fr);align-items:center;gap:4px 10px}.stats h2{grid-column:1/-1}.pie{width:104px;margin:8px auto}.hole{width:69px}.rank-card{grid-template-columns:30px minmax(0,1fr);gap:6px}.rank-head{align-items:flex-start;gap:5px;flex-wrap:wrap}.panel-head{align-items:flex-start}.legend button{font-size:13px}}
+</style>
+</head>
+<body>
+<header><div class="bar"><div class="wordmark">OpenSource<span>Hub</span></div><nav aria-label="预览页面"><a href="#home">发现</a><a href="#reports">GitHub 热门</a><a href="#prompts">提示词</a></nav></div></header>
+<main>
+<section id="home" data-page>
+<h1>发现开源项目</h1><p class="intro">按功能方向浏览资源。样张使用演示数据。</p>
+<div class="home-grid">
+<section class="section"><div class="panel-head"><h2>功能分类图谱</h2><span class="tiny">6 个方向</span></div>
+<div class="graph-box" id="graph"><span class="ring"></span><span class="ring inner"></span><span class="graph-label">开源项目</span></div>
+<div class="graph-footer"><span>拖动旋转 · 点击选中分类</span><div><button id="turn-left" type="button" aria-label="向左旋转">←</button><button id="turn-right" type="button" aria-label="向右旋转">→</button><button id="reset" type="button">复位</button></div></div>
+</section>
+<aside class="section stats"><h2>分类占比</h2><div class="pie" role="img" aria-label="分类占比环形图，具体比例见图例"><div class="hole"><strong>36</strong>个项目</div></div><ul class="legend" id="legend"></ul></aside>
+</div>
+<div class="section focused" id="category-results" hidden aria-live="polite"><h2 id="category-title"></h2><p id="category-detail"></p></div>
+</section>
+<section id="reports" class="hidden" data-page>
+<h1>GitHub 热门项目</h1><p class="intro">直接在榜单上查看项目用途，按需展开研究资料。</p>
+<div class="tabs" id="periods" aria-label="榜单周期"><button aria-pressed="true">日榜</button><button aria-pressed="false">周榜</button><button aria-pressed="false">月榜</button><button aria-pressed="false">新项目</button><button aria-pressed="false">Stars 总榜</button><button aria-pressed="false">历史报告</button></div>
+<div class="status-row"><span id="update" aria-live="polite">日榜 · 演示快照</span><span>按榜单顺序</span></div><div class="rows" id="rows"></div>
+</section>
+<section id="prompts" class="hidden prompt" data-page>
+<h1>提示词</h1><p class="intro">在拥有仓库写入权限的 GPT 网页会话里使用。</p>
+<section class="section"><div class="panel-head"><h2>更新 GitHub 热门项目</h2><button id="copy" class="primary" type="button">复制提示词</button></div><pre data-prompt-text>请直接维护 https://github.com/yeyunbingyang/OpenSourceHub 仓库的「GitHub 热门项目」。我会给你 GitHub 仓库链接，或指定日榜、周榜、月榜、新项目榜、Stars 总榜中的一个或多个榜单。
+
+先确认当前会话能读取和写入目标仓库，再读取远端最新默认分支、AGENTS.md、docs/intelligence-v07.md 和相关脚本。确认现有榜单口径、数据格式及页面的说明字段。我的输入只指定仓库链接时，只补这些项目的说明。只指定榜单时，更新指定榜单并为新上榜项目补说明。目标不明确时，先问我要更新哪些项目或榜单。
+
+补写项目说明
+1. 以仓库全名定位项目，核实官方 README、文档或发布说明。用简明中文写清它是什么、解决什么问题和一个典型用途，保留可核查的官方来源。无法核实的功能不要写入。
+2. 按仓库现有结构更新 `intelligence/research.json` 中对应项目，保留其他项目及同一条目已有的有效研究信息。核对当前代码用于卡片默认显示的字段。已支持直接显示时验证卡片简述；如果当前版本仍将研究说明收入折叠区，汇报当前显示位置，界面改动另行处理。
+3. 项目尚未出现在榜单时说明情况。补写研究资料不会产生虚构排名，也不把项目自动加入正式资源库。
+
+更新指定榜单
+1. 按 `intelligence/sources.json` 和现有脚本的来源及时间口径采集公开数据。保留采集时间、榜单来源、周期、原始排名、仓库全名及实际查到的 Stars 等字段。缺失值按现有格式记录；榜单不完整时标记实际状态，保留最近可用快照，不以空或不全的结果冒充成功。
+2. 使用现有批次及归档流程写入采集结果。若使用脚本，先创建符合规范的新批次，再用 `python -B -m scripts.intelligence.archive --input &lt;本次批次文件&gt;` 更新快照和索引。保留历史批次与已归档的 JSON、Markdown；按仓库身份去重，避免覆盖更新期间产生的远端改动。
+
+写入与确认
+1. 按仓库流程运行 `python -B scripts/build.py` 和 `python -B scripts/build.py --check`，检查差异及对应页面。只提交本次的榜单或研究数据，以及脚本要求同步的生成产物。
+2. 使用当前会话已授权的 GitHub 写入方式提交变更。仓库规则要求走拉取请求时，按该流程提交并给我链接；能提交到授权目标时，回读远端提交和变更文件确认写入。若目标分支已更新，先复核最新内容并保留他人的改动，再继续。
+3. 汇报更新了哪些项目或榜单、写到哪个分支、相关提交或拉取请求链接，以及实际执行的检查。会话缺少写权限、无法生成或校验必需文件、或写入失败时，明确说哪些内容未写入；拉取请求待合并和 Pages 待发布均按实际状态说明。</pre><p id="copy-state" class="tiny" role="status"></p></section>
+</section>
+</main>
+<script>
+const groups=[['开发工具',12,'#2367c8'],['数据分析',8,'#3d91ac'],['设计工具',6,'#6380bd'],['效率工具',5,'#5577a0'],['媒体处理',3,'#789bc6'],['系统工具',2,'#a0b4d0']];
+let cursor=0;document.querySelector('.pie').style.background='conic-gradient('+groups.map(([,count,color])=>{const begin=cursor;cursor+=count;return `${color} ${begin/36*100}% ${cursor/36*100}%`}).join(',')+')';
+const graph=document.querySelector('#graph'),legend=document.querySelector('#legend');
+let current=-1,angle=0,drag=null,moved=false;
+function select(index){
+ current=index;
+ document.querySelectorAll('[data-group]').forEach(button=>button.setAttribute('aria-pressed',String(Number(button.dataset.group)===index)));
+ const result=document.querySelector('#category-results');result.hidden=index<0;
+ if(index<0)return;
+ const [name,count]=groups[index];
+ document.querySelector('#category-title').textContent=name;
+ document.querySelector('#category-detail').textContent='此方向共 '+count+' 个演示项目。点击其他分类可切换查看。';
+}
+function layout(){
+ graph.querySelectorAll('.bubble').forEach((button,index)=>{
+  const t=index*Math.PI*2/groups.length-Math.PI/2+angle;
+  button.style.left=(50+31*Math.cos(t))+'%';button.style.top=(50+32*Math.sin(t))+'%';
+ });
+}
+groups.forEach(([name,count,color],index)=>{
+ const button=document.createElement('button');button.type='button';button.className='bubble';button.dataset.group=index;button.setAttribute('aria-pressed','false');button.innerHTML='<span>'+name+'</span><b>'+count+'</b>';button.style.width=49+count*3+'px';button.style.height=49+count*3+'px';button.addEventListener('click',()=>{if(!moved)select(index)});graph.append(button);
+ const li=document.createElement('li');li.innerHTML='<button type="button" data-group="'+index+'" aria-pressed="false"><span><i style="background:'+color+'"></i>'+name+'</span><small>'+count+' 项 · '+Math.round(count/36*100)+'%</small></button>';li.firstElementChild.addEventListener('click',()=>select(index));legend.append(li);
+});
+layout();
+graph.addEventListener('pointerdown',event=>{drag=event.clientX;moved=false});
+graph.addEventListener('pointermove',event=>{
+ if(drag===null)return;const delta=event.clientX-drag;if(Math.abs(delta)<3&&!moved)return;
+ moved=true;angle+=delta*.008;drag=event.clientX;layout();
+});
+function endDrag(){drag=null;setTimeout(()=>moved=false,0)}
+graph.addEventListener('pointerup',endDrag);graph.addEventListener('pointercancel',endDrag);graph.addEventListener('pointerleave',endDrag);
+document.querySelector('#turn-left').onclick=()=>{angle-=Math.PI/9;layout()};
+document.querySelector('#turn-right').onclick=()=>{angle+=Math.PI/9;layout()};
+document.querySelector('#reset').onclick=()=>{angle=0;layout();select(-1)};
+
+const projects=[
+ ['demo-labs/DocFlow','开发工具','12,430','建立本地文档索引，支持跨目录搜索 Markdown 与纯文本，适合离线知识库。','可按目录限定索引范围，并通过命令行导出匹配的文件清单。'],
+ ['demo-labs/FrameKit','媒体处理','8,612','从视频提取关键帧并制作缩略图，适合检查长视频片段和批量生成素材预览。','支持关键帧导出和缩略图队列。'],
+ ['demo-labs/DataLens','数据分析','4,085','用统一规则检查 CSV 字段与重复记录，适合在导入数据库之前验证数据质量。','规则覆盖缺项、格式和唯一值，并输出行级问题列表。']
+];
+const tabs=[...document.querySelectorAll('#periods button')],rows=document.querySelector('#rows');
+function showRows(index){
+ tabs.forEach((tab,i)=>tab.setAttribute('aria-pressed',String(i===index)));
+ document.querySelector('#update').textContent=tabs[index].textContent+' · '+(index===5?'演示归档':'演示快照');
+ const displayed=index===3?[projects[1]]:index===5?[projects[2],projects[0]]:projects.map((_,i)=>projects[(i+index)%projects.length]);
+ rows.innerHTML=displayed.map(([name,tag,stars,description,detail],i)=>'<article class="section rank-card"><span class="rank-no">'+String(i+1).padStart(2,'0')+'</span><div><div class="rank-head"><h2>'+name+'</h2><span class="rank-meta">★ '+stars+' · '+tag+'</span></div><p>'+description+'</p><details><summary>研究资料</summary><p>'+detail+'</p></details></div></article>').join('');
+}
+tabs.forEach((tab,index)=>tab.onclick=()=>showRows(index));showRows(0);
+const pages=[...document.querySelectorAll('[data-page]')],nav=[...document.querySelectorAll('nav a')];
+function route(){
+ const hash=location.hash.slice(1),id=pages.some(page=>page.id===hash)?hash:'home';
+ pages.forEach(page=>page.classList.toggle('hidden',page.id!==id));
+ nav.forEach(link=>{if(link.hash==='#'+id)link.setAttribute('aria-current','page');else link.removeAttribute('aria-current')});
+ window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',route);route();
+document.querySelector('#copy').onclick=async()=>{
+ const value=document.querySelector('[data-prompt-text]').textContent;
+ const state=document.querySelector('#copy-state');
+ let done=false;
+ try{if(navigator.clipboard){await navigator.clipboard.writeText(value);done=true}}catch{}
+ if(!done){
+  const input=document.createElement('textarea');input.value=value;input.style.position='fixed';input.style.opacity='0';document.body.append(input);input.select();
+  try{done=document.execCommand('copy')}catch{} input.remove();document.querySelector('#copy').focus();
+ }
+ state.textContent=done?'已复制提示词。':'复制失败。可选中文本手动复制。';
+};
+</script>
+</body>
+</html>

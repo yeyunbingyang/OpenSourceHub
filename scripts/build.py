@@ -164,6 +164,7 @@ def main():
     page=page.replace("__BUNDLE__",json.dumps(bundle,ensure_ascii=False,indent=2).replace("<",r"\u003c"))
     prompts=json.loads((ROOT/"prompts/prompts.json").read_text(encoding="utf-8"))
     require(prompts.get("schema_version")==1 and isinstance(prompts.get("prompts"),list),"Invalid prompt library schema")
+    require(len(prompts["prompts"])==1,"Exactly one repository maintenance prompt is required")
     prompt_ids=set()
     for item in prompts["prompts"]:
         require(all(isinstance(item.get(k),str) and item[k].strip() for k in ("id","title","category","description","content")),"Invalid prompt entry")

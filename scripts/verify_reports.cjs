@@ -9,6 +9,7 @@ const path=require('node:path'),fs=require('node:fs'),assert=require('node:asser
  const root=pathToFileURL(path.resolve('index.html')).href;
  await page.goto(root+'#reports');await page.getByRole('heading',{name:'GitHub 热门项目',exact:true}).waitFor();
  const data=await page.evaluate(()=>JSON.parse(document.getElementById('bundle').textContent).intelligence);
+ const registry=JSON.parse(fs.readFileSync('registry.json','utf8'));
  assert(data.latest&&data.reports.length>=3,'real archived report required');
  const boards=[['daily','trending-daily','GitHub 日榜'],['weekly','trending-weekly','GitHub 周榜'],['monthly','trending-monthly','GitHub 月榜'],['new','new-repositories','GitHub 新项目'],['stars','stars-top100','GitHub Stars 总榜']];
  assert.equal(await page.locator('.rail-btn[data-rtab]').count(),6);
@@ -20,6 +21,18 @@ const path=require('node:path'),fs=require('node:fs'),assert=require('node:asser
    await page.getByRole('heading',{name:title,exact:true,level:2}).waitFor();
    const expected=data.latest.sources[source].snapshot.items.length;
    assert.equal(await page.locator('.b-card').count(),expected,'board card count '+key);
+   const items=data.latest.sources[source].snapshot.items;
+   for(const [index,item] of items.entries()){
+     const card=page.locator('.b-card').nth(index);
+     if(item.analysis?.overview){
+       assert.equal(await card.locator('.desc').textContent(),item.analysis.overview,'direct research overview '+key);
+       assert.equal(await card.locator('details').getAttribute('open'),null);
+     }else{
+       const registered=registry.resources.find(resource=>resource.id===data.resource_map[item.repository.toLowerCase()]);
+       assert.equal(await card.locator('.desc').textContent(),registered?.summary||registered?.description||item.description||'暂无项目说明','description fallback '+key);
+       assert.equal(await card.locator('.summary-missing').count(),registered?.summary||registered?.description?0:1);
+     }
+   }
    if(key==='monthly')assert((await page.locator('#report-board-top .sub').innerText()).includes('github.com/trending?since=monthly'));
  }
  await page.locator('#report-q').fill('zz-no-matching-project-999');await page.getByText('暂无匹配项目',{exact:true}).waitFor();
@@ -33,6 +46,10 @@ const path=require('node:path'),fs=require('node:fs'),assert=require('node:asser
  for(const period of ['daily','weekly','monthly']){
    await page.locator('[data-archive="'+period+'"]').click();
    await page.locator('.archive-card h3 a').first().click();await page.locator('#report-export').waitFor();
+   const reportId=decodeURIComponent(new URL(page.url()).hash.slice('#report/'.length));
+   for(const [index,item] of data.details[reportId].projects.entries()){
+     if(item.analysis?.overview)assert.equal(await page.locator('.b-card').nth(index).locator('.desc').textContent(),item.analysis.overview,'archived direct overview');
+   }
    assert.equal(await page.getByRole('heading',{name:'媒体与社区资讯',exact:true}).count(),0);
    assert.equal(await page.getByRole('heading',{name:'来源与采集质量',exact:true}).count(),0);
    const pending=page.waitForEvent('download');await page.locator('#report-export').click();const d=await pending;

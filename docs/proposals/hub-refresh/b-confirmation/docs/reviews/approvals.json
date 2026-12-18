@@ -1,0 +1,31 @@
+{
+  "target": "OpenSourceHub 首页图谱、热门卡片、单文本提示词；保留原首页介绍与搜索",
+  "records": {
+    "direction": {
+      "target": "OpenSourceHub 首页图谱、热门卡片、单文本提示词；保留原首页介绍与搜索",
+      "source": "user",
+      "decision": "确认采用 B",
+      "basis": "用户回复「B保留」并附原首页标题、介绍和搜索区域截图；按 B 保留原首页首屏内容理解。",
+      "files": [
+        "direction/index.html"
+      ],
+      "digest": "8cd17709d2ddeea58f59f0fad7beff7463761dabf901e9f4095508afc6bb8d16",
+      "parent": null
+    },
+    "design": {
+      "target": "OpenSourceHub 首页图谱、热门卡片、单文本提示词；保留原首页介绍与搜索",
+      "source": "user",
+      "decision": "确认设计",
+      "basis": "用户明确确认 B 方案，保留原首页介绍和搜索框，取消饼图，按目前的设计和实施计划开始修改正式代码。",
+      "files": [
+        "docs/design/DESIGN.md",
+        "docs/design/DESIGN.zh.md",
+        "docs/design/index.html",
+        "docs/design/cover.webp",
+        "docs/prototypes/index.html"
+      ],
+      "digest": "923a81b9bbff8ef07bd099c9a7551e1e9394f5c2a290d33ce5c58b0ac7fabcff",
+      "parent": "8345e9138db1f2bd6a7f5910385ac5b3a12585a7ffd8e431032d69e3f4550421"
+    }
+  }
+}
