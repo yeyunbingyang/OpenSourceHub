@@ -148,6 +148,8 @@ def main():
     paths=[p["document"] for p in data["resources"]]+["AGENTS.md","categories/README.md","docs/maintenance.md","templates/resource.md"]
     bundle={"documents":{p:(ROOT/p).read_text(encoding="utf-8") for p in paths},"history":json.loads((ROOT/"docs/versions.json").read_text(encoding="utf-8")),"updates":json.loads((ROOT/"updates.json").read_text(encoding="utf-8")),"inbox":json.loads((ROOT/"inbox.json").read_text(encoding="utf-8"))}
     bundle["legacy_template"]=(ROOT/"templates/maintenance.html").read_text(encoding="utf-8")
+    from intelligence.archive import bundle as report_bundle
+    bundle["intelligence"]=report_bundle(ROOT,data,bundle["inbox"])
     validate_metrics(bundle["updates"])
     require(bundle["inbox"].get("schema_version")==1,"Invalid inbox schema")
     pending_ids=set()

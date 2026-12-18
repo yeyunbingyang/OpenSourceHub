@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "trending-daily",
+      "kind": "trending",
+      "period": "daily",
+      "url": "https://github.com/trending?since=daily",
+      "enabled": true,
+      "required": true
+    },
+    {
+      "id": "trending-weekly",
+      "kind": "trending",
+      "period": "weekly",
+      "url": "https://github.com/trending?since=weekly",
+      "enabled": true,
+      "required": true
+    },
+    {
+      "id": "trending-monthly",
+      "kind": "trending",
+      "period": "monthly",
+      "url": "https://github.com/trending?since=monthly",
+      "enabled": true,
+      "required": true
+    },
+    {
+      "id": "stars-top100",
+      "kind": "stars",
+      "url": "https://api.github.com/search/repositories",
+      "enabled": true,
+      "required": true,
+      "limit": 100
+    },
+    {
+      "id": "new-repositories",
+      "kind": "new",
+      "url": "https://api.github.com/search/repositories",
+      "enabled": true,
+      "required": false,
+      "limit": 100
+    },
+    {
+      "id": "github-blog",
+      "kind": "feed",
+      "url": "https://github.blog/feed/",
+      "enabled": true,
+      "limit": 20,
+      "alternate_urls": [
+        "https://github.blog/blog.atom",
+        "https://blog.github.com/feed/"
+      ]
+    },
+    {
+      "id": "github-changelog",
+      "kind": "feed",
+      "url": "https://github.blog/changelog/feed/",
+      "enabled": true,
+      "limit": 20,
+      "alternate_urls": [
+        "https://github.blog/changelog/all.atom",
+        "https://blog.github.com/changelog/feed/"
+      ]
+    },
+    {
+      "id": "cncf",
+      "kind": "feed",
+      "url": "https://www.cncf.io/feed/",
+      "enabled": true,
+      "limit": 20
+    },
+    {
+      "id": "lobsters",
+      "kind": "feed",
+      "url": "https://lobste.rs/rss",
+      "enabled": true,
+      "limit": 20
+    },
+    {
+      "id": "show-hn",
+      "kind": "hn",
+      "url": "https://hacker-news.firebaseio.com/v0/showstories.json",
+      "enabled": true,
+      "limit": 10
+    },
+    {
+      "id": "oschina",
+      "kind": "candidate",
+      "url": "https://www.oschina.net/",
+      "enabled": false,
+      "reason": "采集许可与官方接口待确认"
+    },
+    {
+      "id": "sspai",
+      "kind": "candidate",
+      "url": "https://sspai.com/",
+      "enabled": false,
+      "reason": "采集许可与官方接口待确认"
+    }
+  ]
+}
