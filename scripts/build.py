@@ -164,9 +164,17 @@ def main():
     page=page.replace("__BUNDLE__",json.dumps(bundle,ensure_ascii=False,indent=2).replace("<",r"\u003c"))
     target=ROOT/"index.html"
     if args.check:
-        require(target.is_file() and target.read_text(encoding="utf-8")==page,"Stale index.html; run python scripts/build.py")
+        require(target.is_file(), "Missing index.html; run python scripts/build.py")
+        actual=target.read_text(encoding="utf-8")
+        if actual != page:
+            pos=next((i for i,(a,b) in enumerate(zip(actual,page)) if a!=b),min(len(actual),len(page)))
+            print(f"index.html mismatch at byte {pos}; actual length={len(actual)}, expected length={len(page)}",file=sys.stderr)
+            print("actual:   "+repr(actual[max(0,pos-80):pos+160]),file=sys.stderr)
+            print("expected: "+repr(page[max(0,pos-80):pos+160]),file=sys.stderr)
+            raise ValueError("Stale index.html; run python scripts/build.py")
     else:
-        target.write_text(page,encoding="utf-8",newline="\n")
+        target.write_text(page,encoding="utf-8",newline="\\n")
+
     print(f"Validated {count} resources / {len(data['categories'])} categories; HTML {'checked' if args.check else 'built'}.")
 
 if __name__=="__main__":
