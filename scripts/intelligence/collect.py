@@ -167,15 +167,23 @@ def collect_source(s,fetch,stamp,run_id):
             p=parse_trending_html(request(s["url"]).decode("utf-8","replace"),s["period"])
             r.update(items=[{"github_id":None,"repository":x.full_name,"url":x.html_url,"description":x.description,"language":x.language,"stars":x.stars_count,"forks":x.forks_count,"stars_delta":x.stars_delta,"topics":list(x.topics),"rank":x.rank} for x in p.items],expected_count=p.card_count,invalid_count=p.skipped_count+sum(x.stars_count is None for x in p.items),duplicate_count=p.duplicate_count,period_key=period_key(s["period"],datetime.fromisoformat(stamp)))
         elif kind in ("stars","new"):
-            date=(datetime.fromisoformat(stamp).astimezone(TZ).date()-timedelta(days=6)).isoformat()
-            query="stars:>=100 fork:false is:public" if kind=="stars" else "created:>="+date+" stars:>=1 fork:false is:public"
-            params={"q":query,"sort":"stars","order":"desc","per_page":s["limit"],"page":1}
+            limit=s.get("limit")
+            if type(limit) is not int or limit<1 or limit>100:
+                raise ValueError("invalid_search_limit")
+            # Latest means newest by repository creation time, not repositories
+            # created within an arbitrary rolling seven-day window.
+            query="stars:>=100 fork:false is:public" if kind=="stars" else "is:public"
+            sort=s.get("sort","stars" if kind=="stars" else "created")
+            order=s.get("order","desc")
+            if sort not in ("stars","created","updated") or order not in ("asc","desc"):
+                raise ValueError("invalid_search_sort")
+            params={"q":query,"sort":sort,"order":order,"per_page":limit,"page":1}
             data=json.loads(request(s["url"],params))
             r.update(query=params,total_count=number(data.get("total_count")),incomplete_results=data.get("incomplete_results"))
             if r["total_count"] is None or type(r["incomplete_results"]) is not bool or not isinstance(data.get("items"),list):
                 raise ValueError("invalid_search_response")
-            r["expected_count"]=min(s["limit"],r["total_count"])
-            for rank,row in enumerate(data["items"][:s["limit"]],1):
+            r["expected_count"]=min(limit,r["total_count"])
+            for rank,row in enumerate(data["items"][:limit],1):
                 try:
                     item=repo_from_api(row)
                     if item["stars"] is None:
@@ -184,6 +192,8 @@ def collect_source(s,fetch,stamp,run_id):
                 except (ValueError,TypeError,KeyError,AttributeError):
                     r["invalid_count"]+=1
             r["invalid_count"]+=max(0,r["expected_count"]-len(data["items"]))
+            if len(r["items"])<r["expected_count"]:
+                r["invalid_count"]+=r["expected_count"]-len(r["items"])
         elif kind=="feed":
             failures=[]
             for endpoint in [s["url"],*s.get("alternate_urls",[])]:
