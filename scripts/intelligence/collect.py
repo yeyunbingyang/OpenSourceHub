@@ -115,7 +115,8 @@ def repo_from_api(row):
     slug=row.get("full_name")
     if not isinstance(slug,str) or not SLUG.fullmatch(slug) or row.get("private") is not False or type(row.get("id")) is not int or row["id"]<=0:
         raise ValueError("invalid public repository")
-    return {"github_id":row["id"],"repository":slug,"url":"https://github.com/"+slug,"description":row.get("description"),"language":row.get("language"),"stars":number(row.get("stargazers_count")),"forks":number(row.get("forks_count")),"topics":row.get("topics") or [],"license":(row.get("license") or {}).get("spdx_id"),"created_at":timestamp(row.get("created_at")),"pushed_at":timestamp(row.get("pushed_at")),"archived":row.get("archived"),"stars_delta":None}
+    owner=row.get("owner") or {}
+    return {"github_id":row["id"],"repository":slug,"name":row.get("name"),"owner":owner.get("login"),"url":"https://github.com/"+slug,"description":row.get("description"),"homepage":safe_url(row.get("homepage") or "") if row.get("homepage") else None,"language":row.get("language"),"stars":number(row.get("stargazers_count")),"forks":number(row.get("forks_count")),"watchers":number(row.get("watchers_count")),"open_issues":number(row.get("open_issues_count")),"topics":row.get("topics") or [],"license":(row.get("license") or {}).get("spdx_id"),"created_at":timestamp(row.get("created_at")),"updated_at":timestamp(row.get("updated_at")),"pushed_at":timestamp(row.get("pushed_at")),"archived":row.get("archived"),"disabled":row.get("disabled"),"default_branch":row.get("default_branch"),"stars_delta":None}
 
 def media_row(s,title,url,when,external_id=None):
     title=" ".join((title or "").split())[:500]
@@ -273,14 +274,14 @@ def enrich(snapshots,fetch):
                 continue
             m=known.get(row["repository"].casefold())
             if m and row.get("github_id") is None:
-                for field in ("github_id","license","created_at","pushed_at","archived"):
+                for field in ("github_id","name","owner","homepage","watchers","open_issues","license","created_at","updated_at","pushed_at","archived","disabled","default_branch"):
                     row[field]=m.get(field)
                 if not row.get("topics"):
                     row["topics"]=m.get("topics",[])
             k=identity(row)
             if k not in repositories:
                 original=m or row
-                repositories[k]={**{field:original.get(field) for field in ("github_id","repository","url","description","language","stars","forks","topics","license","created_at","pushed_at","archived")},"repository_key":k,"sources":[]}
+                repositories[k]={**{field:original.get(field) for field in ("github_id","repository","name","owner","url","description","homepage","language","stars","forks","watchers","open_issues","topics","license","created_at","updated_at","pushed_at","archived","disabled","default_branch")},"repository_key":k,"sources":[]}
             if s["source_id"] not in repositories[k]["sources"]:
                 repositories[k]["sources"].append(s["source_id"])
     return list(repositories.values()),{"requested":len(targets),"resolved":sum(v is not None for v in results.values()),"unresolved":sum(v is None for v in results.values())}
