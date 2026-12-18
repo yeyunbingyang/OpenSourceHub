@@ -229,6 +229,24 @@ def bundle(root,registry,inbox):
     source_config=read(root/"intelligence/sources.json")
     latest_path=root/"intelligence/latest.json"
     latest=read(latest_path) if latest_path.exists() else None
+    research_path=root/"intelligence/research.json"
+    research=read(research_path) if research_path.exists() else {"projects":{}}
+    research_map=research.get("projects",{})
+    def attach_research(rows):
+        for row in rows:
+            repo=row.get("repository")
+            analysis=research_map.get(repo)
+            if not analysis:
+                continue
+            row["analysis"]=analysis
+            row["analysis_status"]="generated_from_official_readme"
+            row["analysis_generated_at"]=research.get("generated_at")
+            row["analysis_source_url"]="https://github.com/"+repo
+            row["analysis_evidence"]=[{"title":"Official GitHub repository README","url":"https://github.com/"+repo}]
+    if latest:
+        for source in latest.get("sources",{}).values():
+            snapshot=source.get("snapshot") or {}
+            attach_research(snapshot.get("items",[]))
     index=report_index(root)
     idx=root/"reports/index.json"
     if idx.exists() and read(idx)!={"schema_version":1,"reports":index}:
@@ -241,7 +259,9 @@ def bundle(root,registry,inbox):
         if key in selected or count[p]>=LIMITS[p]:
             continue
         selected[key]=entry["report_id"];count[p]+=1
-        details[entry["report_id"]]=read(root/entry["path"])|{"markdown":(root/entry["markdown_path"]).read_text(encoding="utf-8")}
+        detail=read(root/entry["path"])
+        attach_research(detail.get("projects",[]))
+        details[entry["report_id"]]=detail|{"markdown":(root/entry["markdown_path"]).read_text(encoding="utf-8")}
     resource_map={slug_from_url(p["repository"]):p["id"] for p in registry["resources"] if slug_from_url(p["repository"])}
     inbox_map={slug_from_url(p["repository"]):{"id":p["id"],"status":p["status"]} for p in inbox["candidates"] if slug_from_url(p["repository"])}
     return {"schema_version":1,"source_config":source_config["sources"],"latest":latest,"reports":index,"details":details,"resource_map":resource_map,"inbox_map":inbox_map}
