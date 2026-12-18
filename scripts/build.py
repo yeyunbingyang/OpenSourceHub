@@ -173,7 +173,7 @@ def main():
             print("expected: "+repr(page[max(0,pos-80):pos+160]),file=sys.stderr)
             raise ValueError("Stale index.html; run python scripts/build.py")
     else:
-        target.write_text(page,encoding="utf-8",newline="\\n")
+        target.write_text(page,encoding="utf-8",newline="\n")
 
     print(f"Validated {count} resources / {len(data['categories'])} categories; HTML {'checked' if args.check else 'built'}.")
 
