@@ -2507,17 +2507,13 @@
       "tag_groups": {
         "function": [
           "视频剪辑",
-          "字幕与图形叠加",
           "音频处理",
-          "多平台导出",
           "质量验证"
         ],
         "technology": [
           "FFmpeg",
-          "FFprobe",
           "Agent Skill",
-          "MCP",
-          "Python"
+          "MCP"
         ]
       },
       "highlights": [
