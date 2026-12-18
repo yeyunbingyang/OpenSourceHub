@@ -2280,8 +2280,8 @@
     {
       "id": "OSH-000045",
       "name": "Pixel Game Craft",
-      "category": "knowledge",
-      "subcategory": "tutorials",
+      "category": "game-development",
+      "subcategory": "pixel-art",
       "types": [
         "知识资源"
       ],
