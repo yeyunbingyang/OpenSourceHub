@@ -17,6 +17,17 @@ const path=require('node:path'),fs=require('node:fs'),assert=require('node:asser
  await page.locator('#atlas').waitFor();
  await page.locator('#pause').click();await page.locator('#zoomin').click();await page.locator('#zoomout').click();await page.locator('#reset').click();
  assert.equal(await page.locator('#category-nav a').count(),data.categories.length+1);
+ // Stars 展示仅格式化，排序与原始快照保持整数。
+ const metric=JSON.parse(fs.readFileSync('updates.json','utf8')).resources;
+ const expected=n=>Number.isInteger(n)&&n>=0?(n<1000?String(n):(n/1000).toFixed(1).replace(/\.0$/,'')+'K'):'未知';
+ assert.deepEqual(await page.evaluate(()=>[0,999,1000,24681,41714,100000,null].map(compactStars)),['0','999','1K','24.7K','41.7K','100K','未知']);
+ await page.locator('#home-sort').selectOption('stars');
+ const visible=await page.locator('#home-results .stars').allTextContents();
+ const sorted=data.resources.slice().sort((a,b)=>(metric.find(x=>x.id===b.id)?.stars??-1)-(metric.find(x=>x.id===a.id)?.stars??-1));
+ assert.deepEqual(visible,sorted.map(p=>{const x=metric.find(m=>m.id===p.id);return '★ '+expected(x?.stars)+(x?.metrics_state==='stale'?' · 过期':'')}));
+ const titles=await page.locator('#home-results .stars').evaluateAll(nodes=>nodes.map(n=>n.title));
+ sorted.forEach((p,i)=>{const n=metric.find(x=>x.id===p.id)?.stars;if(Number.isInteger(n))assert(titles[i].includes(n.toLocaleString('en-US')))});
+ await page.locator('#home-sort').selectOption('new');
  fs.mkdirSync('verification',{recursive:true});await page.screenshot({path:'verification/desktop.png',fullPage:true});
  await page.getByRole('textbox',{name:'全局搜索'}).fill(p.name);
  await page.getByRole('button',{name:'探索 →'}).click();
@@ -55,6 +66,17 @@ const path=require('node:path'),fs=require('node:fs'),assert=require('node:asser
      }
    }
    if(hash==='rules'){await frame.getByRole('button',{name:'登记模板'}).click();await frame.locator('#rulebody').getByRole('heading',{name:'资源名称',exact:true}).waitFor()}
+ }
+ // 报告榜单同样显示 K 单位，真实数字仍保存在内嵌快照。
+ await page.goto(root+'#reports');await page.getByRole('heading',{name:'发现报告',exact:true}).waitFor();
+ const intel=await page.evaluate(()=>JSON.parse(document.getElementById('bundle').textContent).intelligence);
+ if(intel?.latest?.sources?.['stars-top100']?.snapshot?.items?.length){
+   await page.locator('.report-tabs [data-rtab="github"]').click();
+   await page.locator('[data-rperiod="stars"]').click();
+   const rows=intel.latest.sources['stars-top100'].snapshot.items;
+   assert.equal(await page.locator('.report-entry .stars').first().textContent(),'★ '+expected(rows[0].stars));
+   assert((await page.locator('.report-entry .stars').first().getAttribute('title')).includes(rows[0].stars.toLocaleString('en-US')));
+   await page.screenshot({path:'verification/report-stars.png',fullPage:false});
  }
  await page.setViewportSize({width:390,height:844});await page.goto(root+'#home');
  await page.getByRole('heading',{name:'探索开源世界'}).waitFor();
