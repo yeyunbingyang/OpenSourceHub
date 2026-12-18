@@ -41,10 +41,9 @@ push main、PR 与手动触发时检查登记和生成物是否同步，再构�
 - `updates.json` 单独保存官方 Release 检测快照，不覆盖 registry.json、首次登记时间、项目档案及收藏下载链接。
 - `python scripts/track_releases.py` 查询 GitHub latest release API，仅获取发布元数据；可选 GH_TOKEN 用于 API 限流。不会下载或执行安装包。
 - `python scripts/build.py` 更新 HTML；`python scripts/build.py --check` 校验生成结果。
-- 每日 UTC 01:17（UTC+8 09:17）或手动触发 Upstream release tracking 工作流。仅 main 可运行，自动提交限 updates.json 和 index.html，不强推；并发冲突时推送失败，需重新执行。
+- 原每日定时工作流 Upstream release tracking 已移除；需要刷新快照时在本地手动运行 `python scripts/track_releases.py`，再执行 `python scripts/build.py` 并提交 `updates.json` 与 `index.html`。
 - 不同标签不等于更高版本，Windows 安装包候选按文件扩展名/名称筛选，仍需人工核实。404、限流、网络错误与未支持项目独立显示。
-- 自动提交使用 GitHub Actions token，通常不会触发其他工作流或基于分支的 Pages 构建；在线 Pages 刷新可能需要手动部署。仓库与 artifact 仍提供最新快照。
-- 普通 CI 保持只读；跟踪任务仅因提交检测快照而使用 contents: write。
+- 普通 CI 保持只读；仓库仅保留 Catalog validation 与 Deploy OpenSourceHub to Pages 两个工作流文件。
 
 ## 阶段 05：智能资源管理
 

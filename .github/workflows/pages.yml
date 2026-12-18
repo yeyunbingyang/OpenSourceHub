@@ -1,8 +1,5 @@
 name: Deploy OpenSourceHub to Pages # publish generated static bundle
 on:
-  workflow_run:
-    workflows: [Build GPT-authored intelligence reports]
-    types: [completed]
   workflow_dispatch:
   push:
     branches: [main]
@@ -18,7 +15,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   deploy:
-    if: github.ref == 'refs/heads/main' && (github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main'))
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     environment:
       name: github-pages

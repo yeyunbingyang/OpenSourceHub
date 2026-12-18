@@ -27,7 +27,7 @@
 - [上游检测快照](updates.json)
 - [待审核队列](inbox.json)
 - [批量采集脚本](scripts/intake.py)
-- [版本追踪工作流](https://github.com/yeyunbingyang/OpenSourceHub/actions/workflows/releases.yml)
+- [版本追踪脚本](scripts/track_releases.py)（本地手动运行）
 - [自动校验记录](https://github.com/yeyunbingyang/OpenSourceHub/actions)
 
 ## 已登记资源
