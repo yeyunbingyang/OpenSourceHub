@@ -560,6 +560,265 @@
           "release": "https://github.com/h4ckf0r0day/obscura/releases/tag/v0.2.9"
         }
       ]
+    },
+    {
+      "id": "OSH-000005",
+      "name": "UI UX Pro Max",
+      "category": "ai-agents",
+      "subcategory": "skills-mcp",
+      "types": [
+        "开源项目",
+        "插件"
+      ],
+      "platforms": [
+        "跨平台（依赖 Agent）"
+      ],
+      "tags": [
+        "Agent Skills",
+        "UI/UX",
+        "设计系统",
+        "无障碍",
+        "前端设计"
+      ],
+      "registered_at": "2026-12-18T12:48:00+08:00",
+      "status": "待测试",
+      "license": "MIT",
+      "version": "v2.15.0",
+      "description": "面向编码 Agent 的 UI/UX 设计知识库与检索工具，按产品类型、风格、配色、字体、交互及技术栈生成设计系统，并提供响应式和无障碍检查规则。",
+      "repository": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "website": "https://www.uupm.cc/",
+      "release": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/releases/tag/v2.15.0",
+      "latest": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/releases/latest",
+      "document": "projects/ai-agents/skills-mcp/ui-ux-pro-max.md",
+      "use_cases": [
+        "为前端新页面生成可复用的颜色、排版和间距规范",
+        "为 OpenSourceHub 资源检索、分类导航和响应式布局制定设计方案",
+        "对照可访问性、交互反馈和页面性能规则开展设计评审"
+      ],
+      "summary": "面向编码 Agent 的 UI/UX 设计知识库与检索工具，按产品类型、风格、配色、字体、交互及技术栈生成设计系统，并提供响应式和无障碍检查规则。",
+      "highlights": [
+        "本地设计知识库检索与设计系统生成",
+        "按技术栈查询实现规范",
+        "设计令牌及响应式质量检查"
+      ],
+      "requirements": [
+        "兼容 Agent Skills 的编码客户端",
+        "官方检索脚本需要 Python 3.x；安装方法按客户端及官方文档选择"
+      ],
+      "content_updated_at": "2026-12-18T12:48:00+08:00",
+      "media": [],
+      "related_ids": [
+        "OSH-000006",
+        "OSH-000007",
+        "OSH-000008",
+        "OSH-000009"
+      ]
+    },
+    {
+      "id": "OSH-000006",
+      "name": "Frontend Design",
+      "category": "ai-agents",
+      "subcategory": "skills-mcp",
+      "types": [
+        "开源项目",
+        "插件"
+      ],
+      "platforms": [
+        "跨平台（依赖 Agent）"
+      ],
+      "tags": [
+        "Agent Skills",
+        "前端设计",
+        "视觉创意",
+        "艺术指导",
+        "Anthropic"
+      ],
+      "registered_at": "2026-12-18T12:48:00+08:00",
+      "status": "待测试",
+      "license": "Apache-2.0",
+      "version": "未独立发布（main）",
+      "description": "Anthropic 官方技能集合中的 frontend-design，依据真实业务内容进行独立艺术指导、色彩与字体规划、构图设计、前端实现和自我审查，减少通用模板化界面。",
+      "repository": "https://github.com/anthropics/skills",
+      "document": "projects/ai-agents/skills-mcp/frontend-design.md",
+      "use_cases": [
+        "为开源资源门户建立具有辨识度的视觉方向",
+        "根据同一业务需求独立设计差异明显的页面结构",
+        "审查标题排版、视觉层级、内容真实性及无意义装饰"
+      ],
+      "summary": "Anthropic 官方技能集合中的 frontend-design，依据真实业务内容进行独立艺术指导、色彩与字体规划、构图设计、前端实现和自我审查，减少通用模板化界面。",
+      "highlights": [
+        "以业务主题和真实内容为设计基础",
+        "先规划视觉令牌与布局，再审查并实现",
+        "重视差异化构图及有意义的交互动效"
+      ],
+      "requirements": [
+        "支持 Agent Skills 的编码客户端"
+      ],
+      "content_updated_at": "2026-12-18T12:48:00+08:00",
+      "media": [],
+      "related_ids": [
+        "OSH-000005",
+        "OSH-000007",
+        "OSH-000008",
+        "OSH-000009"
+      ]
+    },
+    {
+      "id": "OSH-000007",
+      "name": "Taste Skill",
+      "category": "ai-agents",
+      "subcategory": "skills-mcp",
+      "types": [
+        "开源项目",
+        "插件"
+      ],
+      "platforms": [
+        "跨平台（依赖 Agent）"
+      ],
+      "tags": [
+        "Agent Skills",
+        "前端设计",
+        "设计审查",
+        "视觉审美",
+        "浏览器验证"
+      ],
+      "registered_at": "2026-12-18T12:48:00+08:00",
+      "status": "待测试",
+      "license": "MIT",
+      "version": "v2.6.0",
+      "description": "为编码 Agent 提供艺术指导、视觉参考选择、内容写作、布局及本地浏览器审查的前端技能，强调主题辨识度、真实内容、克制装饰和实际响应式体验。",
+      "repository": "https://github.com/Leonxlnx/taste-skill",
+      "website": "https://tasteskill.dev",
+      "release": "https://github.com/Leonxlnx/taste-skill/releases/tag/v2.6.0",
+      "latest": "https://github.com/Leonxlnx/taste-skill/releases/latest",
+      "document": "projects/ai-agents/skills-mcp/taste-skill.md",
+      "use_cases": [
+        "构建独立前端竞稿并研究同类产品",
+        "检查 OpenSourceHub 桌面与移动端的视觉层级和阅读效率",
+        "通过浏览器截图定位问题并开展修改前后对比审查"
+      ],
+      "summary": "为编码 Agent 提供艺术指导、视觉参考选择、内容写作、布局及本地浏览器审查的前端技能，强调主题辨识度、真实内容、克制装饰和实际响应式体验。",
+      "highlights": [
+        "设计方向与样式选择工具",
+        "真实参考、文案及布局指导",
+        "本地响应式浏览器检查"
+      ],
+      "requirements": [
+        "支持 Agent Skills 的编码客户端",
+        "官方脚本需要 Node.js 22+ 及 Chrome、Edge 或 Chromium"
+      ],
+      "content_updated_at": "2026-12-18T12:48:00+08:00",
+      "media": [],
+      "related_ids": [
+        "OSH-000005",
+        "OSH-000006",
+        "OSH-000008",
+        "OSH-000009"
+      ]
+    },
+    {
+      "id": "OSH-000008",
+      "name": "Impeccable",
+      "category": "ai-agents",
+      "subcategory": "skills-mcp",
+      "types": [
+        "开源项目",
+        "插件"
+      ],
+      "platforms": [
+        "跨平台（依赖 Agent）"
+      ],
+      "tags": [
+        "Agent Skills",
+        "前端设计",
+        "设计审计",
+        "无障碍",
+        "CLI"
+      ],
+      "registered_at": "2026-12-18T12:48:00+08:00",
+      "status": "待测试",
+      "license": "Apache-2.0",
+      "version": "4.13.16（main package.json）",
+      "description": "用于编码 Agent 的前端设计与审计工具，提供 critique、audit、polish、typeset、layout 等针对性操作及确定性设计问题检测，帮助改善已有 UI 的视觉和工程质量。",
+      "repository": "https://github.com/pbakaus/impeccable",
+      "website": "https://impeccable.style",
+      "document": "projects/ai-agents/skills-mcp/impeccable.md",
+      "use_cases": [
+        "审查现有 Light Atlas 界面的视觉质量并确定修正优先级",
+        "检测通用 AI 模板痕迹、排版与间距问题",
+        "对页面进行响应式、可访问性及前端性能审计"
+      ],
+      "summary": "用于编码 Agent 的前端设计与审计工具，提供 critique、audit、polish、typeset、layout 等针对性操作及确定性设计问题检测，帮助改善已有 UI 的视觉和工程质量。",
+      "highlights": [
+        "针对组件的 critique 和 audit",
+        "设计问题检测 CLI",
+        "PRODUCT.md 与 DESIGN.md 上下文维护"
+      ],
+      "requirements": [
+        "支持的编码 Agent",
+        "Node.js 18.19+（当前 package.json engines）；部分浏览器功能需要 Chrome 或 Edge"
+      ],
+      "content_updated_at": "2026-12-18T12:48:00+08:00",
+      "media": [],
+      "related_ids": [
+        "OSH-000005",
+        "OSH-000006",
+        "OSH-000007",
+        "OSH-000009"
+      ]
+    },
+    {
+      "id": "OSH-000009",
+      "name": "Google Stitch Skills",
+      "category": "ai-agents",
+      "subcategory": "skills-mcp",
+      "types": [
+        "开源项目",
+        "插件"
+      ],
+      "platforms": [
+        "跨平台（依赖 Agent）"
+      ],
+      "tags": [
+        "Agent Skills",
+        "MCP",
+        "Google Stitch",
+        "设计系统",
+        "前端设计"
+      ],
+      "registered_at": "2026-12-18T12:48:00+08:00",
+      "status": "待测试",
+      "license": "Apache-2.0",
+      "version": "v1.0",
+      "description": "Google Labs 的 Stitch Agent Skills 与插件集合，遵循 Agent Skills 开放标准，围绕 Stitch MCP 提供从设计、设计规范提取到代码及视觉迭代的工作流。",
+      "repository": "https://github.com/google-labs-code/stitch-skills",
+      "website": "https://stitch.withgoogle.com/docs/mcp/setup",
+      "release": "https://github.com/google-labs-code/stitch-skills/releases/tag/v1.0",
+      "latest": "https://github.com/google-labs-code/stitch-skills/releases/latest",
+      "document": "projects/ai-agents/skills-mcp/google-stitch-skills.md",
+      "use_cases": [
+        "将设计构思转化为可评审的 Stitch 界面方案",
+        "提取并维护 DESIGN.md 设计规范",
+        "在支持的编码 Agent 内衔接设计、前端代码与视觉迭代"
+      ],
+      "summary": "Google Labs 的 Stitch Agent Skills 与插件集合，遵循 Agent Skills 开放标准，围绕 Stitch MCP 提供从设计、设计规范提取到代码及视觉迭代的工作流。",
+      "highlights": [
+        "16 项技能与设计、构建、实用工具插件集合",
+        "通过 Stitch MCP 串联设计和开发",
+        "跨客户端 Agent Skills 工作流"
+      ],
+      "requirements": [
+        "支持的 Agent 客户端",
+        "Stitch MCP 及有效的 API Key 或受支持的认证；联网服务"
+      ],
+      "content_updated_at": "2026-12-18T12:48:00+08:00",
+      "media": [],
+      "related_ids": [
+        "OSH-000005",
+        "OSH-000006",
+        "OSH-000007",
+        "OSH-000008"
+      ]
     }
   ]
 }
