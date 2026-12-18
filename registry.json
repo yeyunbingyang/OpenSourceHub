@@ -2433,7 +2433,7 @@
           "url": "https://github.com/Leonxlnx/cinetic/releases/download/v3.0.0/cinetic-studio.skill",
           "platform": "Agent Skills",
           "arch": "any",
-          "kind": "skill",
+          "kind": "archive",
           "version": "v3.0.0",
           "sha256": "ba8372e6d859de1923996a1ce0d093725564d9da356bb9c6fb852bbfe5386be0",
           "sha256_source": "official_release_metadata",
