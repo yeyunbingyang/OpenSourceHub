@@ -19,3 +19,14 @@
 - [Anthropic skills](https://github.com/anthropics/skills)：前端设计等。
 
 这些是可读取的远程参考，不声称在网页会话已安装。后续修改先读取本文件、AGENTS.md 和适用原始 SKILL.md。
+
+
+## 本轮补充的前端设计技能
+
+- [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)：设计风格、设计令牌、组件与页面模式检索。
+- [Impeccable](https://github.com/pbakaus/impeccable)：设计初始化、界面改进、critique 与 audit 审查流程。
+- [Google Stitch Skills](https://github.com/google-labs-code/stitch-skills)：Stitch MCP 与 Agent Skills 协作；密钥仅放在本地配置/环境变量。
+- [Anthropic Frontend Design](https://github.com/anthropics/skills/tree/main/skills/frontend-design)：内容优先、风格方向、排版与实现自评。该技能已作为远程参考，不代表网页会话已安装。
+- [Taste Skill（本项目内部审查规范）](taste-skill.md)：从视觉辨识度、排版节奏、空间关系、色彩纪律、组件一致性和真实内容密度进行独立审查；不是第三方开源仓库或已安装技能。
+
+建议工作流：先用 UI UX Pro Max 建立设计方向与系统，再用 Stitch 辅助探索原型；按 Frontend Design 原则实现；使用 Impeccable critique/audit 与 Taste Skill 进行两轮审查；最后进行真实浏览器路径和响应式验收。技能输出不得覆盖产品需求、无障碍要求或用户真实任务。
