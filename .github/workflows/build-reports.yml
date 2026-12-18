@@ -1,4 +1,4 @@
-name: Build GPT-authored intelligence reports
+name: Build GPT-authored intelligence reports # GPT writes report data; Actions only builds the static bundle
 on:
   push:
     branches: [main]
