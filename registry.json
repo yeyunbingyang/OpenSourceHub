@@ -2454,6 +2454,86 @@
           "release": "https://github.com/Leonxlnx/cinetic/releases/tag/v3.0.0"
         }
       ]
+    },
+    {
+      "id": "OSH-000047",
+      "name": "ffmpeg-skill",
+      "category": "video",
+      "subcategory": "editing",
+      "types": [
+        "开源项目",
+        "CLI 工具",
+        "插件"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "FFmpeg",
+        "Agent Skill",
+        "MCP",
+        "视频剪辑",
+        "音频处理",
+        "自动化",
+        "质量验证",
+        "Codex",
+        "Claude Code",
+        "Cursor"
+      ],
+      "registered_at": "2026-12-19T01:14:00+08:00",
+      "status": "待测试",
+      "license": "MIT",
+      "version": "v4.40.29",
+      "description": "面向 AI 编码 Agent 的本地视频与音频处理技能，基于 FFmpeg / FFprobe 提供结构化剪辑工具和 MCP 接口，覆盖裁剪拼接、画幅适配、字幕、静音处理、音频清理、响度标准化、多平台导出及输出验证；不依赖云端 API。",
+      "repository": "https://github.com/kajisho5/ffmpeg-skill",
+      "website": "https://kajisho5.github.io/ffmpeg-skill/",
+      "release": "https://github.com/kajisho5/ffmpeg-skill/releases/tag/v4.40.29",
+      "latest": "https://github.com/kajisho5/ffmpeg-skill/releases/latest",
+      "document": "projects/video/editing/ffmpeg-skill.md",
+      "use_cases": [
+        "让 Codex、Claude Code 或 Cursor 根据自然语言指令完成视频裁剪、拼接、横竖屏适配及平台导出",
+        "为视频自动添加字幕、卡拉 OK 高亮、图文叠加，并处理静音片段与音频响度",
+        "在本地批量处理视频和音频素材，避免将原始媒体上传到云端服务",
+        "通过 FFprobe、交付检查和画面联系表验证输出文件的时长、分辨率、帧率及音频参数"
+      ],
+      "summary": "让 AI Agent 调用本地 FFmpeg 完成视频与音频编辑，并通过结构化工具和输出检测验证交付结果。",
+      "content_updated_at": "2026-12-19T01:14:00+08:00",
+      "media": [],
+      "related_ids": [
+        "OSH-000046"
+      ],
+      "tag_groups": {
+        "function": [
+          "视频剪辑",
+          "字幕与图形叠加",
+          "音频处理",
+          "多平台导出",
+          "质量验证"
+        ],
+        "technology": [
+          "FFmpeg",
+          "FFprobe",
+          "Agent Skill",
+          "MCP",
+          "Python"
+        ]
+      },
+      "highlights": [
+        "提供 41 个本地处理工具，MCP 默认公开核心 12 个",
+        "覆盖剪辑、拼接、静音移除、画幅适配、字幕、音频处理及多平台导出",
+        "以结构化参数调用工具，不要求 Agent 直接拼接 FFmpeg Shell 命令",
+        "处理后检查输出媒体参数，并支持生成本地 HTML 审阅页",
+        "离线运行，不需要云端 API Key"
+      ],
+      "requirements": [
+        "FFmpeg / FFprobe 6.1 或更新版本；项目 CI 声明测试 FFmpeg 6.1、7.1、8、9",
+        "Python 3.10+；通过 npx 安装时需要 Node.js 16+",
+        "需按实际 Agent 客户端完成 Skill 或 MCP 配置；语音转写功能需要另行安装本地 ASR 引擎",
+        "上游提供 Windows、macOS、Linux 安装说明；本资源尚未进行本机实测"
+      ],
+      "downloads": []
     }
   ]
 }
