@@ -1,0 +1,1233 @@
+{
+  "report_id": "monthly-2026-12-01-probe-20261218T033525Z-50218271089-1",
+  "period_key": "monthly-2026-12-01",
+  "period": "monthly",
+  "title": "开源月报 · 2026-12-01 至 2026-12-31",
+  "coverage_start": "2026-12-01",
+  "coverage_end": "2026-12-31",
+  "data_cutoff_at": "2026-12-18T03:35:25+00:00",
+  "observed_days": 1,
+  "expected_days": 31,
+  "finalized": false,
+  "state_label": "周期进行中 · 覆盖不完整",
+  "success": 9,
+  "attempted": 10,
+  "run_ids": [
+    "probe-20261218T033525Z-50218271089-1"
+  ],
+  "projects": [
+    {
+      "github_id": 1410961834,
+      "repository": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "language": "Go",
+      "stars": 45251,
+      "forks": 16270,
+      "stars_delta": 39703,
+      "topics": [
+        "ai",
+        "ai-agents",
+        "artex",
+        "autonomous-agents",
+        "bug-bounty",
+        "docker",
+        "golang",
+        "linux",
+        "llm",
+        "mcp",
+        "nextjs",
+        "penetration-testing",
+        "pentest",
+        "postgresql",
+        "rea",
+        "red-team",
+        "security",
+        "security-automation",
+        "sqlite",
+        "typescript"
+      ],
+      "rank": 1,
+      "license": "AGPL-3.0",
+      "created_at": "2026-10-08T21:14:39+00:00",
+      "pushed_at": "2026-12-17T22:08:39+00:00",
+      "archived": false
+    },
+    {
+      "github_id": 1229774092,
+      "repository": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "language": "Python",
+      "stars": 39255,
+      "forks": 3628,
+      "stars_delta": 31430,
+      "topics": [
+        "ai-security",
+        "anthropic",
+        "application-security",
+        "bug-bounty",
+        "bugbounty",
+        "bugcrowd",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "ethical-hacking",
+        "hackerone",
+        "offensive-security",
+        "pentesting",
+        "red-team",
+        "security-tools",
+        "web-security"
+      ],
+      "rank": 2,
+      "license": "MIT",
+      "created_at": "2026-05-05T11:22:32+00:00",
+      "pushed_at": "2026-12-17T04:29:10+00:00",
+      "archived": false
+    },
+    {
+      "github_id": 1140843380,
+      "repository": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "language": "Python",
+      "stars": 85419,
+      "forks": 7728,
+      "stars_delta": 17109,
+      "topics": [
+        "agent-skills",
+        "artificial-intelligence",
+        "automation",
+        "bot",
+        "codex",
+        "command-line",
+        "data-science",
+        "dsh",
+        "dsh-plugin",
+        "golang",
+        "instagram",
+        "llms",
+        "nlp",
+        "osint",
+        "python3",
+        "reddit",
+        "terminal",
+        "tiktok",
+        "twitter",
+        "youtube"
+      ],
+      "rank": 3,
+      "license": "MIT",
+      "created_at": "2026-01-23T20:37:37+00:00",
+      "pushed_at": "2026-12-18T03:16:19+00:00",
+      "archived": false
+    },
+    {
+      "github_id": 1176011916,
+      "repository": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "language": "Python",
+      "stars": 74443,
+      "forks": 6830,
+      "stars_delta": 15649,
+      "topics": [],
+      "rank": 4,
+      "license": "Apache-2.0",
+      "created_at": "2026-03-08T13:52:57+00:00",
+      "pushed_at": "2026-11-20T10:05:15+00:00",
+      "archived": false
+    },
+    {
+      "github_id": 1135847870,
+      "repository": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "language": "TypeScript",
+      "stars": 18357,
+      "forks": 1803,
+      "stars_delta": 8556,
+      "topics": [],
+      "rank": 5,
+      "license": "Apache-2.0",
+      "created_at": "2026-01-16T17:17:17+00:00",
+      "pushed_at": "2026-12-16T22:04:54+00:00",
+      "archived": false
+    },
+    {
+      "github_id": 1153130349,
+      "repository": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "language": "TypeScript",
+      "stars": 104116,
+      "forks": 17455,
+      "stars_delta": 40810,
+      "topics": [
+        "agent-orchestration",
+        "agents",
+        "ai",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "code",
+        "vibe-coding"
+      ],
+      "rank": 6,
+      "license": "MIT",
+      "created_at": "2026-02-08T23:46:22+00:00",
+      "pushed_at": "2026-12-18T03:33:58+00:00",
+      "archived": false
+    },
+    {
+      "github_id": 1140229822,
+      "repository": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "stars": 25999,
+      "forks": 2959,
+      "stars_delta": 9261,
+      "topics": [],
+      "rank": 7,
+      "license": null,
+      "created_at": "2026-01-23T01:57:42+00:00",
+      "pushed_at": "2026-12-18T03:25:58+00:00",
+      "archived": false
+    },
+    {
+      "github_id": 1061041576,
+      "repository": "p-e-w/heretic",
+      "url": "https://github.com/p-e-w/heretic",
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "language": "Python",
+      "stars": 47607,
+      "forks": 10104,
+      "stars_delta": 6440,
+      "topics": [
+        "abliteration",
+        "anti-censorship",
+        "anticensorship",
+        "censorship",
+        "censorship-resistance",
+        "llm",
+        "transformer"
+      ],
+      "rank": 8,
+      "license": "AGPL-3.0",
+      "created_at": "2025-09-21T05:46:16+00:00",
+      "pushed_at": "2026-11-28T10:32:25+00:00",
+      "archived": true
+    },
+    {
+      "github_id": 1183888342,
+      "repository": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "stars": 192353,
+      "forks": 12428,
+      "stars_delta": 64558,
+      "topics": [
+        "agent-ide",
+        "ai-agents",
+        "automation",
+        "bot",
+        "claude-code",
+        "codex",
+        "ghostty",
+        "grok-bot",
+        "hermes-agent",
+        "mobile-app",
+        "muse",
+        "openclaw",
+        "opencode",
+        "orchestration",
+        "pi",
+        "runtime",
+        "swarm",
+        "terminal",
+        "worktrees",
+        "yc-backed"
+      ],
+      "rank": 9,
+      "license": "MIT",
+      "created_at": "2026-03-17T03:28:57+00:00",
+      "pushed_at": "2026-12-18T03:33:18+00:00",
+      "archived": false
+    },
+    {
+      "github_id": 1172963839,
+      "repository": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": 11394,
+      "forks": 1347,
+      "stars_delta": 2840,
+      "topics": [],
+      "rank": 10,
+      "license": null,
+      "created_at": "2026-03-04T21:52:32+00:00",
+      "pushed_at": "2026-12-18T00:03:26+00:00",
+      "archived": false
+    },
+    {
+      "github_id": 1061953414,
+      "repository": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "description": "Public repository for Agent Skills",
+      "language": "Python",
+      "stars": 209125,
+      "forks": 24478,
+      "stars_delta": 13113,
+      "topics": [
+        "agent-skills"
+      ],
+      "rank": 11,
+      "license": null,
+      "created_at": "2025-09-22T15:53:31+00:00",
+      "pushed_at": "2026-12-17T21:38:31+00:00",
+      "archived": false
+    },
+    {
+      "github_id": 834369920,
+      "repository": "jingyaogong/minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "language": "Python",
+      "stars": 77353,
+      "forks": 10064,
+      "stars_delta": 11949,
+      "topics": [
+        "artificial-intelligence",
+        "large-language-model"
+      ],
+      "rank": 12,
+      "license": "Apache-2.0",
+      "created_at": "2024-07-27T04:34:12+00:00",
+      "pushed_at": "2026-12-17T13:10:40+00:00",
+      "archived": false
+    },
+    {
+      "github_id": 1073224795,
+      "repository": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars": 339877,
+      "forks": 30260,
+      "stars_delta": 23443,
+      "topics": [
+        "ai",
+        "brainstorming",
+        "coding",
+        "obra",
+        "sdlc",
+        "skills",
+        "subagent-driven-development",
+        "superpowers"
+      ],
+      "rank": 13,
+      "license": "MIT",
+      "created_at": "2025-10-09T19:45:18+00:00",
+      "pushed_at": "2026-12-18T01:26:20+00:00",
+      "archived": false
+    },
+    {
+      "github_id": 1197515131,
+      "repository": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": null,
+      "stars": 142088,
+      "forks": 15353,
+      "stars_delta": 14427,
+      "topics": [
+        "awesome-list",
+        "design-md",
+        "design-system",
+        "design-tokens",
+        "figma",
+        "landing-page",
+        "vibe-coding",
+        "vibe-design",
+        "vibecoding"
+      ],
+      "rank": 14,
+      "license": "MIT",
+      "created_at": "2026-03-31T16:37:01+00:00",
+      "pushed_at": "2026-12-11T11:18:58+00:00",
+      "archived": false
+    },
+    {
+      "github_id": 1164477708,
+      "repository": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars": 42180,
+      "forks": 2782,
+      "stars_delta": 8015,
+      "topics": [
+        "antigravity",
+        "claude",
+        "claude-code",
+        "claude-code-hooks",
+        "claude-code-plugins",
+        "claude-code-skill",
+        "codex",
+        "codex-cli",
+        "context-mode",
+        "copilot",
+        "cursor-plugin",
+        "kiro",
+        "mcp",
+        "mcp-server",
+        "mcp-tools",
+        "openclaw",
+        "opencode",
+        "pi-agent",
+        "skills",
+        "zed-extension"
+      ],
+      "rank": 15,
+      "license": "NOASSERTION",
+      "created_at": "2026-02-23T05:56:28+00:00",
+      "pushed_at": "2026-12-18T03:25:08+00:00",
+      "archived": false
+    },
+    {
+      "github_id": 808045485,
+      "repository": "LadybirdBrowser/ladybird",
+      "url": "https://github.com/LadybirdBrowser/ladybird",
+      "description": "Truly independent web browser",
+      "language": "Rust",
+      "stars": 72105,
+      "forks": 3488,
+      "stars_delta": 5219,
+      "topics": [
+        "browser",
+        "browser-engine"
+      ],
+      "rank": 16,
+      "license": "BSD-2-Clause",
+      "created_at": "2024-05-30T09:18:10+00:00",
+      "pushed_at": "2026-12-18T03:30:25+00:00",
+      "archived": false
+    },
+    {
+      "github_id": 1356077516,
+      "repository": "kajisho5/ffmpeg-skill",
+      "url": "https://github.com/kajisho5/ffmpeg-skill",
+      "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+      "language": "Python",
+      "stars": 17510,
+      "forks": 1333,
+      "stars_delta": 9967,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "audio-processing",
+        "captions",
+        "claude-code",
+        "codex",
+        "coding-agent",
+        "cursor",
+        "ffmpeg",
+        "gemini-cli-extension",
+        "loudness-normalization",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "python",
+        "subtitles",
+        "transcoding",
+        "video",
+        "video-editing",
+        "whisper"
+      ],
+      "rank": 17,
+      "license": "MIT",
+      "created_at": "2026-09-03T14:33:38+00:00",
+      "pushed_at": "2026-12-18T01:57:31+00:00",
+      "archived": false
+    }
+  ],
+  "media": [
+    {
+      "article_id": "e4674a28b10df6ec73cb4121",
+      "source_id": "show-hn",
+      "source_article_id": "50946369",
+      "title": "Show HN: No compaction after 397 questions(with 6.3 Astra)",
+      "url": "https://github.com/ringlochid/polyact-cli",
+      "published_at": "2026-12-18T02:59:07+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "discussion_url": "https://news.ycombinator.com/item?id=50946369",
+      "sources": [
+        "show-hn"
+      ]
+    },
+    {
+      "article_id": "d19d2b5d524ca144b40db209",
+      "source_id": "show-hn",
+      "source_article_id": "50945873",
+      "title": "Show HN: Duckparq – Datadog at home using single binary and DuckDB and obj store",
+      "url": "https://duckparq.com/",
+      "published_at": "2026-12-18T01:48:03+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "discussion_url": "https://news.ycombinator.com/item?id=50945873",
+      "sources": [
+        "show-hn"
+      ]
+    },
+    {
+      "article_id": "f7984861a185681ca2f3fc79",
+      "source_id": "github-changelog",
+      "source_article_id": "https://github.blog/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
+      "title": "Corrected VS Code agent counts in Copilot usage metrics",
+      "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
+      "published_at": "2026-12-18T00:58:37+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "github-changelog"
+      ]
+    },
+    {
+      "article_id": "757af6d81012d1a5f3bc2dec",
+      "source_id": "github-changelog",
+      "source_article_id": "https://github.blog/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
+      "title": "GitHub Copilot app versions now available in the usage metrics API",
+      "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
+      "published_at": "2026-12-18T00:46:43+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "github-changelog"
+      ]
+    },
+    {
+      "article_id": "fc8b98b190b29cb636c175df",
+      "source_id": "lobsters",
+      "source_article_id": "https://lobste.rs/s/kmf9sr",
+      "title": "Enforcing causally-ordered message delivery on the sender’s side",
+      "url": "https://decomposition.al/blog/2023/01/18/enforcing-causally-ordered-message-delivery-on-the-senders-side/",
+      "published_at": "2026-12-17T23:59:52+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "lobsters"
+      ]
+    },
+    {
+      "article_id": "ef9e4bc38abeaba4ed67df91",
+      "source_id": "github-blog",
+      "source_article_id": "https://github.blog/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "published_at": "2026-12-17T23:34:10+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "github-blog"
+      ]
+    },
+    {
+      "article_id": "bf4d97b1eb356f0878909458",
+      "source_id": "lobsters",
+      "source_article_id": "https://lobste.rs/s/u1kntt",
+      "title": "Renovate celebrates its 10th anniversary",
+      "url": "https://www.mend.io/blog/mend-renovate-10th-anniversary/",
+      "published_at": "2026-12-17T22:54:07+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "lobsters"
+      ]
+    },
+    {
+      "article_id": "f0c7d4c2ebcd6203b071b877",
+      "source_id": "show-hn",
+      "source_article_id": "50944081",
+      "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+      "url": "https://github.com/FedNazar/KittenRed",
+      "published_at": "2026-12-17T22:46:15+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "discussion_url": "https://news.ycombinator.com/item?id=50944081",
+      "sources": [
+        "show-hn"
+      ]
+    },
+    {
+      "article_id": "40ecb7ce0e0cbcdf69deaef0",
+      "source_id": "show-hn",
+      "source_article_id": "50944071",
+      "title": "Show HN: Dotplane, SQL editor with built-in data analysis",
+      "url": "https://dotplane.ai/app",
+      "published_at": "2026-12-17T22:45:21+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "discussion_url": "https://news.ycombinator.com/item?id=50944071",
+      "sources": [
+        "show-hn"
+      ]
+    },
+    {
+      "article_id": "1751cedbaccc5b749c4f42a3",
+      "source_id": "lobsters",
+      "source_article_id": "https://lobste.rs/s/svsxo4",
+      "title": "Go, 256-bit ECC, and Post-Quantum Cryptography",
+      "url": "https://go.dev/blog/go-256ecc-pqc",
+      "published_at": "2026-12-17T22:39:30+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "lobsters"
+      ]
+    },
+    {
+      "article_id": "5c32c56e01d655ce729c923c",
+      "source_id": "show-hn",
+      "source_article_id": "50943885",
+      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+      "url": "https://lukstei.com/dsh-plugins/",
+      "published_at": "2026-12-17T22:30:17+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "discussion_url": "https://news.ycombinator.com/item?id=50943885",
+      "sources": [
+        "show-hn"
+      ]
+    },
+    {
+      "article_id": "437c1dc7c93d9db64edf88a1",
+      "source_id": "lobsters",
+      "source_article_id": "https://lobste.rs/s/fwhrhu",
+      "title": "5 years and 100Gb of offline web browsing",
+      "url": "https://ploum.net/2026-12-17-5years-offpunk.html",
+      "published_at": "2026-12-17T22:07:05+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "lobsters"
+      ]
+    },
+    {
+      "article_id": "5537dc015911f3698f4f43e7",
+      "source_id": "github-changelog",
+      "source_article_id": "https://github.blog/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
+      "title": "List GitHub Code Quality findings with the GitHub MCP server",
+      "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
+      "published_at": "2026-12-17T21:38:38+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "github-changelog"
+      ]
+    },
+    {
+      "article_id": "e1884c1dda390b196045357d",
+      "source_id": "lobsters",
+      "source_article_id": "https://lobste.rs/s/exmgsj",
+      "title": "Advent of Kludge",
+      "url": "https://aoeu.us/advent-of-kludge/",
+      "published_at": "2026-12-17T21:36:31+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "lobsters"
+      ]
+    },
+    {
+      "article_id": "d144393c5f0ecad6994688e7",
+      "source_id": "lobsters",
+      "source_article_id": "https://lobste.rs/s/bkiyn5",
+      "title": "Magnolia, a free post-quantum CA operated in Europe",
+      "url": "https://blog.magnolia-ca.eu/hello/",
+      "published_at": "2026-12-17T20:21:14+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "lobsters"
+      ]
+    },
+    {
+      "article_id": "871133923398b959fefab14f",
+      "source_id": "github-changelog",
+      "source_article_id": "https://github.blog/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
+      "title": "Rerun checks and manage reviews from pull request Overview",
+      "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview/",
+      "published_at": "2026-12-17T20:17:50+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "github-changelog"
+      ]
+    },
+    {
+      "article_id": "c019cece93974f3300efa745",
+      "source_id": "lobsters",
+      "source_article_id": "https://lobste.rs/s/q7ksw3",
+      "title": "Offpunk, an offline-first command-line browser",
+      "url": "https://offpunk.net/index.html",
+      "published_at": "2026-12-17T20:06:27+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "lobsters"
+      ]
+    },
+    {
+      "article_id": "df5f8b9d12160ca7427ef3fd",
+      "source_id": "show-hn",
+      "source_article_id": "50941287",
+      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+      "url": "https://whiteboard.build/",
+      "published_at": "2026-12-17T19:35:30+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "discussion_url": "https://news.ycombinator.com/item?id=50941287",
+      "sources": [
+        "show-hn"
+      ]
+    },
+    {
+      "article_id": "7ac44d574637f7e1467bef6b",
+      "source_id": "show-hn",
+      "source_article_id": "50939675",
+      "title": "Show HN: Gta4-reversed – Clean-room C++20 runtime reimplementation of GTA IV",
+      "url": "https://github.com/master4824/gta4-reversed",
+      "published_at": "2026-12-17T17:57:56+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "discussion_url": "https://news.ycombinator.com/item?id=50939675",
+      "sources": [
+        "show-hn"
+      ]
+    },
+    {
+      "article_id": "f4c4a9a78fcbc3948a13efe1",
+      "source_id": "github-changelog",
+      "source_article_id": "https://github.blog/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+      "title": "Customize GitHub Copilot in the cloud with dotfiles",
+      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
+      "published_at": "2026-12-17T17:45:23+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "github-changelog"
+      ]
+    },
+    {
+      "article_id": "1368821cdd5d76066cabc93d",
+      "source_id": "lobsters",
+      "source_article_id": "https://lobste.rs/s/ww4um6",
+      "title": "Technical analysis of the November 2026 security incident",
+      "url": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
+      "published_at": "2026-12-17T17:29:52+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "lobsters"
+      ]
+    },
+    {
+      "article_id": "d07baec1aae5407e022547c6",
+      "source_id": "lobsters",
+      "source_article_id": "https://lobste.rs/s/356p4z",
+      "title": "Former VirtualBox Developers Looking At Creating A Fork",
+      "url": "https://www.phoronix.com/news/VirtualBox-Fork-Likely",
+      "published_at": "2026-12-17T17:19:20+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "lobsters"
+      ]
+    },
+    {
+      "article_id": "fc244bacdc78d84554faa59a",
+      "source_id": "github-changelog",
+      "source_article_id": "https://github.blog/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+      "title": "Secret risk assessments now show enterprise public leaks",
+      "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks/",
+      "published_at": "2026-12-17T16:46:51+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "github-changelog"
+      ]
+    },
+    {
+      "article_id": "4c081cc5d5e8fd4cd27b896e",
+      "source_id": "lobsters",
+      "source_article_id": "https://lobste.rs/s/5dlyjb",
+      "title": "Devine Lu Linvega - Computers in Amber | Øredev 2026",
+      "url": "https://www.youtube.com/watch?v=LctBimd4ewk",
+      "published_at": "2026-12-17T16:31:14+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "lobsters"
+      ]
+    },
+    {
+      "article_id": "40de93bbeec50194996692f9",
+      "source_id": "github-changelog",
+      "source_article_id": "https://github.blog/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
+      "title": "GitHub Code Quality checks billing before you enable it",
+      "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga/",
+      "published_at": "2026-12-17T16:20:31+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "github-changelog"
+      ]
+    },
+    {
+      "article_id": "3ef15d347ea1c006a6a29641",
+      "source_id": "show-hn",
+      "source_article_id": "50936869",
+      "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+      "url": "https://www.impulselabs.ai/",
+      "published_at": "2026-12-17T15:08:05+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "discussion_url": "https://news.ycombinator.com/item?id=50936869",
+      "sources": [
+        "show-hn"
+      ]
+    },
+    {
+      "article_id": "8a58168d558a061ea9392410",
+      "source_id": "show-hn",
+      "source_article_id": "50936289",
+      "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
+      "url": "https://openii.gs/",
+      "published_at": "2026-12-17T14:31:16+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "discussion_url": "https://news.ycombinator.com/item?id=50936289",
+      "sources": [
+        "show-hn"
+      ]
+    },
+    {
+      "article_id": "ae7d4dfb2487099d3e725c3a",
+      "source_id": "lobsters",
+      "source_article_id": "https://lobste.rs/s/7c6klc",
+      "title": "Correct Software II: What Went Wrong",
+      "url": "https://brooker.co.za/blog/2026/12/08/incorrectness.html",
+      "published_at": "2026-12-17T14:30:04+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "lobsters"
+      ]
+    },
+    {
+      "article_id": "8d46e34b3ed508e1f9aa685b",
+      "source_id": "lobsters",
+      "source_article_id": "https://lobste.rs/s/epyska",
+      "title": "Introducing HTC, The Haskell Typechecker",
+      "url": "https://artingh.com/posts/introducing-htc/index.html",
+      "published_at": "2026-12-17T12:36:56+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "lobsters"
+      ]
+    },
+    {
+      "article_id": "acbff0df4903fdc01fcda9bc",
+      "source_id": "lobsters",
+      "source_article_id": "https://lobste.rs/s/ofn27w",
+      "title": "RIP, Kovacs",
+      "url": "https://aphyr.com/posts/432-rip-kovacs",
+      "published_at": "2026-12-17T06:02:31+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "lobsters"
+      ]
+    },
+    {
+      "article_id": "ce029cb48018689ee67ea2a4",
+      "source_id": "lobsters",
+      "source_article_id": "https://lobste.rs/s/mpr6jg",
+      "title": "The end of Anna's Archive",
+      "url": "https://annas-archive.gl/",
+      "published_at": "2026-12-17T02:37:41+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "lobsters"
+      ]
+    },
+    {
+      "article_id": "0593a1cc366451255eb3e8f1",
+      "source_id": "github-changelog",
+      "source_article_id": "https://github.blog/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
+      "title": "GitHub Copilot is now generally available in Xcode",
+      "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
+      "published_at": "2026-12-17T01:09:56+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "github-changelog"
+      ]
+    },
+    {
+      "article_id": "c81a3d17ff63a6c8a387b618",
+      "source_id": "show-hn",
+      "source_article_id": "50927560",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "url": "https://wisdomtable.ai/",
+      "published_at": "2026-12-16T23:02:25+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "discussion_url": "https://news.ycombinator.com/item?id=50927560",
+      "sources": [
+        "show-hn"
+      ]
+    },
+    {
+      "article_id": "0a572194eb253719e37e54bb",
+      "source_id": "lobsters",
+      "source_article_id": "https://lobste.rs/s/vimp76",
+      "title": "CVE-2026-145930 \"Dirty Wrap\": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "published_at": "2026-12-16T22:54:22+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "lobsters"
+      ]
+    },
+    {
+      "article_id": "e00047b08f5ec22d2e86932a",
+      "source_id": "github-changelog",
+      "source_article_id": "https://github.blog/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga",
+      "title": "GitHub CLI: Expiring tokens by default for new sign-ins",
+      "url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/",
+      "published_at": "2026-12-16T21:58:26+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "github-changelog"
+      ]
+    },
+    {
+      "article_id": "ad93e34999ebc1069abf405a",
+      "source_id": "lobsters",
+      "source_article_id": "https://lobste.rs/s/magmwz",
+      "title": "X.Org Server 26.1 Released (First Major In Five Years)",
+      "url": "https://www.phoronix.com/news/X.Org-Server-26.1",
+      "published_at": "2026-12-16T21:47:54+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "lobsters"
+      ]
+    },
+    {
+      "article_id": "5183f82fbc2169a973fdf400",
+      "source_id": "github-changelog",
+      "source_article_id": "https://github.blog/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members",
+      "title": "Enterprise teams now support up to 15,000 members",
+      "url": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/",
+      "published_at": "2026-12-16T21:24:56+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "github-changelog"
+      ]
+    },
+    {
+      "article_id": "18236e1bbaabaed13795b2f6",
+      "source_id": "lobsters",
+      "source_article_id": "https://lobste.rs/s/0tev1o",
+      "title": "Feed readers have design issues",
+      "url": "https://dynomight.net/feed-readers/",
+      "published_at": "2026-12-16T21:10:20+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "lobsters"
+      ]
+    },
+    {
+      "article_id": "968f3faff706db5a30d17326",
+      "source_id": "lobsters",
+      "source_article_id": "https://lobste.rs/s/zxir67",
+      "title": "Internet Friends",
+      "url": "https://xkcd.com/3338/",
+      "published_at": "2026-12-16T19:57:12+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "lobsters"
+      ]
+    },
+    {
+      "article_id": "27e88fcdd4c756038bd3fc06",
+      "source_id": "lobsters",
+      "source_article_id": "https://lobste.rs/s/m1joiz",
+      "title": "Own Your Phone initiative",
+      "url": "https://www.ownyourphone.org/",
+      "published_at": "2026-12-16T19:08:26+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "lobsters"
+      ]
+    },
+    {
+      "article_id": "8b3ae0f2ad6b956884fe544a",
+      "source_id": "github-blog",
+      "source_article_id": "https://github.blog/how-to-use-evals-to-make-github-copilot-more-effective",
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "published_at": "2026-12-16T17:31:44+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "github-blog"
+      ]
+    },
+    {
+      "article_id": "fe412b9b119f62b8506a3108",
+      "source_id": "lobsters",
+      "source_article_id": "https://lobste.rs/s/hsidpk",
+      "title": "Some final thoughts for the students in my grad PL class",
+      "url": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/",
+      "published_at": "2026-12-16T16:05:15+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "lobsters"
+      ]
+    },
+    {
+      "article_id": "e1430ad15c8a9c939c943a2f",
+      "source_id": "github-blog",
+      "source_article_id": "https://github.blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+      "published_at": "2026-12-15T16:00:00+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "github-blog"
+      ]
+    },
+    {
+      "article_id": "21e50d90d7ee5b056a23d90d",
+      "source_id": "github-blog",
+      "source_article_id": "https://github.blog/update-on-the-may-2026-github-security-incident",
+      "title": "Update on the May 2026 GitHub security incident",
+      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+      "published_at": "2026-12-10T22:01:44+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "github-blog"
+      ]
+    },
+    {
+      "article_id": "7508621543cf5c8ed5d1ed29",
+      "source_id": "github-blog",
+      "source_article_id": "https://github.blog/github-availability-report-november-2026",
+      "title": "GitHub availability report: November 2026",
+      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+      "published_at": "2026-12-10T01:36:41+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "github-blog"
+      ]
+    },
+    {
+      "article_id": "ecd6b38b3c564e5b83487466",
+      "source_id": "github-blog",
+      "source_article_id": "https://github.blog/podcast-from-algoraves-to-quantum-computing",
+      "title": "Creative coding from algoraves to quantum computing",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+      "published_at": "2026-12-09T18:29:37+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "github-blog"
+      ]
+    },
+    {
+      "article_id": "8c408ba7c6bff1671f8d7baf",
+      "source_id": "github-blog",
+      "source_article_id": "https://github.blog/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
+      "title": "12 years of the GitHub Security Bug Bounty program",
+      "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+      "published_at": "2026-12-09T17:01:50+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "github-blog"
+      ]
+    },
+    {
+      "article_id": "03c2db5bfcdf675f6675edb0",
+      "source_id": "github-blog",
+      "source_article_id": "https://github.blog/secure-your-repository-in-two-minutes-gh-secure",
+      "title": "Secure your repository in two minutes with gh secure",
+      "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+      "published_at": "2026-12-08T20:06:26+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "github-blog"
+      ]
+    },
+    {
+      "article_id": "a0bc238f53fc8d13a658c08f",
+      "source_id": "github-blog",
+      "source_article_id": "https://github.blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "published_at": "2026-12-07T16:54:29+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "github-blog"
+      ]
+    },
+    {
+      "article_id": "a631707a165c217812c3f655",
+      "source_id": "github-blog",
+      "source_article_id": "https://github.blog/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
+      "title": "How do you build securely when AI is writing more of the code?",
+      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+      "published_at": "2026-12-02T18:30:34+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "github-blog"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "trending-daily",
+      "source_url": "https://github.com/trending?since=daily",
+      "resolved_source_url": null,
+      "status": "success",
+      "item_count": 11,
+      "expected_count": 11,
+      "invalid_count": 0,
+      "error": null,
+      "collected_at": "2026-12-18T03:35:25+00:00"
+    },
+    {
+      "source_id": "trending-weekly",
+      "source_url": "https://github.com/trending?since=weekly",
+      "resolved_source_url": null,
+      "status": "success",
+      "item_count": 15,
+      "expected_count": 15,
+      "invalid_count": 0,
+      "error": null,
+      "collected_at": "2026-12-18T03:35:25+00:00"
+    },
+    {
+      "source_id": "trending-monthly",
+      "source_url": "https://github.com/trending?since=monthly",
+      "resolved_source_url": null,
+      "status": "success",
+      "item_count": 17,
+      "expected_count": 17,
+      "invalid_count": 0,
+      "error": null,
+      "collected_at": "2026-12-18T03:35:25+00:00"
+    },
+    {
+      "source_id": "stars-top100",
+      "source_url": "https://api.github.com/search/repositories",
+      "resolved_source_url": null,
+      "status": "success",
+      "item_count": 100,
+      "expected_count": 100,
+      "invalid_count": 0,
+      "error": null,
+      "collected_at": "2026-12-18T03:35:25+00:00"
+    },
+    {
+      "source_id": "new-repositories",
+      "source_url": "https://api.github.com/search/repositories",
+      "resolved_source_url": null,
+      "status": "success",
+      "item_count": 100,
+      "expected_count": 100,
+      "invalid_count": 0,
+      "error": null,
+      "collected_at": "2026-12-18T03:35:25+00:00"
+    },
+    {
+      "source_id": "github-blog",
+      "source_url": "https://github.blog/feed/",
+      "resolved_source_url": "https://github.blog/feed/",
+      "status": "success",
+      "item_count": 10,
+      "expected_count": 10,
+      "invalid_count": 0,
+      "error": null,
+      "collected_at": "2026-12-18T03:35:25+00:00"
+    },
+    {
+      "source_id": "github-changelog",
+      "source_url": "https://github.blog/changelog/feed/",
+      "resolved_source_url": "https://github.blog/changelog/feed/",
+      "status": "success",
+      "item_count": 10,
+      "expected_count": 10,
+      "invalid_count": 0,
+      "error": null,
+      "collected_at": "2026-12-18T03:35:25+00:00"
+    },
+    {
+      "source_id": "cncf",
+      "source_url": "https://www.cncf.io/feed/",
+      "resolved_source_url": null,
+      "status": "error",
+      "item_count": 0,
+      "expected_count": null,
+      "invalid_count": 0,
+      "error": "http_403",
+      "collected_at": "2026-12-18T03:35:25+00:00"
+    },
+    {
+      "source_id": "lobsters",
+      "source_url": "https://lobste.rs/rss",
+      "resolved_source_url": "https://lobste.rs/rss",
+      "status": "success",
+      "item_count": 20,
+      "expected_count": 20,
+      "invalid_count": 0,
+      "error": null,
+      "collected_at": "2026-12-18T03:35:25+00:00"
+    },
+    {
+      "source_id": "show-hn",
+      "source_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
+      "resolved_source_url": null,
+      "status": "success",
+      "item_count": 10,
+      "expected_count": 10,
+      "invalid_count": 0,
+      "error": null,
+      "collected_at": "2026-12-18T03:35:25+00:00"
+    }
+  ],
+  "board_collected_at": "2026-12-18T03:35:25+00:00"
+}

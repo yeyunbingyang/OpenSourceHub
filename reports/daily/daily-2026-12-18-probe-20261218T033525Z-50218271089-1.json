@@ -1,0 +1,715 @@
+{
+  "report_id": "daily-2026-12-18-probe-20261218T033525Z-50218271089-1",
+  "period_key": "daily-2026-12-18",
+  "period": "daily",
+  "title": "开源日报 · 2026-12-18",
+  "coverage_start": "2026-12-18",
+  "coverage_end": "2026-12-18",
+  "data_cutoff_at": "2026-12-18T03:35:25+00:00",
+  "observed_days": 1,
+  "expected_days": 1,
+  "finalized": false,
+  "state_label": "周期进行中 · 覆盖不完整",
+  "success": 9,
+  "attempted": 10,
+  "run_ids": [
+    "probe-20261218T033525Z-50218271089-1"
+  ],
+  "projects": [
+    {
+      "github_id": 1172963839,
+      "repository": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": 11394,
+      "forks": 1347,
+      "stars_delta": 1248,
+      "topics": [],
+      "rank": 1,
+      "license": null,
+      "created_at": "2026-03-04T21:52:32+00:00",
+      "pushed_at": "2026-12-18T00:03:26+00:00",
+      "archived": false
+    },
+    {
+      "github_id": 1148788086,
+      "repository": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 351028,
+      "forks": 29760,
+      "stars_delta": 1347,
+      "topics": [],
+      "rank": 2,
+      "license": "MIT",
+      "created_at": "2026-02-03T11:15:53+00:00",
+      "pushed_at": "2026-12-17T12:00:34+00:00",
+      "archived": false
+    },
+    {
+      "github_id": 1087192965,
+      "repository": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars": 72670,
+      "forks": 7106,
+      "stars_delta": 1265,
+      "topics": [
+        "agentic-ai",
+        "agentic-coding",
+        "agentic-engineering",
+        "agentic-workflow",
+        "ai",
+        "ai-agents",
+        "anthropic",
+        "best-practices",
+        "boris",
+        "claude",
+        "claude-ai",
+        "claude-code",
+        "claude-code-agents",
+        "claude-code-best-practices",
+        "claude-code-commands",
+        "claude-code-skills",
+        "context-engineering",
+        "pakistan",
+        "pakistani-developer",
+        "vibe-coding"
+      ],
+      "rank": 3,
+      "license": "MIT",
+      "created_at": "2025-10-31T14:15:28+00:00",
+      "pushed_at": "2026-12-18T03:32:01+00:00",
+      "archived": false
+    },
+    {
+      "github_id": 1151113612,
+      "repository": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "stars": 6079,
+      "forks": 648,
+      "stars_delta": 265,
+      "topics": [
+        "gemini",
+        "gemini-api",
+        "skills"
+      ],
+      "rank": 4,
+      "license": "Apache-2.0",
+      "created_at": "2026-02-06T04:17:28+00:00",
+      "pushed_at": "2026-12-17T10:10:29+00:00",
+      "archived": false
+    },
+    {
+      "github_id": 1409045630,
+      "repository": "danieldaeschle/rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "stars": 3094,
+      "forks": 330,
+      "stars_delta": 670,
+      "topics": [
+        "artcraft",
+        "gpui",
+        "ms-teams",
+        "rust"
+      ],
+      "rank": 5,
+      "license": "MIT",
+      "created_at": "2026-10-07T16:00:48+00:00",
+      "pushed_at": "2026-12-18T03:13:59+00:00",
+      "archived": false
+    },
+    {
+      "github_id": 234231371,
+      "repository": "gofiber/fiber",
+      "url": "https://github.com/gofiber/fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "language": "Go",
+      "stars": 41007,
+      "forks": 2251,
+      "stars_delta": 385,
+      "topics": [
+        "express",
+        "expressjs",
+        "fast",
+        "fiber",
+        "flexible",
+        "framework",
+        "friendly",
+        "go",
+        "golang",
+        "hacktoberfest",
+        "hacktoberfest2020",
+        "nodejs",
+        "performance",
+        "rest-api",
+        "web"
+      ],
+      "rank": 6,
+      "license": "MIT",
+      "created_at": "2020-01-16T03:59:20+00:00",
+      "pushed_at": "2026-12-17T21:38:51+00:00",
+      "archived": false
+    },
+    {
+      "github_id": 74627617,
+      "repository": "commaai/openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "language": "Python",
+      "stars": 65423,
+      "forks": 11585,
+      "stars_delta": 218,
+      "topics": [
+        "advanced-driver-assistance-systems",
+        "driver-assistance-systems",
+        "robotics"
+      ],
+      "rank": 7,
+      "license": "MIT",
+      "created_at": "2016-11-24T01:33:30+00:00",
+      "pushed_at": "2026-12-18T03:10:23+00:00",
+      "archived": false
+    },
+    {
+      "github_id": 180687624,
+      "repository": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "language": "Go",
+      "stars": 40857,
+      "forks": 1082,
+      "stars_delta": 369,
+      "topics": [
+        "containers",
+        "devsecops",
+        "docker",
+        "go",
+        "golang",
+        "hacktoberfest",
+        "iac",
+        "infrastructure-as-code",
+        "kubernetes",
+        "misconfiguration",
+        "security",
+        "security-tools",
+        "vulnerability",
+        "vulnerability-detection",
+        "vulnerability-scanners"
+      ],
+      "rank": 8,
+      "license": "Apache-2.0",
+      "created_at": "2019-04-11T01:01:07+00:00",
+      "pushed_at": "2026-12-17T14:50:08+00:00",
+      "archived": false
+    },
+    {
+      "github_id": 1414867785,
+      "repository": "Zaneris/passenger",
+      "url": "https://github.com/Zaneris/passenger",
+      "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+      "language": "C#",
+      "stars": 2186,
+      "forks": 154,
+      "stars_delta": 386,
+      "topics": [
+        "avalonia",
+        "csharp",
+        "debugger",
+        "dotnet",
+        "ide",
+        "mcp",
+        "profiler",
+        "roslyn"
+      ],
+      "rank": 9,
+      "license": "MIT",
+      "created_at": "2026-10-11T23:52:13+00:00",
+      "pushed_at": "2026-12-18T03:03:49+00:00",
+      "archived": false
+    },
+    {
+      "github_id": 997390194,
+      "repository": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 19310,
+      "forks": 3260,
+      "stars_delta": 1419,
+      "topics": [
+        "agent",
+        "ai",
+        "ai-penetration-testing",
+        "autonomous-exploit-testing",
+        "cybersecurity",
+        "generative-ai",
+        "hacking",
+        "langchain",
+        "langgraph",
+        "llm",
+        "pentest",
+        "pentesting"
+      ],
+      "rank": 10,
+      "license": "Apache-2.0",
+      "created_at": "2025-06-06T12:55:02+00:00",
+      "pushed_at": "2026-12-18T03:17:55+00:00",
+      "archived": false
+    }
+  ],
+  "media": [
+    {
+      "article_id": "e4674a28b10df6ec73cb4121",
+      "source_id": "show-hn",
+      "source_article_id": "50946369",
+      "title": "Show HN: No compaction after 397 questions(with 6.3 Astra)",
+      "url": "https://github.com/ringlochid/polyact-cli",
+      "published_at": "2026-12-18T02:59:07+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "discussion_url": "https://news.ycombinator.com/item?id=50946369",
+      "sources": [
+        "show-hn"
+      ]
+    },
+    {
+      "article_id": "d19d2b5d524ca144b40db209",
+      "source_id": "show-hn",
+      "source_article_id": "50945873",
+      "title": "Show HN: Duckparq – Datadog at home using single binary and DuckDB and obj store",
+      "url": "https://duckparq.com/",
+      "published_at": "2026-12-18T01:48:03+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "discussion_url": "https://news.ycombinator.com/item?id=50945873",
+      "sources": [
+        "show-hn"
+      ]
+    },
+    {
+      "article_id": "f7984861a185681ca2f3fc79",
+      "source_id": "github-changelog",
+      "source_article_id": "https://github.blog/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
+      "title": "Corrected VS Code agent counts in Copilot usage metrics",
+      "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
+      "published_at": "2026-12-18T00:58:37+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "github-changelog"
+      ]
+    },
+    {
+      "article_id": "757af6d81012d1a5f3bc2dec",
+      "source_id": "github-changelog",
+      "source_article_id": "https://github.blog/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
+      "title": "GitHub Copilot app versions now available in the usage metrics API",
+      "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
+      "published_at": "2026-12-18T00:46:43+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "github-changelog"
+      ]
+    },
+    {
+      "article_id": "fc8b98b190b29cb636c175df",
+      "source_id": "lobsters",
+      "source_article_id": "https://lobste.rs/s/kmf9sr",
+      "title": "Enforcing causally-ordered message delivery on the sender’s side",
+      "url": "https://decomposition.al/blog/2023/01/18/enforcing-causally-ordered-message-delivery-on-the-senders-side/",
+      "published_at": "2026-12-17T23:59:52+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "lobsters"
+      ]
+    },
+    {
+      "article_id": "ef9e4bc38abeaba4ed67df91",
+      "source_id": "github-blog",
+      "source_article_id": "https://github.blog/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "published_at": "2026-12-17T23:34:10+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "github-blog"
+      ]
+    },
+    {
+      "article_id": "bf4d97b1eb356f0878909458",
+      "source_id": "lobsters",
+      "source_article_id": "https://lobste.rs/s/u1kntt",
+      "title": "Renovate celebrates its 10th anniversary",
+      "url": "https://www.mend.io/blog/mend-renovate-10th-anniversary/",
+      "published_at": "2026-12-17T22:54:07+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "lobsters"
+      ]
+    },
+    {
+      "article_id": "f0c7d4c2ebcd6203b071b877",
+      "source_id": "show-hn",
+      "source_article_id": "50944081",
+      "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+      "url": "https://github.com/FedNazar/KittenRed",
+      "published_at": "2026-12-17T22:46:15+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "discussion_url": "https://news.ycombinator.com/item?id=50944081",
+      "sources": [
+        "show-hn"
+      ]
+    },
+    {
+      "article_id": "40ecb7ce0e0cbcdf69deaef0",
+      "source_id": "show-hn",
+      "source_article_id": "50944071",
+      "title": "Show HN: Dotplane, SQL editor with built-in data analysis",
+      "url": "https://dotplane.ai/app",
+      "published_at": "2026-12-17T22:45:21+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "discussion_url": "https://news.ycombinator.com/item?id=50944071",
+      "sources": [
+        "show-hn"
+      ]
+    },
+    {
+      "article_id": "1751cedbaccc5b749c4f42a3",
+      "source_id": "lobsters",
+      "source_article_id": "https://lobste.rs/s/svsxo4",
+      "title": "Go, 256-bit ECC, and Post-Quantum Cryptography",
+      "url": "https://go.dev/blog/go-256ecc-pqc",
+      "published_at": "2026-12-17T22:39:30+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "lobsters"
+      ]
+    },
+    {
+      "article_id": "5c32c56e01d655ce729c923c",
+      "source_id": "show-hn",
+      "source_article_id": "50943885",
+      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+      "url": "https://lukstei.com/dsh-plugins/",
+      "published_at": "2026-12-17T22:30:17+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "discussion_url": "https://news.ycombinator.com/item?id=50943885",
+      "sources": [
+        "show-hn"
+      ]
+    },
+    {
+      "article_id": "437c1dc7c93d9db64edf88a1",
+      "source_id": "lobsters",
+      "source_article_id": "https://lobste.rs/s/fwhrhu",
+      "title": "5 years and 100Gb of offline web browsing",
+      "url": "https://ploum.net/2026-12-17-5years-offpunk.html",
+      "published_at": "2026-12-17T22:07:05+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "lobsters"
+      ]
+    },
+    {
+      "article_id": "5537dc015911f3698f4f43e7",
+      "source_id": "github-changelog",
+      "source_article_id": "https://github.blog/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
+      "title": "List GitHub Code Quality findings with the GitHub MCP server",
+      "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
+      "published_at": "2026-12-17T21:38:38+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "github-changelog"
+      ]
+    },
+    {
+      "article_id": "e1884c1dda390b196045357d",
+      "source_id": "lobsters",
+      "source_article_id": "https://lobste.rs/s/exmgsj",
+      "title": "Advent of Kludge",
+      "url": "https://aoeu.us/advent-of-kludge/",
+      "published_at": "2026-12-17T21:36:31+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "lobsters"
+      ]
+    },
+    {
+      "article_id": "d144393c5f0ecad6994688e7",
+      "source_id": "lobsters",
+      "source_article_id": "https://lobste.rs/s/bkiyn5",
+      "title": "Magnolia, a free post-quantum CA operated in Europe",
+      "url": "https://blog.magnolia-ca.eu/hello/",
+      "published_at": "2026-12-17T20:21:14+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "lobsters"
+      ]
+    },
+    {
+      "article_id": "871133923398b959fefab14f",
+      "source_id": "github-changelog",
+      "source_article_id": "https://github.blog/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
+      "title": "Rerun checks and manage reviews from pull request Overview",
+      "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview/",
+      "published_at": "2026-12-17T20:17:50+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "github-changelog"
+      ]
+    },
+    {
+      "article_id": "c019cece93974f3300efa745",
+      "source_id": "lobsters",
+      "source_article_id": "https://lobste.rs/s/q7ksw3",
+      "title": "Offpunk, an offline-first command-line browser",
+      "url": "https://offpunk.net/index.html",
+      "published_at": "2026-12-17T20:06:27+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "lobsters"
+      ]
+    },
+    {
+      "article_id": "df5f8b9d12160ca7427ef3fd",
+      "source_id": "show-hn",
+      "source_article_id": "50941287",
+      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+      "url": "https://whiteboard.build/",
+      "published_at": "2026-12-17T19:35:30+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "discussion_url": "https://news.ycombinator.com/item?id=50941287",
+      "sources": [
+        "show-hn"
+      ]
+    },
+    {
+      "article_id": "7ac44d574637f7e1467bef6b",
+      "source_id": "show-hn",
+      "source_article_id": "50939675",
+      "title": "Show HN: Gta4-reversed – Clean-room C++20 runtime reimplementation of GTA IV",
+      "url": "https://github.com/master4824/gta4-reversed",
+      "published_at": "2026-12-17T17:57:56+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "discussion_url": "https://news.ycombinator.com/item?id=50939675",
+      "sources": [
+        "show-hn"
+      ]
+    },
+    {
+      "article_id": "f4c4a9a78fcbc3948a13efe1",
+      "source_id": "github-changelog",
+      "source_article_id": "https://github.blog/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+      "title": "Customize GitHub Copilot in the cloud with dotfiles",
+      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
+      "published_at": "2026-12-17T17:45:23+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "github-changelog"
+      ]
+    },
+    {
+      "article_id": "1368821cdd5d76066cabc93d",
+      "source_id": "lobsters",
+      "source_article_id": "https://lobste.rs/s/ww4um6",
+      "title": "Technical analysis of the November 2026 security incident",
+      "url": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
+      "published_at": "2026-12-17T17:29:52+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "lobsters"
+      ]
+    },
+    {
+      "article_id": "d07baec1aae5407e022547c6",
+      "source_id": "lobsters",
+      "source_article_id": "https://lobste.rs/s/356p4z",
+      "title": "Former VirtualBox Developers Looking At Creating A Fork",
+      "url": "https://www.phoronix.com/news/VirtualBox-Fork-Likely",
+      "published_at": "2026-12-17T17:19:20+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "lobsters"
+      ]
+    },
+    {
+      "article_id": "fc244bacdc78d84554faa59a",
+      "source_id": "github-changelog",
+      "source_article_id": "https://github.blog/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+      "title": "Secret risk assessments now show enterprise public leaks",
+      "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks/",
+      "published_at": "2026-12-17T16:46:51+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "github-changelog"
+      ]
+    },
+    {
+      "article_id": "4c081cc5d5e8fd4cd27b896e",
+      "source_id": "lobsters",
+      "source_article_id": "https://lobste.rs/s/5dlyjb",
+      "title": "Devine Lu Linvega - Computers in Amber | Øredev 2026",
+      "url": "https://www.youtube.com/watch?v=LctBimd4ewk",
+      "published_at": "2026-12-17T16:31:14+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "lobsters"
+      ]
+    },
+    {
+      "article_id": "40de93bbeec50194996692f9",
+      "source_id": "github-changelog",
+      "source_article_id": "https://github.blog/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
+      "title": "GitHub Code Quality checks billing before you enable it",
+      "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga/",
+      "published_at": "2026-12-17T16:20:31+00:00",
+      "summary": null,
+      "summary_state": "untranslated",
+      "sources": [
+        "github-changelog"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "trending-daily",
+      "source_url": "https://github.com/trending?since=daily",
+      "resolved_source_url": null,
+      "status": "success",
+      "item_count": 11,
+      "expected_count": 11,
+      "invalid_count": 0,
+      "error": null,
+      "collected_at": "2026-12-18T03:35:25+00:00"
+    },
+    {
+      "source_id": "trending-weekly",
+      "source_url": "https://github.com/trending?since=weekly",
+      "resolved_source_url": null,
+      "status": "success",
+      "item_count": 15,
+      "expected_count": 15,
+      "invalid_count": 0,
+      "error": null,
+      "collected_at": "2026-12-18T03:35:25+00:00"
+    },
+    {
+      "source_id": "trending-monthly",
+      "source_url": "https://github.com/trending?since=monthly",
+      "resolved_source_url": null,
+      "status": "success",
+      "item_count": 17,
+      "expected_count": 17,
+      "invalid_count": 0,
+      "error": null,
+      "collected_at": "2026-12-18T03:35:25+00:00"
+    },
+    {
+      "source_id": "stars-top100",
+      "source_url": "https://api.github.com/search/repositories",
+      "resolved_source_url": null,
+      "status": "success",
+      "item_count": 100,
+      "expected_count": 100,
+      "invalid_count": 0,
+      "error": null,
+      "collected_at": "2026-12-18T03:35:25+00:00"
+    },
+    {
+      "source_id": "new-repositories",
+      "source_url": "https://api.github.com/search/repositories",
+      "resolved_source_url": null,
+      "status": "success",
+      "item_count": 100,
+      "expected_count": 100,
+      "invalid_count": 0,
+      "error": null,
+      "collected_at": "2026-12-18T03:35:25+00:00"
+    },
+    {
+      "source_id": "github-blog",
+      "source_url": "https://github.blog/feed/",
+      "resolved_source_url": "https://github.blog/feed/",
+      "status": "success",
+      "item_count": 10,
+      "expected_count": 10,
+      "invalid_count": 0,
+      "error": null,
+      "collected_at": "2026-12-18T03:35:25+00:00"
+    },
+    {
+      "source_id": "github-changelog",
+      "source_url": "https://github.blog/changelog/feed/",
+      "resolved_source_url": "https://github.blog/changelog/feed/",
+      "status": "success",
+      "item_count": 10,
+      "expected_count": 10,
+      "invalid_count": 0,
+      "error": null,
+      "collected_at": "2026-12-18T03:35:25+00:00"
+    },
+    {
+      "source_id": "cncf",
+      "source_url": "https://www.cncf.io/feed/",
+      "resolved_source_url": null,
+      "status": "error",
+      "item_count": 0,
+      "expected_count": null,
+      "invalid_count": 0,
+      "error": "http_403",
+      "collected_at": "2026-12-18T03:35:25+00:00"
+    },
+    {
+      "source_id": "lobsters",
+      "source_url": "https://lobste.rs/rss",
+      "resolved_source_url": "https://lobste.rs/rss",
+      "status": "success",
+      "item_count": 20,
+      "expected_count": 20,
+      "invalid_count": 0,
+      "error": null,
+      "collected_at": "2026-12-18T03:35:25+00:00"
+    },
+    {
+      "source_id": "show-hn",
+      "source_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
+      "resolved_source_url": null,
+      "status": "success",
+      "item_count": 10,
+      "expected_count": 10,
+      "invalid_count": 0,
+      "error": null,
+      "collected_at": "2026-12-18T03:35:25+00:00"
+    }
+  ],
+  "board_collected_at": "2026-12-18T03:35:25+00:00"
+}
