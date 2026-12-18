@@ -1,6 +1,6 @@
 # nb3-pixel-character-craft｜AI 像素角色与动画制作
 
-- 编号：OSH-000037
+- 编号：OSH-000040
 - 登记时间：2026-12-19T00:00:00+08:00
 - 一级分类 / 二级分类：游戏开发 / pixel-art
 - 资源类型：开源项目、插件、CLI 工具、Web 应用
@@ -63,9 +63,9 @@ V3 除了人形角色，还加入参数化四足动物角色工作流，覆盖�
 
 ## 相关项目及官方来源
 
-- 场景制作：[OSH-000038 nb3-pixel-scene-craft](nb3-pixel-scene-craft.md)
-- 水面与 2.5D：[OSH-000039 pixel-water-and-25d-layers](pixel-water-and-25d-layers.md)
+- 场景制作：[OSH-000041 nb3-pixel-scene-craft](nb3-pixel-scene-craft.md)
+- 水面与 2.5D：[OSH-000042 pixel-water-and-25d-layers](pixel-water-and-25d-layers.md)
 - 像素艺术 Agent 技能：[OSH-000027 Pixelcore](../../../ai-agents/skills-mcp/pixelcore.md)
-- 引擎：[OSH-000040 Three.js](../../../../graphics-3d/threejs/threejs.md)、[OSH-000041 Godot](../../engines/godot.md)
-- 专题总览：[OSH-000042 Pixel Game Craft](pixel-game-craft-ecosystem.md)
+- 引擎：[OSH-000043 Three.js](../../../../graphics-3d/threejs/threejs.md)、[OSH-000044 Godot](../../engines/godot.md)
+- 专题总览：[OSH-000045 Pixel Game Craft](pixel-game-craft-ecosystem.md)
 - 上游许可证：https://github.com/cayden970207/nb3-pixel-character-craft/blob/main/LICENSE
