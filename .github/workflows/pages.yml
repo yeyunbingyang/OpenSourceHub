@@ -1,4 +1,4 @@
-name: Deploy OpenSourceHub to Pages
+name: Deploy OpenSourceHub to Pages # publish generated static bundle
 on:
   workflow_dispatch:
   push:
