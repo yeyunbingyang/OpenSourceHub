@@ -4,7 +4,9 @@ const path=require('node:path'),fs=require('node:fs'),assert=require('node:asser
 (async()=>{
  const browser=await chromium.launch({headless:true}),errors=[];
  try{
+ // The UI journey is loaded from file:// in CI; stub the Clipboard API so this test validates the copy-success UI path rather than host clipboard permissions.
  const page=await browser.newPage({viewport:{width:1440,height:900},acceptDownloads:true});
+ await page.addInitScript(()=>{Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:async()=>{}}})});
  page.on('pageerror',e=>errors.push(e.message));
  const root=pathToFileURL(path.resolve('index.html')).href;
  const data=JSON.parse(fs.readFileSync('registry.json','utf8')),p=data.resources[0];

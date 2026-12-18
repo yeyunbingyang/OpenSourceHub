@@ -115,7 +115,8 @@ def repo_from_api(row):
     slug=row.get("full_name")
     if not isinstance(slug,str) or not SLUG.fullmatch(slug) or row.get("private") is not False or type(row.get("id")) is not int or row["id"]<=0:
         raise ValueError("invalid public repository")
-    return {"github_id":row["id"],"repository":slug,"url":"https://github.com/"+slug,"description":row.get("description"),"language":row.get("language"),"stars":number(row.get("stargazers_count")),"forks":number(row.get("forks_count")),"topics":row.get("topics") or [],"license":(row.get("license") or {}).get("spdx_id"),"created_at":timestamp(row.get("created_at")),"pushed_at":timestamp(row.get("pushed_at")),"archived":row.get("archived"),"stars_delta":None}
+    owner=row.get("owner") or {}
+    return {"github_id":row["id"],"repository":slug,"name":row.get("name"),"owner":owner.get("login"),"url":"https://github.com/"+slug,"description":row.get("description"),"homepage":safe_url(row.get("homepage") or "") if row.get("homepage") else None,"language":row.get("language"),"stars":number(row.get("stargazers_count")),"forks":number(row.get("forks_count")),"watchers":number(row.get("watchers_count")),"open_issues":number(row.get("open_issues_count")),"topics":row.get("topics") or [],"license":(row.get("license") or {}).get("spdx_id"),"created_at":timestamp(row.get("created_at")),"updated_at":timestamp(row.get("updated_at")),"pushed_at":timestamp(row.get("pushed_at")),"archived":row.get("archived"),"disabled":row.get("disabled"),"default_branch":row.get("default_branch"),"stars_delta":None}
 
 def media_row(s,title,url,when,external_id=None):
     title=" ".join((title or "").split())[:500]
@@ -167,15 +168,23 @@ def collect_source(s,fetch,stamp,run_id):
             p=parse_trending_html(request(s["url"]).decode("utf-8","replace"),s["period"])
             r.update(items=[{"github_id":None,"repository":x.full_name,"url":x.html_url,"description":x.description,"language":x.language,"stars":x.stars_count,"forks":x.forks_count,"stars_delta":x.stars_delta,"topics":list(x.topics),"rank":x.rank} for x in p.items],expected_count=p.card_count,invalid_count=p.skipped_count+sum(x.stars_count is None for x in p.items),duplicate_count=p.duplicate_count,period_key=period_key(s["period"],datetime.fromisoformat(stamp)))
         elif kind in ("stars","new"):
-            date=(datetime.fromisoformat(stamp).astimezone(TZ).date()-timedelta(days=6)).isoformat()
-            query="stars:>=100 fork:false is:public" if kind=="stars" else "created:>="+date+" stars:>=1 fork:false is:public"
-            params={"q":query,"sort":"stars","order":"desc","per_page":s["limit"],"page":1}
+            limit=s.get("limit")
+            if type(limit) is not int or limit<1 or limit>100:
+                raise ValueError("invalid_search_limit")
+            # Latest means newest by repository creation time, not repositories
+            # created within an arbitrary rolling seven-day window.
+            query="stars:>=100 fork:false is:public" if kind=="stars" else "is:public"
+            sort=s.get("sort","stars" if kind=="stars" else "created")
+            order=s.get("order","desc")
+            if sort not in ("stars","created","updated") or order not in ("asc","desc"):
+                raise ValueError("invalid_search_sort")
+            params={"q":query,"sort":sort,"order":order,"per_page":limit,"page":1}
             data=json.loads(request(s["url"],params))
             r.update(query=params,total_count=number(data.get("total_count")),incomplete_results=data.get("incomplete_results"))
             if r["total_count"] is None or type(r["incomplete_results"]) is not bool or not isinstance(data.get("items"),list):
                 raise ValueError("invalid_search_response")
-            r["expected_count"]=min(s["limit"],r["total_count"])
-            for rank,row in enumerate(data["items"][:s["limit"]],1):
+            r["expected_count"]=min(limit,r["total_count"])
+            for rank,row in enumerate(data["items"][:limit],1):
                 try:
                     item=repo_from_api(row)
                     if item["stars"] is None:
@@ -184,6 +193,8 @@ def collect_source(s,fetch,stamp,run_id):
                 except (ValueError,TypeError,KeyError,AttributeError):
                     r["invalid_count"]+=1
             r["invalid_count"]+=max(0,r["expected_count"]-len(data["items"]))
+            if len(r["items"])<r["expected_count"]:
+                r["invalid_count"]+=r["expected_count"]-len(r["items"])
         elif kind=="feed":
             failures=[]
             for endpoint in [s["url"],*s.get("alternate_urls",[])]:
@@ -263,14 +274,14 @@ def enrich(snapshots,fetch):
                 continue
             m=known.get(row["repository"].casefold())
             if m and row.get("github_id") is None:
-                for field in ("github_id","license","created_at","pushed_at","archived"):
+                for field in ("github_id","name","owner","homepage","watchers","open_issues","license","created_at","updated_at","pushed_at","archived","disabled","default_branch"):
                     row[field]=m.get(field)
                 if not row.get("topics"):
                     row["topics"]=m.get("topics",[])
             k=identity(row)
             if k not in repositories:
                 original=m or row
-                repositories[k]={**{field:original.get(field) for field in ("github_id","repository","url","description","language","stars","forks","topics","license","created_at","pushed_at","archived")},"repository_key":k,"sources":[]}
+                repositories[k]={**{field:original.get(field) for field in ("github_id","repository","name","owner","url","description","homepage","language","stars","forks","watchers","open_issues","topics","license","created_at","updated_at","pushed_at","archived","disabled","default_branch")},"repository_key":k,"sources":[]}
             if s["source_id"] not in repositories[k]["sources"]:
                 repositories[k]["sources"].append(s["source_id"])
     return list(repositories.values()),{"requested":len(targets),"resolved":sum(v is not None for v in results.values()),"unresolved":sum(v is None for v in results.values())}
