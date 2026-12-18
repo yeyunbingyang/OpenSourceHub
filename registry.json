@@ -560,6 +560,611 @@
           "release": "https://github.com/h4ckf0r0day/obscura/releases/tag/v0.2.9"
         }
       ]
+    },
+    {
+      "id": "OSH-000005",
+      "name": "Agent Browser",
+      "category": "ai-agents",
+      "subcategory": "computer-use",
+      "types": [
+        "开源项目",
+        "CLI 工具"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "AI Agent",
+        "浏览器自动化",
+        "Rust",
+        "CLI",
+        "Playwright"
+      ],
+      "registered_at": "2026-12-18T12:00:00+08:00",
+      "status": "待测试",
+      "license": "Apache-2.0",
+      "version": "v0.45.1",
+      "description": "Vercel Labs 提供的 Rust 原生浏览器自动化 CLI，为 AI Agent 提供页面访问、可访问性树快照和基于元素引用的交互能力；浏览器会话可跨命令保持。",
+      "repository": "https://github.com/vercel-labs/agent-browser",
+      "release": "https://github.com/vercel-labs/agent-browser/releases/tag/v0.45.1",
+      "latest": "https://github.com/vercel-labs/agent-browser/releases/latest",
+      "document": "projects/ai-agents/computer-use/agent-browser.md",
+      "use_cases": [
+        "让 AI Agent 读取网页结构并执行点击、输入、导航等浏览器任务",
+        "以命令行方式构建可重复的网页操作流程",
+        "为浏览器 Agent 提供轻量级页面快照与动作反馈"
+      ],
+      "summary": "Vercel Labs 提供的 Rust 原生浏览器自动化 CLI，为 AI Agent 提供页面访问、可访问性树快照和基于元素引用的交互能力；浏览器会话可跨命令保持。",
+      "content_updated_at": "2026-12-18T12:00:00+08:00",
+      "media": [],
+      "related_ids": [
+        "OSH-000006",
+        "OSH-000007"
+      ],
+      "tag_groups": {
+        "function": [
+          "AI Agent",
+          "浏览器自动化",
+          "Rust"
+        ],
+        "technology": [
+          "CLI",
+          "Playwright"
+        ]
+      },
+      "highlights": [
+        "Rust 原生 CLI",
+        "可访问性树快照与元素 ref",
+        "跨命令保持浏览器会话",
+        "支持 npm、npx 与 Homebrew 安装"
+      ],
+      "requirements": [
+        "需要 Node.js/npm 运行安装命令",
+        "首次使用需下载 Chrome for Testing 浏览器",
+        "具体系统权限与浏览器依赖按官方安装文档配置"
+      ],
+      "downloads": []
+    },
+    {
+      "id": "OSH-000006",
+      "name": "Playwright MCP",
+      "category": "ai-agents",
+      "subcategory": "skills-mcp",
+      "types": [
+        "开源项目",
+        "插件"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "MCP",
+        "Playwright",
+        "浏览器自动化",
+        "可访问性树",
+        "测试"
+      ],
+      "registered_at": "2026-12-18T12:00:00+08:00",
+      "status": "待测试",
+      "license": "Apache-2.0",
+      "version": "v0.0.88",
+      "description": "Microsoft 维护的 Playwright Model Context Protocol 服务，将浏览器自动化能力封装为 MCP 工具，使用结构化可访问性快照帮助大语言模型定位和操作网页。",
+      "repository": "https://github.com/microsoft/playwright-mcp",
+      "release": "https://github.com/microsoft/playwright-mcp/releases/tag/v0.0.88",
+      "latest": "https://github.com/microsoft/playwright-mcp/releases/latest",
+      "document": "projects/ai-agents/skills-mcp/playwright-mcp.md",
+      "use_cases": [
+        "在支持 MCP 的 Agent 客户端中执行网页导航、表单操作与页面检查",
+        "构建基于真实浏览器的端到端测试和探索流程",
+        "通过结构化页面信息减少对视觉模型和截图定位的依赖"
+      ],
+      "summary": "Microsoft 维护的 Playwright Model Context Protocol 服务，将浏览器自动化能力封装为 MCP 工具，使用结构化可访问性快照帮助大语言模型定位和操作网页。",
+      "content_updated_at": "2026-12-18T12:00:00+08:00",
+      "media": [],
+      "related_ids": [
+        "OSH-000005",
+        "OSH-000007"
+      ],
+      "tag_groups": {
+        "function": [
+          "MCP",
+          "Playwright",
+          "浏览器自动化"
+        ],
+        "technology": [
+          "可访问性树",
+          "测试"
+        ]
+      },
+      "highlights": [
+        "Playwright 驱动真实浏览器",
+        "MCP 工具接口",
+        "基于可访问性快照的页面理解",
+        "适合需要持续浏览器上下文的 Agent 工作流"
+      ],
+      "requirements": [
+        "Node.js 20 或更新版本",
+        "需要兼容的 MCP 客户端",
+        "Playwright 浏览器运行依赖按官方配置安装"
+      ],
+      "downloads": []
+    },
+    {
+      "id": "OSH-000007",
+      "name": "Chrome DevTools MCP",
+      "category": "ai-agents",
+      "subcategory": "skills-mcp",
+      "types": [
+        "开源项目",
+        "插件"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "MCP",
+        "Chrome DevTools",
+        "浏览器调试",
+        "性能分析",
+        "Puppeteer"
+      ],
+      "registered_at": "2026-12-18T12:00:00+08:00",
+      "status": "待测试",
+      "license": "BSD-3-Clause",
+      "version": "chrome-devtools-mcp-v1.17.0",
+      "description": "Chrome DevTools 团队维护的 MCP 服务与 CLI，让 AI 编码 Agent 连接真实 Chrome，执行浏览器自动化、网络与控制台检查、截图、性能追踪和调试分析。",
+      "repository": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "release": "https://github.com/ChromeDevTools/chrome-devtools-mcp/releases/tag/chrome-devtools-mcp-v1.17.0",
+      "latest": "https://github.com/ChromeDevTools/chrome-devtools-mcp/releases/latest",
+      "document": "projects/ai-agents/skills-mcp/chrome-devtools-mcp.md",
+      "use_cases": [
+        "让 Agent 检查真实 Chrome 页面、网络请求和控制台错误",
+        "采集性能 trace 并分析页面加载和运行表现",
+        "自动化网页交互、截图与调试验证"
+      ],
+      "summary": "Chrome DevTools 团队维护的 MCP 服务与 CLI，让 AI 编码 Agent 连接真实 Chrome，执行浏览器自动化、网络与控制台检查、截图、性能追踪和调试分析。",
+      "content_updated_at": "2026-12-18T12:00:00+08:00",
+      "media": [],
+      "related_ids": [
+        "OSH-000005",
+        "OSH-000006"
+      ],
+      "tag_groups": {
+        "function": [
+          "MCP",
+          "Chrome DevTools",
+          "浏览器调试"
+        ],
+        "technology": [
+          "性能分析",
+          "Puppeteer"
+        ]
+      },
+      "highlights": [
+        "Chrome DevTools 调试能力",
+        "性能追踪与分析",
+        "网络请求、控制台和截图检查",
+        "同时提供 MCP 与 CLI 工作方式"
+      ],
+      "requirements": [
+        "官方支持 Google Chrome 与 Chrome for Testing",
+        "需要 Node.js 运行服务",
+        "浏览器内容会暴露给已连接的 MCP 客户端，避免在敏感页面启用"
+      ],
+      "downloads": []
+    },
+    {
+      "id": "OSH-000008",
+      "name": "Microsoft PowerToys",
+      "category": "system-tools",
+      "subcategory": "utilities",
+      "types": [
+        "开源项目",
+        "桌面软件"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "tags": [
+        "Windows",
+        "系统增强",
+        "窗口管理",
+        "快捷启动",
+        "文件工具"
+      ],
+      "registered_at": "2026-12-18T12:00:00+08:00",
+      "status": "待测试",
+      "license": "MIT",
+      "version": "v0.102.3290",
+      "description": "微软维护的 Windows 系统增强工具集，包含窗口置顶、FancyZones、PowerToys Run、键盘管理器、颜色选择器、批量重命名和多种效率工具。",
+      "repository": "https://github.com/microsoft/PowerToys",
+      "website": "https://learn.microsoft.com/windows/powertoys/",
+      "release": "https://github.com/microsoft/PowerToys/releases/tag/v0.102.3290",
+      "latest": "https://github.com/microsoft/PowerToys/releases/latest",
+      "document": "projects/system-tools/utilities/PowerToys.md",
+      "use_cases": [
+        "自定义窗口布局和多显示器工作区",
+        "快速启动应用、文件和命令",
+        "重映射键盘快捷键及鼠标行为",
+        "批量重命名文件、取色和提升日常 Windows 操作效率"
+      ],
+      "summary": "微软维护的 Windows 系统增强工具集，包含窗口置顶、FancyZones、PowerToys Run、键盘管理器、颜色选择器、批量重命名和多种效率工具。",
+      "content_updated_at": "2026-12-18T12:00:00+08:00",
+      "media": [],
+      "related_ids": [
+        "OSH-000009",
+        "OSH-000010"
+      ],
+      "tag_groups": {
+        "function": [
+          "Windows",
+          "系统增强",
+          "窗口管理"
+        ],
+        "technology": [
+          "快捷启动",
+          "文件工具"
+        ]
+      },
+      "highlights": [
+        "超过 30 项 Windows 实用工具",
+        "FancyZones 窗口布局",
+        "PowerToys Run 与 Command Palette",
+        "键盘管理器、颜色选择器和批量重命名"
+      ],
+      "requirements": [
+        "Windows 10 或 Windows 11，具体最低版本以当前发行说明为准",
+        "部分工具需要额外系统权限"
+      ],
+      "downloads": []
+    },
+    {
+      "id": "OSH-000009",
+      "name": "UniGetUI",
+      "category": "system-tools",
+      "subcategory": "utilities",
+      "types": [
+        "开源项目",
+        "桌面软件"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "软件包管理",
+        "WinGet",
+        "Scoop",
+        "Chocolatey",
+        "Homebrew",
+        "APT"
+      ],
+      "registered_at": "2026-12-18T12:00:00+08:00",
+      "status": "待测试",
+      "license": "MIT",
+      "version": "v2027.1.0",
+      "description": "Devolutions 维护的图形化软件包管理前端，聚合 WinGet、Scoop、Chocolatey 等包管理器，帮助用户统一搜索、安装、更新和卸载应用。",
+      "repository": "https://github.com/Devolutions/UniGetUI",
+      "release": "https://github.com/Devolutions/UniGetUI/releases/tag/v2027.1.0",
+      "latest": "https://github.com/Devolutions/UniGetUI/releases/latest",
+      "document": "projects/system-tools/utilities/unigetui.md",
+      "use_cases": [
+        "集中搜索和安装 Windows 常用软件",
+        "检查并批量更新已安装应用",
+        "统一管理多个包管理器的软件清单",
+        "通过图形界面执行软件包安装、升级和卸载"
+      ],
+      "summary": "Devolutions 维护的图形化软件包管理前端，聚合 WinGet、Scoop、Chocolatey 等包管理器，帮助用户统一搜索、安装、更新和卸载应用。",
+      "content_updated_at": "2026-12-18T12:00:00+08:00",
+      "media": [],
+      "related_ids": [
+        "OSH-000008",
+        "OSH-000010"
+      ],
+      "tag_groups": {
+        "function": [
+          "软件包管理",
+          "WinGet",
+          "Scoop"
+        ],
+        "technology": [
+          "Chocolatey",
+          "Homebrew",
+          "APT"
+        ]
+      },
+      "highlights": [
+        "聚合多个 CLI 包管理器",
+        "图形化搜索、安装与更新",
+        "支持 WinGet、Scoop、Chocolatey 等",
+        "项目已进入 Devolutions 维护阶段"
+      ],
+      "requirements": [
+        "Windows 是主要使用平台",
+        "仓库说明存在 macOS/Linux 构建，但跨平台成熟度需按发行版本核验",
+        "各包管理器需按其官方方式安装与配置"
+      ],
+      "downloads": []
+    },
+    {
+      "id": "OSH-000010",
+      "name": "Ventoy",
+      "category": "system-tools",
+      "subcategory": "utilities",
+      "types": [
+        "开源项目",
+        "桌面软件"
+      ],
+      "platforms": [
+        "Windows",
+        "Linux"
+      ],
+      "tags": [
+        "启动盘",
+        "ISO",
+        "多系统启动",
+        "USB",
+        "UEFI",
+        "MBR",
+        "GPT"
+      ],
+      "registered_at": "2026-12-18T12:00:00+08:00",
+      "status": "待测试",
+      "license": "GPL-3.0",
+      "version": "v1.1.19",
+      "description": "开源多系统启动 USB 制作工具。安装 Ventoy 后可直接将多个 ISO、WIM、IMG、VHD(x) 或 EFI 镜像复制到 U 盘，通过启动菜单选择镜像，无需每次重新格式化。",
+      "repository": "https://github.com/ventoy/Ventoy",
+      "release": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.19",
+      "latest": "https://github.com/ventoy/Ventoy/releases/latest",
+      "document": "projects/system-tools/utilities/ventoy.md",
+      "use_cases": [
+        "制作包含多个系统镜像的维护启动 U 盘",
+        "在同一介质中管理 Windows、Linux 和 WinPE 镜像",
+        "维护电脑、安装操作系统和运行诊断环境"
+      ],
+      "summary": "开源多系统启动 USB 制作工具。安装 Ventoy 后可直接将多个 ISO、WIM、IMG、VHD(x) 或 EFI 镜像复制到 U 盘，通过启动菜单选择镜像，无需每次重新格式化。",
+      "content_updated_at": "2026-12-18T12:00:00+08:00",
+      "media": [],
+      "related_ids": [
+        "OSH-000008",
+        "OSH-000009"
+      ],
+      "tag_groups": {
+        "function": [
+          "启动盘",
+          "ISO",
+          "多系统启动"
+        ],
+        "technology": [
+          "USB",
+          "UEFI",
+          "MBR",
+          "GPT"
+        ]
+      },
+      "highlights": [
+        "一个 U 盘存放多个启动镜像",
+        "支持 ISO、WIM、IMG、VHD(x)、EFI",
+        "支持 MBR 与 GPT",
+        "支持多种 BIOS/UEFI 架构"
+      ],
+      "requirements": [
+        "需要可写入的 USB 存储设备，安装过程会修改目标盘分区结构",
+        "写入前务必备份 U 盘数据并确认目标磁盘",
+        "具体系统镜像兼容性参考官方已测试列表"
+      ],
+      "downloads": []
+    },
+    {
+      "id": "OSH-000011",
+      "name": "UI UX Pro Max",
+      "category": "frontend-design",
+      "subcategory": "design-systems",
+      "types": [
+        "开源项目",
+        "知识资源"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "UI UX",
+        "Agent Skill",
+        "设计系统",
+        "设计令牌",
+        "前端设计"
+      ],
+      "registered_at": "2026-12-18T12:00:00+08:00",
+      "status": "待测试",
+      "license": "MIT",
+      "version": "v2.15.0",
+      "description": "面向 AI 编码 Agent 的 UI/UX 设计技能库，提供可检索的设计风格、配色、字体、组件模式和设计推理规则，辅助生成一致且有明确视觉方向的产品界面。",
+      "repository": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "website": "https://uupm.cc/",
+      "release": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/releases/tag/v2.15.0",
+      "latest": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/releases/latest",
+      "document": "projects/frontend-design/design-systems/ui-ux-pro-max.md",
+      "use_cases": [
+        "为新产品确定设计方向、配色与字体系统",
+        "为不同页面建立一致的组件和布局规范",
+        "在编码前检索行业界面模式并形成设计决策",
+        "对 AI 生成界面提供可复用的 UI/UX 约束"
+      ],
+      "summary": "面向 AI 编码 Agent 的 UI/UX 设计技能库，提供可检索的设计风格、配色、字体、组件模式和设计推理规则，辅助生成一致且有明确视觉方向的产品界面。",
+      "content_updated_at": "2026-12-18T12:00:00+08:00",
+      "media": [],
+      "related_ids": [
+        "OSH-000012",
+        "OSH-000013"
+      ],
+      "tag_groups": {
+        "function": [
+          "UI UX",
+          "Agent Skill",
+          "设计系统"
+        ],
+        "technology": [
+          "设计令牌",
+          "前端设计"
+        ]
+      },
+      "highlights": [
+        "可检索的 UI 风格与设计规则",
+        "配色和字体组合建议",
+        "多类产品界面模式",
+        "面向 Agent 的可复用技能工作流"
+      ],
+      "requirements": [
+        "需按官方说明安装到所使用的 Agent/编码工具",
+        "技能输出属于设计辅助，仍需结合产品内容与实际可用性验收"
+      ],
+      "downloads": []
+    },
+    {
+      "id": "OSH-000012",
+      "name": "Impeccable",
+      "category": "frontend-design",
+      "subcategory": "design-systems",
+      "types": [
+        "开源项目",
+        "知识资源"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "Agent Skill",
+        "设计审查",
+        "UI 品质",
+        "critique",
+        "audit"
+      ],
+      "registered_at": "2026-12-18T12:00:00+08:00",
+      "status": "待测试",
+      "license": "Apache-2.0",
+      "version": "ext-v1.5.6",
+      "description": "面向 AI 编码 Agent 的前端设计与审查技能集，提供设计初始化、界面改进、critique 和 audit 等工作流，帮助减少模板化视觉并提升已实现界面的完成度。",
+      "repository": "https://github.com/pbakaus/impeccable",
+      "website": "https://impeccable.style/docs",
+      "release": "https://github.com/pbakaus/impeccable/releases/tag/ext-v1.5.6",
+      "latest": "https://github.com/pbakaus/impeccable/releases/latest",
+      "document": "projects/frontend-design/design-systems/impeccable.md",
+      "use_cases": [
+        "为现有前端项目建立视觉设计基线",
+        "改进排版、层级、色彩、间距和组件表现",
+        "使用 critique 与 audit 检查 AI 生成的界面",
+        "在多种编码 Agent 中复用统一设计工作流"
+      ],
+      "summary": "面向 AI 编码 Agent 的前端设计与审查技能集，提供设计初始化、界面改进、critique 和 audit 等工作流，帮助减少模板化视觉并提升已实现界面的完成度。",
+      "content_updated_at": "2026-12-18T12:00:00+08:00",
+      "media": [],
+      "related_ids": [
+        "OSH-000011",
+        "OSH-000013"
+      ],
+      "tag_groups": {
+        "function": [
+          "Agent Skill",
+          "设计审查",
+          "UI 品质"
+        ],
+        "technology": [
+          "critique",
+          "audit"
+        ]
+      },
+      "highlights": [
+        "提供 init 初始化流程",
+        "改进与创建界面的技能命令",
+        "critique 与 audit 审查路径",
+        "支持多种主流编码 Agent"
+      ],
+      "requirements": [
+        "按官方文档通过 npx impeccable install 安装",
+        "需在支持的编码 Agent 中执行技能命令",
+        "工具评审结果不能替代真实浏览器与用户任务验收"
+      ],
+      "downloads": []
+    },
+    {
+      "id": "OSH-000013",
+      "name": "Google Stitch Skills",
+      "category": "frontend-design",
+      "subcategory": "design-systems",
+      "types": [
+        "开源项目",
+        "知识资源",
+        "插件"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "Google Stitch",
+        "Agent Skill",
+        "MCP",
+        "UI 生成",
+        "设计交付"
+      ],
+      "registered_at": "2026-12-18T12:00:00+08:00",
+      "status": "待测试",
+      "license": "Apache-2.0",
+      "version": "v1.0",
+      "description": "Google Labs 发布的 Stitch Agent Skills 与插件集合，遵循 Agent Skills 开放规范，为编码 Agent 提供 Stitch 设计生成、编辑和设计到实现的协作能力。",
+      "repository": "https://github.com/google-labs-code/stitch-skills",
+      "website": "https://stitch.withgoogle.com/",
+      "release": "https://github.com/google-labs-code/stitch-skills/releases/tag/v1.0",
+      "latest": "https://github.com/google-labs-code/stitch-skills/releases/latest",
+      "document": "projects/frontend-design/design-systems/google-stitch-skills.md",
+      "use_cases": [
+        "通过自然语言生成和迭代 UI 设计稿",
+        "让 Agent 在设计工具与代码项目之间传递界面上下文",
+        "将 Stitch MCP 接入支持的编码 Agent",
+        "探索从界面原型到前端实现的设计协作流程"
+      ],
+      "summary": "Google Labs 发布的 Stitch Agent Skills 与插件集合，遵循 Agent Skills 开放规范，为编码 Agent 提供 Stitch 设计生成、编辑和设计到实现的协作能力。",
+      "content_updated_at": "2026-12-18T12:00:00+08:00",
+      "media": [],
+      "related_ids": [
+        "OSH-000011",
+        "OSH-000012"
+      ],
+      "tag_groups": {
+        "function": [
+          "Google Stitch",
+          "Agent Skill",
+          "MCP"
+        ],
+        "technology": [
+          "UI 生成",
+          "设计交付"
+        ]
+      },
+      "highlights": [
+        "遵循 Agent Skills 开放规范",
+        "面向 Google Stitch 的技能与插件集合",
+        "支持多种编码 Agent",
+        "通过 Stitch MCP 连接设计服务"
+      ],
+      "requirements": [
+        "需要 Google Stitch 服务与 Stitch MCP",
+        "需按官方说明配置 API Key 或 OAuth，密钥只保存在本地配置/环境变量，不得提交到仓库",
+        "服务可用性及配额以 Google Stitch 官方说明为准"
+      ],
+      "downloads": []
     }
   ]
 }
