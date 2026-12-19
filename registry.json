@@ -2726,6 +2726,166 @@
         "本次登记未进行实机测试或源码安全审计"
       ],
       "website": "https://openclaw.ai"
+    },
+    {
+      "id": "OSH-000053",
+      "name": "Skills for Real Engineers",
+      "category": "ai-agents",
+      "subcategory": "skills-mcp",
+      "types": [
+        "开源项目",
+        "插件",
+        "知识资源"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [],
+      "registered_at": "2026-12-19T16:10:00+08:00",
+      "status": "待测试",
+      "license": "MIT",
+      "version": "未知",
+      "description": "Matt Pocock 维护的工程实践 Agent Skills 集合，提供可组合、可编辑的技能文件，帮助 Claude Code、Codex、GitHub Copilot、Gemini CLI 及其他兼容 Agent 执行工程设计、代码质量和日常开发任务。",
+      "use_cases": [
+        "为编码 Agent 增加工程实践和代码质量工作流",
+        "在多个 Agent 工具间复用统一的技能规范",
+        "按项目需要选取并修改技能，而非引入完整流程框架"
+      ],
+      "repository": "https://github.com/mattpocock/skills",
+      "latest": "https://github.com/mattpocock/skills/releases/latest",
+      "document": "projects/ai-agents/skills-mcp/mattpocock--skills.md",
+      "summary": "Matt Pocock 维护的工程实践 Agent Skills 集合，提供可组合、可编辑的技能文件，帮助 Claude Code、Codex、GitHub Copilot、Gemini CLI 及其他兼容 Agent 执行工程设计、代码质量和日常开发任务。",
+      "highlights": [
+        "小型、可组合、可自行修改的 Agent Skills",
+        "提供 Claude Code、Codex、Copilot、Gemini CLI 等安装路径",
+        "支持通过 skills.sh 或插件市场分发"
+      ],
+      "requirements": [
+        "依官方文档核实运行环境及依赖",
+        "本次未进行实机安装或安全审计"
+      ]
+    },
+    {
+      "id": "OSH-000054",
+      "name": "Superpowers",
+      "category": "ai-agents",
+      "subcategory": "skills-mcp",
+      "types": [
+        "开源项目",
+        "插件"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [],
+      "registered_at": "2026-12-19T16:10:00+08:00",
+      "status": "待测试",
+      "license": "MIT",
+      "version": "未知",
+      "description": "面向编码智能体的完整软件开发方法论与可组合技能框架，将需求澄清、设计确认、实施计划、测试驱动开发和子智能体协作组织成可执行流程，支持多种主流编码 Agent。",
+      "use_cases": [
+        "让编码 Agent 在写代码前先澄清需求并形成设计",
+        "把任务拆分为可审查的实施计划",
+        "在团队中复用测试驱动和子智能体协作流程"
+      ],
+      "repository": "https://github.com/obra/superpowers",
+      "latest": "https://github.com/obra/superpowers/releases/latest",
+      "document": "projects/ai-agents/skills-mcp/obra--superpowers.md",
+      "summary": "面向编码智能体的完整软件开发方法论与可组合技能框架，将需求澄清、设计确认、实施计划、测试驱动开发和子智能体协作组织成可执行流程，支持多种主流编码 Agent。",
+      "highlights": [
+        "从需求澄清到设计与实施计划的开发流程",
+        "强调 TDD、YAGNI、DRY 与代码审查",
+        "支持 Claude Code、Codex、Cursor、Gemini CLI、OpenCode 等多种 Agent"
+      ],
+      "requirements": [
+        "依官方文档核实运行环境及依赖",
+        "本次未进行实机安装或安全审计"
+      ]
+    },
+    {
+      "id": "OSH-000055",
+      "name": "Everything Claude Code (ECC)",
+      "category": "ai-agents",
+      "subcategory": "skills-mcp",
+      "types": [
+        "开源项目",
+        "插件"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [],
+      "registered_at": "2026-12-19T16:10:00+08:00",
+      "status": "待测试",
+      "license": "MIT",
+      "version": "未知",
+      "description": "面向 Claude Code、Codex、OpenCode、Cursor 等编码智能体的性能与工作流配置集合，涵盖 Skills、Instincts、记忆、Hooks、MCP、安全规则和研究优先的开发方法，目标是改善 Agent 的上下文管理与工程执行质量。",
+      "use_cases": [
+        "为编码 Agent 配置可复用的工程技能和规则",
+        "改进项目上下文、记忆与研究优先工作流",
+        "评估 MCP、Hooks 和安全策略如何融入开发环境"
+      ],
+      "repository": "https://github.com/affaan-m/ECC",
+      "latest": "https://github.com/affaan-m/ECC/releases/latest",
+      "document": "projects/ai-agents/skills-mcp/affaan-m--ECC.md",
+      "summary": "面向 Claude Code、Codex、OpenCode、Cursor 等编码智能体的性能与工作流配置集合，涵盖 Skills、Instincts、记忆、Hooks、MCP、安全规则和研究优先的开发方法，目标是改善 Agent 的上下文管理与工程执行质量。",
+      "highlights": [
+        "Skills、Instincts 与跨会话记忆配置",
+        "Hooks、MCP 与安全相关工作流",
+        "面向多种编码 Agent 的配置与适配"
+      ],
+      "requirements": [
+        "依官方文档核实运行环境及依赖",
+        "本次未进行实机安装或安全审计"
+      ]
+    },
+    {
+      "id": "OSH-000056",
+      "name": "Hermes Agent",
+      "category": "ai-agents",
+      "subcategory": "agent-frameworks",
+      "types": [
+        "开源项目",
+        "CLI 工具",
+        "桌面软件"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [],
+      "registered_at": "2026-12-19T16:10:00+08:00",
+      "status": "待测试",
+      "license": "MIT",
+      "version": "未知",
+      "description": "Nous Research 开发的自我改进型个人 AI Agent，提供终端交互界面、跨渠道消息 Gateway、可切换模型提供方、记忆检索、技能创建与改进，以及定时自动化能力，可部署在个人设备或远程服务器。",
+      "use_cases": [
+        "搭建可通过聊天平台访问的个人 AI Agent",
+        "在远程服务器运行持续在线的助手",
+        "研究长期记忆、技能自改进与定时 Agent 工作流"
+      ],
+      "repository": "https://github.com/NousResearch/hermes-agent",
+      "website": "https://hermes-agent.nousresearch.com",
+      "latest": "https://github.com/NousResearch/hermes-agent/releases/latest",
+      "document": "projects/ai-agents/agent-frameworks/NousResearch--hermes-agent.md",
+      "summary": "Nous Research 开发的自我改进型个人 AI Agent，提供终端交互界面、跨渠道消息 Gateway、可切换模型提供方、记忆检索、技能创建与改进，以及定时自动化能力，可部署在个人设备或远程服务器。",
+      "highlights": [
+        "支持 Telegram、Discord、Slack、WhatsApp、Signal 与 CLI 等入口",
+        "跨会话记忆、历史检索与技能学习循环",
+        "可切换模型提供方与多种部署形态",
+        "内置定时任务与消息投递"
+      ],
+      "requirements": [
+        "依官方文档核实运行环境及依赖",
+        "本次未进行实机安装或安全审计"
+      ]
     }
   ]
 }
