@@ -209,7 +209,12 @@ const sortRows=(r,s)=>r.sort((a,b)=>s==='stars'?(b.stars??-1)-(a.stars??-1):s===
 const palette=['#60a5fa','#a78bfa','#fb923c','#f472b6','#fbbf24','#67e8f9','#c4b5fd','#5eead4','#86efac','#38bdf8','#a3e635','#cbd5e1'];const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const $=s=>document.querySelector(s),ext=(u,t,cl='')=>{try{const x=new URL(u);return x.protocol==="https:"&&!x.username&&!x.password?`<a class="${cl}" href="${E(x.href)}" target="_blank" rel="noopener noreferrer">${E(t)}</a>`:''}catch{return ''}},lib=(cat='',q='')=>'#library?'+new URLSearchParams({cat,q}),det=p=>'#detail/'+encodeURIComponent(p.id);const fmt=n=>Number.isInteger(n)?n.toLocaleString('en-US'):'未知',mb=n=>Number.isFinite(n)?(n/1048576).toFixed(2)+' MiB':'大小未知';let dispose=()=>{},filter={q:'',cat:'',platform:'',sort:'new'};
 function tag(t,c=''){return '<button class="tag '+c+'" data-tag="'+E(t)+'">'+E(t)+'</button>'}
 function tagList(p,full=false){return tag(p.category,'type')+(full?p.types.map(x=>tag(x,'type')).join(''):'')+p.tags.map(x=>tag(x,p.tag_groups?.technology?.includes(x)?'topic':'function')).join('')+p.platforms.map(x=>tag(x,'platform')).join('')+tag(p.status,'status')}
-function star(p){return '<span class="stars" data-metric-id="'+E(p.id)+'" title="'+E(p.metricAt?(p.metricLive?'在线查询 ':'最近成功检测 ')+p.metricAt:'尚未取得 GitHub Stars')+'">★ '+fmt(p.stars)+(p.metricState==='stale'?' · 过期':'')+'</span>'}
+function formatStars(n){
+ if(!Number.isInteger(n))return '未知';
+ if(Math.abs(n)<1000)return String(n);
+ return (n/1000).toFixed(1).replace(/\.0$/,'')+'K';
+}
+function star(p){return '<span class="stars" data-metric-id="'+E(p.id)+'" title="'+E(p.metricAt?(p.metricLive?'在线查询 ':'最近成功检测 ')+p.metricAt:'尚未取得 GitHub Stars')+'">★ '+formatStars(p.stars)+(p.metricState==='stale'?' · 过期':'')+'</span>'}
 function metricDetails(p){return fmt(p.forks)+' Forks · '+E(p.license)+' · '+E(p.version)+' · 检测：'+E(p.metricAt||'未检测')}
 function actions(p){return '<div class="actions">'+ext(p.repo,'⌘ 源码','source')+(p.primary?ext(p.primary.url,'↓ Windows 下载','primary'):'<span class="sub">暂无 Windows 安装包</span>')+'<a class="detail-link" href="'+det(p)+'">详情 →</a></div>'}
 function row(p){return '<article class="resource"><a aria-label="'+E(p.name)+' 详情" class="mark" href="'+det(p)+'">'+E(p.name[0])+'</a><div><a class="name" href="'+det(p)+'">'+E(p.name)+'</a>'+star(p)+'<p>'+E(p.desc)+'</p><div class="tags">'+tagList(p)+'</div><div class="meta"><span>'+E(p.version)+'</span><span>'+E(p.license)+'</span><span>'+E(p.platform)+'</span><span>收录 '+E(p.date)+'</span></div></div>'+actions(p)+'</article>'}
@@ -277,13 +282,13 @@ function rAnalysis(p){const a=p.analysis||{},fields=[['overview','项目定位�
 function rEntry(p){
  const reg=rRegistered(p),c=rCandidate(p),label=reg?'已收录':c?({pending:'待审核',approved:'已批准',rejected:'已拒绝'}[c.status]||'待审核'):'待收录';
  const rank=p.rank!=null?String(p.rank).padStart(2,'0'):'—';
- const delta=p.stars_delta!=null?'<span class="rank-delta">+ '+rNum(p.stars_delta)+'</span>':'';
+ const delta=p.stars_delta!=null?'<span class="rank-delta">+ '+formatStars(p.stars_delta)+'</span>':'';
  return '<article class="b-card"><div class="b-head"><span class="b-rank" aria-hidden="true">'+rank+'</span><div class="b-title">'
-  +'<div class="b-headline"><h3>'+ext(rRepo(p),p.repository)+'</h3><span class="report-pill">'+E(label)+'</span><span class="stars">★ '+rNum(p.stars)+'</span>'+delta+'</div>'
+  +'<div class="b-headline"><h3>'+ext(rRepo(p),p.repository)+'</h3><span class="report-pill">'+E(label)+'</span><span class="stars">★ '+formatStars(p.stars)+'</span>'+delta+'</div>'
   +'<p class="desc">'+E(p.analysis?.overview||reg?.desc||p.description||'暂无项目说明')+'</p>'
   +(!p.analysis?.overview&&!reg?.desc?'<p class="summary-missing">中文说明待补充</p>':'')+rAnalysis(p)
   +'<div class="tags">'+[rCategory(p),p.language,...(p.topics||[]).slice(0,6)].filter(Boolean).map((v,i)=>'<span class="tag '+(i===0?'type':'topic')+'">'+E(v)+'</span>').join('')+'</div>'
-  +'<div class="meta"><span>榜单排名 '+rNum(p.rank)+'</span><span>周期 Stars + '+rNum(p.stars_delta)+'</span><span>Forks '+rNum(p.forks)+'</span><span>协议 '+E(p.license||'未知')+'</span></div>'
+  +'<div class="meta"><span>榜单排名 '+rNum(p.rank)+'</span><span>周期 Stars + '+formatStars(p.stars_delta)+'</span><span>Forks '+rNum(p.forks)+'</span><span>协议 '+E(p.license||'未知')+'</span></div>'
   +'<div class="actions">'+ext(rRepo(p),'源码','source')+(reg?'<a class="source" href="'+det(reg)+'">资源档案</a>':!c?'<button class="source" data-candidate="'+E(p.repository)+'">导出候选 URL</button>':'')+(reg?.primary?ext(reg.primary.url,'Windows 下载','primary'):'')+'</div>'
   +'</div></div></article>'}
 const rRows=rows=>rows.length?rows.map(rEntry).join(''):rEmpty('暂无匹配项目','尚未取得可用快照，或请调整筛选条件。');
@@ -315,9 +320,8 @@ function graph(){const cv=$('#atlas'),ctx=cv.getContext('2d'),note=$('#graph-not
 const catData=cats.map(name=>{const list=resources.filter(p=>p.category===name);const subs=[...new Set(list.map(p=>p.subcategory).filter(Boolean))];return {name,count:list.length,subs,href:lib(name)}});
 let W=1,H=1,dpr=1,yaw=.35,pitch=.12,drag=null,hover=-1,drawn=[],raf=0;
 const nodes=catData.map((c,i)=>{const theta=i*Math.PI*2/catData.length-Math.PI/2,rr=152;return {c,i,x:Math.cos(theta)*rr,y:Math.sin(theta)*(rr*.74),z:Math.sin(theta)*rr*.58,r:7+Math.sqrt(Math.max(1,c.count))*2.5}});
-const compact=n=>{if(!Number.isFinite(n)||n<=0)return '0';if(n>=1e6)return (n/1e6).toFixed(1)+'M';if(n>=1e3)return (n/1e3).toFixed(1)+'K';return String(n)};
 const hint='拖动旋转 · 悬停查看方向数据 · 点击进入分类';
-const noteFor=c=>c.count?c.name+' · '+c.count+' 个项目 · '+c.subs.length+' 个子分类 · Stars 合计 '+compact(resources.filter(p=>p.category===c.name).reduce((sum,p)=>sum+(validCount(p.stars)?p.stars:0),0)):c.name+' · 暂无收录';
+const noteFor=c=>c.count?c.name+' · '+c.count+' 个项目 · '+c.subs.length+' 个子分类 · Stars 合计 '+formatStars(resources.filter(p=>p.category===c.name).reduce((sum,p)=>sum+(validCount(p.stars)?p.stars:0),0)):c.name+' · 暂无收录';
 function resize(){const rect=cv.getBoundingClientRect();W=rect.width;H=rect.height;dpr=Math.min(devicePixelRatio||1,1.5);cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr)}
 function project(n){const x=n.x*Math.cos(yaw)+n.z*Math.sin(yaw),z=-n.x*Math.sin(yaw)+n.z*Math.cos(yaw),y=n.y*Math.cos(pitch)-z*Math.sin(pitch);const zz=n.y*Math.sin(pitch)+z*Math.cos(pitch);const s=440/(440+zz)*Math.min(W/490,H/360);return {...n,sx:W*.5+x*s,sy:H*.5+y*s,zz,r:Math.max(4,n.r*s)}}
 function schedule(){if(!raf)raf=requestAnimationFrame(()=>{raf=0;paint()})}
