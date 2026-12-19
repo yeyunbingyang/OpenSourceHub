@@ -41,7 +41,7 @@ push main、PR 与手动触发时检查登记和生成物是否同步，再构�
 - `updates.json` 单独保存官方 Release 检测快照，不覆盖 registry.json、首次登记时间、项目档案及收藏下载链接。
 - `python scripts/track_releases.py` 查询 GitHub latest release API，仅获取发布元数据；可选 GH_TOKEN 用于 API 限流。不会下载或执行安装包。
 - `python scripts/build.py` 更新 HTML；`python scripts/build.py --check` 校验生成结果。
-- 原每日定时工作流 Upstream release tracking 已移除；需要刷新快照时在本地手动运行 `python scripts/track_releases.py`，再执行 `python scripts/build.py` 并提交 `updates.json` 与 `index.html`。
+- 原每日定时工作流 Upstream release tracking 已移除。版本与离线热度快照仍可用 `python scripts/track_releases.py` 刷新，再执行 `python scripts/build.py`。页面的联网热度查询独立于版本追踪。
 - 不同标签不等于更高版本，Windows 安装包候选按文件扩展名/名称筛选，仍需人工核实。404、限流、网络错误与未支持项目独立显示。
 - 普通 CI 保持只读；仓库仅保留 Catalog validation 与 Deploy OpenSourceHub to Pages 两个工作流文件。
 
@@ -74,3 +74,13 @@ python scripts/build.py
 `prompts/prompts.json` 保存唯一一条「更新 GitHub 热门项目」提示词，默认采集全部五榜，明确列出 GitHub Trending 三个周期页面及 GitHub Search API 新项目 Top50、Stars Top100 的查询地址和规则，补齐研究概述并提交。在有 GitHub 写入能力的网页端会话中复制使用。说明数据与生成的离线页面必须通过 `python -B scripts/build.py` 和 `python -B scripts/build.py --check`。远端写入、合并和发布状态按实际结果记录。
 
 新项目榜采集上限和展示上限均来自 `intelligence/sources.json` 的 `new-repositories.limit`。当前为 50，已有采集快照完整保留，页面先截取上游排名范围再处理筛选及排序。Stars 总榜继续为 100。
+
+## 资源库 Stars 自动更新
+
+需求：正式资源在联网浏览时展示 GitHub Stars 与 Forks，并让详情、卡片、Stars 排序和首页分类汇总使用相同观测值。离线单文件继续可用，已有热度可查询，未取得的热度显示未知。资源注册时间、项目内容、安装资产与版本追踪互不影响。
+
+- `updates.json` 保留离线热度基线及每条记录的最近成功时间。它与版本追踪共用数据结构，但补齐 Stars 时不修改历史 Release 检测结果或全局版本检测时间。
+- 页面打开或重新进入前台时尝试更新。公开 Star 列表每 10 分钟最多查询 5 页，每页 100 项，然后为列表外的资源每小时最多进行 25 次单仓库查询。长时间保持页面打开时也按该周期检查。
+- 查询直接访问 GitHub 公共 API，不要求访问令牌。仅使用仓库身份一致且 Stars、Forks 为非负整数的响应。浏览器保存每条最后成功值和限流时间，避免刷新页面时反复请求。
+- 接口限流时按返回的恢复时间暂停请求。网络失败时保留已知值并标注过期或未知，悬停 Stars 查看查询时间。网页中的在线更新只影响本地浏览器，不写入 GitHub、资源索引或版本快照。
+- 默认按当前可用信息排序。热门榜单的历史数值仍采用各报告自己的快照。验收覆盖计数为零、实时刷新、排序、详情、限流、断网及原目录构建。
