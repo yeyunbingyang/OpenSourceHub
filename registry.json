@@ -2530,6 +2530,202 @@
         "上游提供 Windows、macOS、Linux 安装说明；本资源尚未进行本机实测"
       ],
       "downloads": []
+    },
+    {
+      "id": "OSH-000048",
+      "name": "Build Your Own X",
+      "category": "knowledge",
+      "subcategory": "tutorials",
+      "types": [
+        "知识资源",
+        "开源项目"
+      ],
+      "platforms": [
+        "跨平台"
+      ],
+      "tags": [],
+      "registered_at": "2026-12-19T16:02:00+08:00",
+      "status": "待测试",
+      "license": "未知",
+      "version": "未知",
+      "description": "循序渐进的开源教程合集，汇集从零实现常见技术的学习路线，涵盖 3D 渲染、AI 模型、数据库、分布式系统、操作系统、编程语言、浏览器和 Web 服务器等主题。仓库主要聚合外部教程与示例，不是一个可直接安装的软件。",
+      "use_cases": [
+        "按主题选择教程，系统学习计算机基础与软件工程原理",
+        "通过从零实现项目理解数据库、网络协议、渲染器和编程语言",
+        "为个人学习计划或课程设计寻找结构化实践资料"
+      ],
+      "repository": "https://github.com/codecrafters-io/build-your-own-x",
+      "latest": "https://github.com/codecrafters-io/build-your-own-x/releases/latest",
+      "document": "projects/knowledge/tutorials/codecrafters-io--build-your-own-x.md",
+      "summary": "循序渐进的开源教程合集，汇集从零实现常见技术的学习路线，涵盖 3D 渲染、AI 模型、数据库、分布式系统、操作系统、编程语言、浏览器和 Web 服务器等主题。仓库主要聚合外部教程与示例，不是一个可直接安装的软件。",
+      "highlights": [
+        "按技术主题组织教程目录",
+        "覆盖系统、网络、AI、图形与开发工具等方向",
+        "链接到外部文章、书籍、视频与代码仓库"
+      ],
+      "requirements": [
+        "功能范围与兼容性以官方 README、文档及实际环境为准",
+        "本次登记未进行实机测试或源码安全审计"
+      ]
+    },
+    {
+      "id": "OSH-000049",
+      "name": "Awesome",
+      "category": "knowledge",
+      "subcategory": "awesome-lists",
+      "types": [
+        "知识资源",
+        "开源项目"
+      ],
+      "platforms": [
+        "跨平台"
+      ],
+      "tags": [],
+      "registered_at": "2026-12-19T16:02:00+08:00",
+      "status": "待测试",
+      "license": "CC0-1.0",
+      "version": "未知",
+      "description": "由 Sindre Sorhus 维护的高质量 Awesome 清单索引，按平台、编程语言、前后端、计算机科学、数据库、安全、媒体、学习和开发环境等主题汇总社区维护的专题资源列表。",
+      "use_cases": [
+        "按技术领域发现精选的开源工具、教程、书籍和资料清单",
+        "为新技术调研建立专题资源入口",
+        "通过专题 Awesome 列表扩展技术选型与学习路径"
+      ],
+      "repository": "https://github.com/sindresorhus/awesome",
+      "latest": "https://github.com/sindresorhus/awesome/releases/latest",
+      "document": "projects/knowledge/awesome-lists/sindresorhus--awesome.md",
+      "summary": "由 Sindre Sorhus 维护的高质量 Awesome 清单索引，按平台、编程语言、前后端、计算机科学、数据库、安全、媒体、学习和开发环境等主题汇总社区维护的专题资源列表。",
+      "highlights": [
+        "按主题组织大量专题资源清单",
+        "覆盖平台、语言、开发、数据、安全和媒体等领域",
+        "提供贡献规范与 Awesome 列表创建指南"
+      ],
+      "requirements": [
+        "功能范围与兼容性以官方 README、文档及实际环境为准",
+        "本次登记未进行实机测试或源码安全审计"
+      ]
+    },
+    {
+      "id": "OSH-000050",
+      "name": "Public APIs",
+      "category": "automation",
+      "subcategory": "data",
+      "types": [
+        "知识资源",
+        "开源项目"
+      ],
+      "platforms": [
+        "跨平台"
+      ],
+      "tags": [],
+      "registered_at": "2026-12-19T16:02:00+08:00",
+      "status": "待测试",
+      "license": "MIT",
+      "version": "未知",
+      "description": "社区维护的公共 API 目录，按应用领域整理可供开发者集成的公开 API，并提供简要说明及相关文档入口。适合作为 API 调研和原型开发的发现索引；具体服务的可用性、认证要求、免费额度与商业条款需以 API 提供方为准。",
+      "use_cases": [
+        "寻找天气、地理、金融、媒体等领域的 API 服务",
+        "为应用原型和自动化工作流筛选数据接口",
+        "对比 API 的认证方式、文档和使用限制"
+      ],
+      "repository": "https://github.com/public-apis/public-apis",
+      "latest": "https://github.com/public-apis/public-apis/releases/latest",
+      "document": "projects/automation/data/public-apis--public-apis.md",
+      "summary": "社区维护的公共 API 目录，按应用领域整理可供开发者集成的公开 API，并提供简要说明及相关文档入口。适合作为 API 调研和原型开发的发现索引；具体服务的可用性、认证要求、免费额度与商业条款需以 API 提供方为准。",
+      "highlights": [
+        "按领域组织公共 API 目录",
+        "由社区协作维护与更新",
+        "提供服务入口，便于进一步核查官方文档"
+      ],
+      "requirements": [
+        "功能范围与兼容性以官方 README、文档及实际环境为准",
+        "本次登记未进行实机测试或源码安全审计"
+      ]
+    },
+    {
+      "id": "OSH-000051",
+      "name": "REA — Reverse Engineer Anything",
+      "category": "developer-tools",
+      "subcategory": "cli",
+      "types": [
+        "开源项目",
+        "CLI 工具",
+        "插件"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [],
+      "registered_at": "2026-12-19T16:02:00+08:00",
+      "status": "待测试",
+      "license": "MIT",
+      "version": "未知",
+      "description": "面向编码智能体的逆向分析工具集。它连接原生二进制、JavaScript/Electron 应用、.NET 程序集和网站检查工具，使智能体能够调查应用功能实现、查看证据并将理解结果用于自己的项目；分析在本机执行，并强调呈现结论依据与局限。",
+      "use_cases": [
+        "让编码智能体调查桌面应用、游戏或网站的功能行为",
+        "检查二进制、Electron 应用及 .NET 程序集以辅助兼容性研究",
+        "从终端或 MCP/Agent 工具链调用分析能力"
+      ],
+      "repository": "https://github.com/morluto/rea",
+      "latest": "https://github.com/morluto/rea/releases/latest",
+      "document": "projects/developer-tools/cli/morluto--rea.md",
+      "summary": "面向编码智能体的逆向分析工具集。它连接原生二进制、JavaScript/Electron 应用、.NET 程序集和网站检查工具，使智能体能够调查应用功能实现、查看证据并将理解结果用于自己的项目；分析在本机执行，并强调呈现结论依据与局限。",
+      "highlights": [
+        "面向编码智能体的逆向分析工作流",
+        "覆盖原生二进制、JavaScript/Electron、.NET 与网站",
+        "提供证据和分析局限，辅助人工复核"
+      ],
+      "requirements": [
+        "功能范围与兼容性以官方 README、文档及实际环境为准",
+        "本次登记未进行实机测试或源码安全审计"
+      ],
+      "website": "https://rea.tools"
+    },
+    {
+      "id": "OSH-000052",
+      "name": "OpenClaw",
+      "category": "ai-agents",
+      "subcategory": "agent-frameworks",
+      "types": [
+        "开源项目",
+        "桌面软件",
+        "CLI 工具"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "iOS",
+        "Android"
+      ],
+      "tags": [],
+      "registered_at": "2026-12-19T16:02:00+08:00",
+      "status": "待测试",
+      "license": "MIT",
+      "version": "未知",
+      "description": "可自托管的开源个人 AI 助手，通过 Gateway 将智能体接入 WhatsApp、Telegram、Discord、Slack、Teams 等消息渠道，并提供桌面与移动端应用。模型和 Agent harness 可替换，状态、记忆及凭据由用户在自己的设备上管理。",
+      "use_cases": [
+        "搭建跨聊天平台的个人 AI 助手",
+        "将可配置的模型与工具接入日常消息工作流",
+        "在自有设备或服务器上运行个人 Gateway 并管理会话"
+      ],
+      "repository": "https://github.com/openclaw/openclaw",
+      "latest": "https://github.com/openclaw/openclaw/releases/latest",
+      "document": "projects/ai-agents/agent-frameworks/openclaw--openclaw.md",
+      "summary": "可自托管的开源个人 AI 助手，通过 Gateway 将智能体接入 WhatsApp、Telegram、Discord、Slack、Teams 等消息渠道，并提供桌面与移动端应用。模型和 Agent harness 可替换，状态、记忆及凭据由用户在自己的设备上管理。",
+      "highlights": [
+        "统一 Gateway 管理会话、工具与渠道连接",
+        "支持多种消息平台及桌面、移动端客户端",
+        "模型与 Agent harness 可插拔",
+        "本地保存状态、记忆与凭据；需自行评估接入渠道和模型的数据流"
+      ],
+      "requirements": [
+        "功能范围与兼容性以官方 README、文档及实际环境为准",
+        "本次登记未进行实机测试或源码安全审计"
+      ],
+      "website": "https://openclaw.ai"
     }
   ]
 }

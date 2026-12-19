@@ -1049,7 +1049,10 @@
       "release": null,
       "assets": [],
       "collected_at": "2026-12-19T14:37:13.946+08:00",
-      "status": "pending"
+      "status": "approved",
+      "reviewed_at": "2026-12-19T16:02:00+08:00",
+      "resource_id": "OSH-000051",
+      "review_note": "已核对官方 README、GitHub 元数据、分类与许可证；未进行实机测试。"
     },
     {
       "id": "IN-2987e657c453",
@@ -2645,7 +2648,10 @@
       "release": null,
       "assets": [],
       "collected_at": "2026-12-19T14:37:13.946+08:00",
-      "status": "pending"
+      "status": "approved",
+      "reviewed_at": "2026-12-19T16:02:00+08:00",
+      "resource_id": "OSH-000048",
+      "review_note": "已核对官方 README、GitHub 元数据、分类与许可证；未进行实机测试。"
     },
     {
       "id": "IN-1f9acea81d3d",
@@ -3941,7 +3947,10 @@
       "release": null,
       "assets": [],
       "collected_at": "2026-12-19T14:37:13.946+08:00",
-      "status": "pending"
+      "status": "approved",
+      "reviewed_at": "2026-12-19T16:02:00+08:00",
+      "resource_id": "OSH-000052",
+      "review_note": "已核对官方 README、GitHub 元数据、分类与许可证；未进行实机测试。"
     },
     {
       "id": "IN-3ab558b395b2",
@@ -5708,7 +5717,10 @@
       "release": null,
       "assets": [],
       "collected_at": "2026-12-19T14:37:13.946+08:00",
-      "status": "pending"
+      "status": "approved",
+      "reviewed_at": "2026-12-19T16:02:00+08:00",
+      "resource_id": "OSH-000050",
+      "review_note": "已核对官方 README、GitHub 元数据、分类与许可证；未进行实机测试。"
     },
     {
       "id": "IN-f8eb225f583e",
@@ -5739,7 +5751,10 @@
       "release": null,
       "assets": [],
       "collected_at": "2026-12-19T14:37:13.946+08:00",
-      "status": "pending"
+      "status": "approved",
+      "reviewed_at": "2026-12-19T16:02:00+08:00",
+      "resource_id": "OSH-000049",
+      "review_note": "已核对官方 README、GitHub 元数据、分类与许可证；未进行实机测试。"
     },
     {
       "id": "IN-22724cbba51c",
