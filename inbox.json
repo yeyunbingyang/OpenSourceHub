@@ -6504,7 +6504,7 @@
       "id": "IN-adf076170ccf",
       "repository": "https://github.com/facebookresearch/MHR",
       "name": "MHR",
-      "description": "Momentum Human Rig is an anatomically-inspired parametric full-body digital human model developed at Meta. It includes a parametric body skeletal model, a realistic 3D mesh skinned to the skeleton with levels of detail, a body blendshape and pose corrective model, and a facial blendshape model.",
+      "description": "Momentum Human Rig is a high-fidelity parametric 3D human body model with identity, pose, and facial-expression parameterization; includes multiple LOD levels, neural pose correctives, and PyTorch integration.",
       "topics": [
         "digital-human",
         "human-model",
@@ -6515,7 +6515,7 @@
       "stars": 947,
       "pushed_at": null,
       "archived": false,
-      "license": "CC-BY-NC-4.0",
+      "license": "Apache-2.0",
       "suggestion": {
         "category": "graphics-3d",
         "subcategory": "modeling",
@@ -6534,7 +6534,7 @@
       "id": "IN-fa1a97752ef8",
       "repository": "https://github.com/google/GNM",
       "name": "GNM",
-      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head. Includes a high-fidelity statistical 3D head model and a monocular image/video inference and fitting suite.",
+      "description": "An open ecosystem of parametric human models and perception stacks, including GNM Head and GNM Prediction for monocular image/video inference and fitting.",
       "topics": [
         "3d-human-model",
         "parametric-model",
@@ -6567,7 +6567,7 @@
       "id": "IN-8b1b42f4c974",
       "repository": "https://github.com/shanraisshan/claude-code-best-practice",
       "name": "claude-code-best-practice",
-      "description": "From vibe coding to agentic engineering - practice makes claude perfect. A collection of best practices for Claude Code and agentic software engineering.",
+      "description": "A community-maintained collection of Claude Code practices, agent workflows, commands, and engineering guidance focused on moving from vibe coding to agentic engineering.",
       "topics": [
         "claude-code",
         "agentic-engineering",
@@ -6577,7 +6577,7 @@
       "stars": null,
       "pushed_at": null,
       "archived": false,
-      "license": "未知",
+      "license": "MIT",
       "suggestion": {
         "category": "ai-agents",
         "subcategory": "coding-agents",
