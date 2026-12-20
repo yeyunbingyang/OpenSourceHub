@@ -6370,6 +6370,291 @@
       "collected_at": "2026-12-19T14:37:13.946+08:00",
       "status": "rejected",
       "reviewed_at": "2026-12-19T19:57:25+08:00"
+    },
+    {
+      "id": "IN-ac10a74a6889",
+      "repository": "https://github.com/HiveForensics-AI/knolo-core",
+      "name": "knolo-core",
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "deterministic-search",
+        "knowledge-bases",
+        "knowledge-sharing",
+        "local-first-ai",
+        "mcp",
+        "multi-agent-systems",
+        "provenance",
+        "rag",
+        "verifiable-ai"
+      ],
+      "language": "TypeScript",
+      "stars": 748,
+      "pushed_at": null,
+      "archived": false,
+      "license": "Apache-2.0",
+      "suggestion": {
+        "category": "ai-agents",
+        "subcategory": "agent-frameworks",
+        "evidence": [
+          "ai-agents",
+          "multi-agent-systems",
+          "mcp"
+        ],
+        "ambiguous": false
+      },
+      "release": null,
+      "assets": [],
+      "collected_at": "2026-12-21T05:35:00+08:00",
+      "status": "pending"
+    },
+    {
+      "id": "IN-424356125051",
+      "repository": "https://github.com/immich-app/immich",
+      "name": "immich",
+      "description": "High performance self-hosted photo and video management solution.",
+      "topics": [
+        "backup-tool",
+        "google-photos-alternative",
+        "photo-gallery",
+        "photos-management",
+        "self-hosted",
+        "videos"
+      ],
+      "language": "TypeScript",
+      "stars": 123000,
+      "pushed_at": null,
+      "archived": false,
+      "license": "AGPL-3.0",
+      "suggestion": {
+        "category": "system-tools",
+        "subcategory": "file-management",
+        "evidence": [
+          "photo-gallery",
+          "photos-management"
+        ],
+        "ambiguous": false
+      },
+      "release": null,
+      "assets": [],
+      "collected_at": "2026-12-21T05:35:00+08:00",
+      "status": "pending"
+    },
+    {
+      "id": "IN-40b99611399e",
+      "repository": "https://github.com/VAST-AI-Research/UniRig",
+      "name": "UniRig",
+      "description": "[SIGGRAPH 2025] One Model to Rig Them All: Diverse Skeleton Rigging with UniRig",
+      "topics": [
+        "animation",
+        "animation-ready",
+        "auto-rigging",
+        "character-animation",
+        "computer-graphics",
+        "siggraph2025"
+      ],
+      "language": "Python",
+      "stars": 2700,
+      "pushed_at": null,
+      "archived": false,
+      "license": "MIT",
+      "suggestion": {
+        "category": "graphics-3d",
+        "subcategory": "animation",
+        "evidence": [
+          "animation",
+          "auto-rigging"
+        ],
+        "ambiguous": false
+      },
+      "release": null,
+      "assets": [],
+      "collected_at": "2026-12-21T05:35:00+08:00",
+      "status": "pending"
+    },
+    {
+      "id": "IN-9474c33f9302",
+      "repository": "https://github.com/LadybirdBrowser/ladybird",
+      "name": "ladybird",
+      "description": "Truly independent web browser.",
+      "topics": [
+        "browser",
+        "browser-engine"
+      ],
+      "language": "C++",
+      "stars": 72500,
+      "pushed_at": null,
+      "archived": false,
+      "license": "BSD-2-Clause",
+      "suggestion": {
+        "category": "developer-tools",
+        "subcategory": "ide",
+        "evidence": [
+          "browser-engine"
+        ],
+        "ambiguous": true
+      },
+      "release": null,
+      "assets": [],
+      "collected_at": "2026-12-21T05:35:00+08:00",
+      "status": "pending"
+    },
+    {
+      "id": "IN-adf076170ccf",
+      "repository": "https://github.com/facebookresearch/MHR",
+      "name": "MHR",
+      "description": "Momentum Human Rig is an anatomically-inspired parametric full-body digital human model developed at Meta. It includes a parametric body skeletal model, a realistic 3D mesh skinned to the skeleton with levels of detail, a body blendshape and pose corrective model, and a facial blendshape model.",
+      "topics": [
+        "digital-human",
+        "human-model",
+        "computer-vision",
+        "computer-graphics"
+      ],
+      "language": "Python",
+      "stars": 947,
+      "pushed_at": null,
+      "archived": false,
+      "license": "CC-BY-NC-4.0",
+      "suggestion": {
+        "category": "graphics-3d",
+        "subcategory": "modeling",
+        "evidence": [
+          "digital-human",
+          "human-model"
+        ],
+        "ambiguous": false
+      },
+      "release": null,
+      "assets": [],
+      "collected_at": "2026-12-21T05:35:00+08:00",
+      "status": "pending"
+    },
+    {
+      "id": "IN-fa1a97752ef8",
+      "repository": "https://github.com/google/GNM",
+      "name": "GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head. Includes a high-fidelity statistical 3D head model and a monocular image/video inference and fitting suite.",
+      "topics": [
+        "3d-human-model",
+        "parametric-model",
+        "computer-vision",
+        "digital-human",
+        "jax",
+        "pytorch",
+        "tensorflow"
+      ],
+      "language": "Python",
+      "stars": 2271,
+      "pushed_at": null,
+      "archived": false,
+      "license": "Apache-2.0",
+      "suggestion": {
+        "category": "graphics-3d",
+        "subcategory": "modeling",
+        "evidence": [
+          "3d-human-model",
+          "parametric-model"
+        ],
+        "ambiguous": false
+      },
+      "release": null,
+      "assets": [],
+      "collected_at": "2026-12-21T05:35:00+08:00",
+      "status": "pending"
+    },
+    {
+      "id": "IN-8b1b42f4c974",
+      "repository": "https://github.com/shanraisshan/claude-code-best-practice",
+      "name": "claude-code-best-practice",
+      "description": "From vibe coding to agentic engineering - practice makes claude perfect. A collection of best practices for Claude Code and agentic software engineering.",
+      "topics": [
+        "claude-code",
+        "agentic-engineering",
+        "best-practices"
+      ],
+      "language": "Markdown",
+      "stars": null,
+      "pushed_at": null,
+      "archived": false,
+      "license": "未知",
+      "suggestion": {
+        "category": "ai-agents",
+        "subcategory": "coding-agents",
+        "evidence": [
+          "claude-code",
+          "coding-agent"
+        ],
+        "ambiguous": false
+      },
+      "release": null,
+      "assets": [],
+      "collected_at": "2026-12-21T05:35:00+08:00",
+      "status": "pending"
+    },
+    {
+      "id": "IN-f5be3d893feb",
+      "repository": "https://github.com/MengTo/Skills",
+      "name": "Skills",
+      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents.",
+      "topics": [
+        "agent-skills",
+        "design",
+        "codex",
+        "claude",
+        "cursor"
+      ],
+      "language": "Markdown",
+      "stars": 11600,
+      "pushed_at": null,
+      "archived": false,
+      "license": "MIT",
+      "suggestion": {
+        "category": "ai-agents",
+        "subcategory": "skills-mcp",
+        "evidence": [
+          "agent-skills"
+        ],
+        "ambiguous": false
+      },
+      "release": null,
+      "assets": [],
+      "collected_at": "2026-12-21T05:35:00+08:00",
+      "status": "pending"
+    },
+    {
+      "id": "IN-89dc44e4b1b4",
+      "repository": "https://github.com/stablyai/orca",
+      "name": "orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "topics": [
+        "ai-agents",
+        "automation",
+        "claude-code",
+        "codex",
+        "orchestration",
+        "swarm",
+        "runtime"
+      ],
+      "language": "TypeScript",
+      "stars": 199000,
+      "pushed_at": null,
+      "archived": false,
+      "license": "MIT",
+      "suggestion": {
+        "category": "ai-agents",
+        "subcategory": "agent-frameworks",
+        "evidence": [
+          "ai-agents",
+          "orchestration",
+          "swarm"
+        ],
+        "ambiguous": false
+      },
+      "release": null,
+      "assets": [],
+      "collected_at": "2026-12-21T05:35:00+08:00",
+      "status": "pending"
     }
   ]
 }
