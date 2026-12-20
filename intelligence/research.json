@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T12:55:27+00:00",
-  "generated_by": "GPT research based on live official GitHub repository descriptions, README content and repository file listings",
-  "source_method": "Five GitHub boards collected live using the configured official endpoints; new Chinese overviews grounded in public repository metadata and verified README or official repository file listings. Existing research entries preserved.",
-  "project_count": 241,
+  "generated_at": "2026-12-20T18:04:37.939+00:00",
+  "generated_by": "GPT research grounded in official GitHub README and project documentation",
+  "source_method": "Five GitHub boards collected live from configured official endpoints; missing project overviews researched against official README or project documentation; existing research preserved.",
+  "project_count": 271,
   "projects": {
     "openai/plugins": {
       "overview": "OpenAI 发布的 Codex 插件示例集合，展示如何把技能、MCP、Agent、命令、Hooks 与资源文件组织成可安装的插件包。",
@@ -2462,6 +2462,560 @@
         {
           "title": "GitHub 官方 README",
           "url": "https://raw.githubusercontent.com/shino369/live2d-from-image/HEAD/README.md"
+        }
+      ]
+    },
+    "google/GNM": {
+      "overview": "Google 的参数化三维人体模型与感知生态，目前开放 GNM Head 高保真人头统计模型及 GNM Prediction 单目推理、拟合工具。",
+      "problem": "视觉、图形学和生成式 AI 需要统一的人体几何与外观参数表示，也需要从单张图像恢复人体模型。",
+      "core_features": "参数化统计人体头部模型；单目预测与拟合工具；配套模型和感知分析路线图。",
+      "technology": "三维形变模型、计算机视觉与单目推理；项目声明采用 Apache-2.0。",
+      "use_cases": [
+        "研究三维人头重建与参数化建模",
+        "构建人体视觉感知实验",
+        "在授权素材上测试单目拟合流程"
+      ],
+      "getting_started": "先阅读官方网页和 gnm/shape、gnm/prediction 子目录说明，再按对应包的环境要求运行示例。",
+      "limitations": "当前开源包以头部模型和预测组件为主，不代表完整人体生态全部开放；模型精度和用途应按技术报告验证。",
+      "evidence": [
+        {
+          "title": "Official GitHub README / project documentation",
+          "url": "https://github.com/google/GNM"
+        }
+      ]
+    },
+    "HiveForensics-AI/knolo-core": {
+      "overview": "Knolo 是 Agent 间共享知识的本地优先框架，将知识打包为可携带 Knowledge Image，以摘要固定版本，通过 MCP 在另一台设备挂载和检索。",
+      "problem": "不同 Agent 或设备间迁移知识时，传统上下文难以检查、校验和复用。",
+      "core_features": "Knowledge Image 打包；摘要 pin；本地挂载；检索回执与状态根校验；KAR 有界证据检索。",
+      "technology": "本地文件、确定性检索、MCP 接口与内容摘要。",
+      "use_cases": [
+        "在多个 Agent 间迁移可核验知识包",
+        "为检索结果记录可复查的证据回执",
+        "构建不依赖向量数据库的本地知识流程"
+      ],
+      "getting_started": "从官方 two agents sharing knowledge 指南开始，按版本说明创建并挂载 Knowledge Image。",
+      "limitations": "回执和完整性校验不等于知识主张真实；项目本身不调用模型，也不执行 Agent。",
+      "evidence": [
+        {
+          "title": "Official GitHub README / project documentation",
+          "url": "https://github.com/HiveForensics-AI/knolo-core"
+        }
+      ]
+    },
+    "ag-ui-protocol/ag-ui": {
+      "overview": "AG-UI 是连接 AI Agent 与前端应用的开放交互协议，为 Agent 状态、事件和用户交互提供统一接口。",
+      "problem": "不同 Agent 框架与前端应用之间缺少一致的事件和状态交换方式。",
+      "core_features": "开放协议与规范；多语言 SDK；示例应用和协议文档；支持将 Agent 运行过程呈现给前端。",
+      "technology": "TypeScript、Python SDK 与事件驱动通信协议。",
+      "use_cases": [
+        "把 Agent 状态流接入 Web 前端",
+        "跨 Agent 框架构建统一交互层",
+        "基于官方规范开发前端示例"
+      ],
+      "getting_started": "从 docs.ag-ui.com 的协议规范和官方示例入手，选择对应 SDK。",
+      "limitations": "协议本身不提供模型或 Agent 执行引擎，具体能力取决于接入端实现。",
+      "evidence": [
+        {
+          "title": "Official GitHub README / project documentation",
+          "url": "https://github.com/ag-ui-protocol/ag-ui"
+        }
+      ]
+    },
+    "1jehuang/jcode": {
+      "overview": "以 Rust 编写的高性能编码 Agent harness，重点面向多 Agent 并行开发，降低同时运行大量 Agent 时的资源开销。",
+      "problem": "并行编码 Agent 数量增加时，内存和调度开销容易成为瓶颈。",
+      "core_features": "多 Agent 并行运行；资源占用优化；Agent harness 工作流；项目提供基准与安装说明。",
+      "technology": "Rust 与编码 Agent 运行时集成。",
+      "use_cases": [
+        "在隔离仓库中并行执行多个编码任务",
+        "研究 Agent 调度和资源开销",
+        "对比单 Agent 与多 Agent 工作流"
+      ],
+      "getting_started": "阅读 README 的安装、运行和 benchmark 说明，先在非生产仓库测试。",
+      "limitations": "性能数字依赖硬件、任务和 Agent 配置；应独立复测，不能仅凭项目自述判断生产适用性。",
+      "evidence": [
+        {
+          "title": "Official GitHub README / project documentation",
+          "url": "https://github.com/1jehuang/jcode"
+        }
+      ]
+    },
+    "antirez/ds4": {
+      "overview": "DwarfStar 是面向消费级硬件的原生大模型推理引擎，优先适配 DeepSeek、Mistral、GLM 等模型，并支持 Metal、CUDA 与 ROCm。",
+      "problem": "大型模型在个人设备运行时受到显存、内存和硬件后端限制。",
+      "core_features": "多硬件推理后端；模型加载、工具调用和 HTTP 服务集成测试；GGUF 与性能评估工具。",
+      "technology": "原生推理引擎，支持 Metal、CUDA、ROCm；与 llama.cpp/GGML 生态有关。",
+      "use_cases": [
+        "在本地工作站运行受支持的大模型",
+        "比较不同 GPU 后端的推理表现",
+        "研究端侧模型运行与 SSD 流式加载"
+      ],
+      "getting_started": "先核对官方支持模型和硬件矩阵，再按仓库文档准备项目生成的模型文件。",
+      "limitations": "项目明确不是通用 GGUF runner，模型支持范围有选择性；需要较高内存配置。",
+      "evidence": [
+        {
+          "title": "Official GitHub README / project documentation",
+          "url": "https://github.com/antirez/ds4"
+        }
+      ]
+    },
+    "sickn33/agentic-awesome-skills": {
+      "overview": "大型 Agent Skills 汇总库，面向 Claude Code、Codex、Cursor 和 Gemini CLI 等编码代理，并提供本地目录发现、选择和计划预览工具。",
+      "problem": "Agent 技能来源分散，难以检索、分类和在不同宿主间复用。",
+      "core_features": "数千个可复用技能；AAS Core 本地目录；CLI、MCP 和插件入口；技能选择和预览。",
+      "technology": "Agent Skills 文件规范、命令行工具与 MCP 集成。",
+      "use_cases": [
+        "按任务检索和安装技能",
+        "建立团队共享的技能目录",
+        "在多个编码代理间复用工作流"
+      ],
+      "getting_started": "先浏览技能目录与各技能来源，再检查脚本权限、依赖和适用宿主。",
+      "limitations": "聚合库中的技能质量和维护状态不一；需逐项核对原作者、许可和执行权限。",
+      "evidence": [
+        {
+          "title": "Official GitHub README / project documentation",
+          "url": "https://github.com/sickn33/agentic-awesome-skills"
+        }
+      ]
+    },
+    "google-research/harness2": {
+      "overview": "Google Research 的 Harness² 研究项目，探索开放世界任务中的递归 Agent Harness，并提供 JobBench 等评测流程。",
+      "problem": "Agent 在开放任务中需要可重复的执行、分解、并行和评测框架。",
+      "core_features": "递归 Agent harness 研究；JobBench 基准；安装和 benchmark 指南；研究论文与示例。",
+      "technology": "Python 研究代码、Agent 执行框架与任务基准。",
+      "use_cases": [
+        "复现实验性 Agent harness 研究",
+        "比较不同 Agent 执行策略",
+        "使用 JobBench 评估任务完成表现"
+      ],
+      "getting_started": "阅读论文和 docs/BENCHMARKS.md，按官方 prerequisites 安装测试环境。",
+      "limitations": "属于研究项目，基准分数不等于通用任务表现；复现需固定模型、提示词和环境。",
+      "evidence": [
+        {
+          "title": "Official GitHub README / project documentation",
+          "url": "https://github.com/google-research/harness2"
+        }
+      ]
+    },
+    "SnailSploit/Claude-Red": {
+      "overview": "面向 Claude Skills 系统的安全研究技能库，以结构化 SKILL.md 文件组织红队和应用安全知识。",
+      "problem": "安全测试人员需要可复用的检查清单与研究工作流，避免每次从零组织任务。",
+      "core_features": "分类技能目录；技能说明与命令；漏洞研究参考模式；可装配到支持 Skills 的 Agent。",
+      "technology": "Markdown Agent Skills 与安全研究资料。",
+      "use_cases": [
+        "在授权测试环境整理安全审查步骤",
+        "为内部安全团队构建可审阅的技能库",
+        "学习 Agent Skills 的安全工作流组织"
+      ],
+      "getting_started": "先阅读技能索引和许可，逐项审查技能内容后再用于授权测试。",
+      "limitations": "安全技能可能触发敏感操作；不得对未授权系统使用，项目内容也不代表漏洞结论已验证。",
+      "evidence": [
+        {
+          "title": "Official GitHub README / project documentation",
+          "url": "https://github.com/SnailSploit/Claude-Red"
+        }
+      ]
+    },
+    "immich-app/immich": {
+      "overview": "高性能自托管照片和视频管理平台，帮助个人或团队在自有服务器上建立媒体库。",
+      "problem": "照片视频分散在多个设备和云服务，难以集中保存、检索和管理。",
+      "core_features": "自托管媒体库；照片与视频浏览管理；Web 与移动端工作流；支持本地部署。",
+      "technology": "Web 服务、数据库、媒体处理组件及客户端。",
+      "use_cases": [
+        "建立个人家庭照片备份库",
+        "集中管理自有视频与图片",
+        "在本地服务器部署私有媒体管理服务"
+      ],
+      "getting_started": "阅读官方安装指南，部署前先配置持久化存储、备份和访问控制。",
+      "limitations": "自托管意味着需自行维护备份、升级和网络安全；不要把单一实例当作备份的唯一副本。",
+      "evidence": [
+        {
+          "title": "Official GitHub README / project documentation",
+          "url": "https://github.com/immich-app/immich"
+        }
+      ]
+    },
+    "openhackai/OpenHack": {
+      "overview": "本地 AI 安全扫描器，可审查源代码，也可在 Docker 沙箱中测试用户明确授权的 Web 应用，并在本地工作区保存发现。",
+      "problem": "开发团队需要将代码审查和授权 Web 安全验证整合到可追溯的工作流。",
+      "core_features": "源码扫描；隔离环境中的 Web 应用测试；独立 Agent 复核发现；本地保存历史与报告。",
+      "technology": "本地 AI Agent、Docker 沙箱和浏览器/终端界面。",
+      "use_cases": [
+        "对自有代码仓库开展安全审查",
+        "在本地靶场验证测试流程",
+        "管理授权测试的发现与复核记录"
+      ],
+      "getting_started": "先阅读安装和安全说明，仅对自有或书面授权目标运行，并使用隔离测试环境。",
+      "limitations": "项目明确要求授权目标；AI 发现需人工复核，不能替代专业安全审计。",
+      "evidence": [
+        {
+          "title": "Official GitHub README / project documentation",
+          "url": "https://github.com/openhackai/OpenHack"
+        }
+      ]
+    },
+    "ZigZagBoi1/V14.00-v14.23-Research": {
+      "overview": "围绕 PlayStation 5 特定固件版本的安全研究资料库，整理研究状态、证据等级和复现实验文档。",
+      "problem": "平台安全研究需要公开、可追溯的研究记录和进展审计。",
+      "core_features": "固件研究状态文档；证据分级；研究进度审计；公开技术资料索引。",
+      "technology": "平台安全研究、文档和验证记录。",
+      "use_cases": [
+        "阅读游戏主机平台安全研究方法",
+        "研究公开技术证据如何组织",
+        "了解固件兼容性研究的进展记录"
+      ],
+      "limitations": "属于特定平台安全研究，不应把研究状态等同于通用可用性或官方支持；不在此复述具体利用步骤。",
+      "evidence": [
+        {
+          "title": "Official GitHub README / project documentation",
+          "url": "https://github.com/ZigZagBoi1/V14.00-v14.23-Research"
+        }
+      ]
+    },
+    "abhinavxd/libredesk": {
+      "overview": "单二进制、自托管的开源客户支持系统，统一处理电子邮件、网站实时聊天和 WhatsApp 会话。",
+      "problem": "小团队需要在自有环境中统一管理多渠道客户支持，避免依赖多个 SaaS 平台。",
+      "core_features": "共享收件箱；实时聊天和 WhatsApp；知识库；AI 助手与回复副驾驶；自动分配、规则和宏。",
+      "technology": "Go 后端与单二进制部署，连接 Meta Cloud API 等外部服务。",
+      "use_cases": [
+        "搭建自托管客服工作台",
+        "把网站聊天与邮件汇总到统一收件箱",
+        "用知识库辅助客服回复"
+      ],
+      "getting_started": "查看官方部署说明和 live demo，先验证邮件与 WhatsApp 外部服务配置。",
+      "limitations": "外部渠道依赖第三方 API 和账号权限；AI 回复需人工审核。",
+      "evidence": [
+        {
+          "title": "Official GitHub README / project documentation",
+          "url": "https://github.com/abhinavxd/libredesk"
+        }
+      ]
+    },
+    "anthropics/rattle": {
+      "overview": "Anthropic 发布的实验性 Rust-like 依赖类型语言研究预览，目标是把内存安全与形式化正确性证明扩展到通用系统软件。",
+      "problem": "系统软件需要兼顾性能、内存安全和可机器验证的正确性。",
+      "core_features": "依赖类型设计；自托管编译器路线；形式化证明目标；快速增量编译研究。",
+      "technology": "Rust-like 语言、依赖类型与形式化验证。",
+      "use_cases": [
+        "阅读类型系统和编译器研究设计",
+        "研究形式化验证与系统编程结合方式",
+        "作为语言研究项目进行非生产实验"
+      ],
+      "limitations": "仓库明确标注 research preview、未维护且不接受贡献，未经过安全审计；不应用于部署或验证不可信代码。",
+      "evidence": [
+        {
+          "title": "Official GitHub README / project documentation",
+          "url": "https://github.com/anthropics/rattle"
+        }
+      ]
+    },
+    "the-shop/mitnc": {
+      "overview": "MITNC-1.0 是一个带有特定排除条款的 MIT 风格许可证文本仓库，允许多数主体使用，但明确排除 Anthropic 及其相关主体。",
+      "problem": "作者希望以自定义许可条款限制特定主体使用其作品。",
+      "core_features": "许可证正文；许可范围与排除对象说明；文本与数据挖掘权利保留条款。",
+      "technology": "法律许可文本与版本管理。",
+      "use_cases": [
+        "研究自定义软件许可条款结构",
+        "对照标准 MIT 许可证阅读差异"
+      ],
+      "limitations": "它不是软件项目；该许可并非标准 MIT 条款，兼容性和可执行性需专业法律审查，不能仅凭仓库说明判断。",
+      "evidence": [
+        {
+          "title": "Official GitHub README / project documentation",
+          "url": "https://github.com/the-shop/mitnc"
+        }
+      ]
+    },
+    "Bndrwe/bob": {
+      "overview": "面向 AI Agent 的轻量三维建模、布光和渲染引擎，以单文件、无外部依赖的方式接收脚本并返回结构化检查结果。",
+      "problem": "Agent 生成三维模型时需要紧凑的脚本接口和可机器读取的几何错误反馈。",
+      "core_features": "脚本式建模；CPU 路径追踪；HDRI 和物理天空；几何检查反馈；可与 Blender 等工具交换文件。",
+      "technology": "独立原生二进制、建模 DSL 与路径追踪。",
+      "use_cases": [
+        "让 Agent 生成简单 3D 模型和渲染图",
+        "在自动化流程中校验几何体完整性",
+        "快速创建可由 Blender 继续编辑的场景"
+      ],
+      "getting_started": "阅读官方脚本规范和安装说明，先用样例模型验证导入导出。",
+      "limitations": "性能和功能比较来自项目自述，需按实际场景复测；仍需检查脚本输入和导出结果。",
+      "evidence": [
+        {
+          "title": "Official GitHub README / project documentation",
+          "url": "https://github.com/Bndrwe/bob"
+        }
+      ]
+    },
+    "emberian/swarmholler": {
+      "overview": "本地离线书籍和论文检索工具，可将用户合法取得的目录数据构建为 SQLite 索引，并通过浏览器或终端搜索。",
+      "problem": "大型文献目录检索需要本地可查询的索引，网络中断时也能使用。",
+      "core_features": "SQLite 全文索引；浏览器和 CLI 搜索；DOI 开放获取文献查找；文件完整性校验。",
+      "technology": "Python、SQLite FTS5、DuckDB 与 OpenAlex 元数据服务。",
+      "use_cases": [
+        "对合法取得的文献元数据建立离线检索",
+        "按作者、标题和 DOI 查找开放获取论文",
+        "管理研究资料目录"
+      ],
+      "getting_started": "先阅读官方数据来源和索引构建说明，仅使用许可允许或开放获取的数据。",
+      "limitations": "README 提到第三方档案数据库；应仅使用合法取得、许可允许的数据和开放获取资料，不将其用于未经授权的版权内容分发。",
+      "evidence": [
+        {
+          "title": "Official GitHub README / project documentation",
+          "url": "https://github.com/emberian/swarmholler"
+        }
+      ]
+    },
+    "stefaniaeth2/uncensored-ai-photo-video-generator": {
+      "overview": "仓库名称指向 AI 图片与视频生成工具，但当前可访问页面未提供可核验的 README 功能说明。",
+      "problem": "无法从当前官方页面确认项目具体解决的问题。",
+      "core_features": "官方说明不足，暂不确认功能。",
+      "technology": "未知。",
+      "use_cases": [
+        "暂不建议据此选择或部署"
+      ],
+      "limitations": "本次抓取未取得有效项目文档；应等待可核验 README、源码和许可后再补充，不根据仓库名称推断功能。",
+      "evidence": [
+        {
+          "title": "Official GitHub README / project documentation",
+          "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator"
+        }
+      ]
+    },
+    "khanhduytran0/3uFPSync": {
+      "overview": "围绕 iOS 应用安装与设备授权同步的实验性工具，仓库说明涉及将特定 IPA 样本重新个性化后交由设备端流程处理。",
+      "problem": "开发者尝试研究特定应用签名和设备授权兼容问题。",
+      "core_features": "Python 同步脚本；实验样本与研究资料；设备连接运行方式。",
+      "technology": "Python、iOS 设备通信和应用签名相关研究。",
+      "use_cases": [
+        "阅读 iOS 应用分发与授权机制研究",
+        "在自有设备和合法测试样本上研究兼容性"
+      ],
+      "getting_started": "先阅读仓库说明和许可边界，不要在未经授权的应用或设备上测试。",
+      "limitations": "涉及第三方服务和应用授权边界；不要用于绕过付费、访问控制或分发限制，样本和凭证不可视为通用兼容方案。",
+      "evidence": [
+        {
+          "title": "Official GitHub README / project documentation",
+          "url": "https://github.com/khanhduytran0/3uFPSync"
+        }
+      ]
+    },
+    "MURAD135/AgeBloom": {
+      "overview": "浏览器端年龄与日期计算器，可显示实时年龄、生日倒计时和多种历法日期，支持多语言并可本地打开。",
+      "problem": "用户需要把出生日期转换为不同历法并查看年龄和生日节点。",
+      "core_features": "年龄计算；生日倒计时；多历法日期转换；阿拉伯语等多语言；纯前端运行。",
+      "technology": "HTML、CSS 和 JavaScript，无需后端服务。",
+      "use_cases": [
+        "离线计算年龄和生日倒计时",
+        "比较公历、回历、中国历和波斯历日期"
+      ],
+      "getting_started": "下载仓库并在现代浏览器打开 index.html。",
+      "limitations": "历法结果依赖设备时间和历法规则；项目说明指出乌姆古拉历可能与当地实际观测不同。",
+      "evidence": [
+        {
+          "title": "Official GitHub README / project documentation",
+          "url": "https://github.com/MURAD135/AgeBloom"
+        }
+      ]
+    },
+    "RitOnchain/opentick": {
+      "overview": "以 Rattle 编写的轻量自托管终端行情分析工具，提供多周期图表、技术指标、绘图、价格提醒和模拟交易。",
+      "problem": "用户希望在本地终端查看市场行情和进行模拟分析，而不依赖大型云端图表平台。",
+      "core_features": "多时间周期；技术指标；绘图工具；价格提醒；K 线回放；深度数据与 paper trading。",
+      "technology": "Rattle 原生二进制、终端 UI 与市场数据接口。",
+      "use_cases": [
+        "本地观察行情和图表",
+        "测试模拟交易工作流",
+        "研究终端可视化界面"
+      ],
+      "getting_started": "按官方安装说明构建原生二进制，并先验证数据源和模拟交易模式。",
+      "limitations": "数据源、覆盖市场和指标实现需核对；模拟交易不代表实盘表现，也不构成投资建议。",
+      "evidence": [
+        {
+          "title": "Official GitHub README / project documentation",
+          "url": "https://github.com/RitOnchain/opentick"
+        }
+      ]
+    },
+    "TestingSpecialist999/Global-AI-API-Gateway-Rankings": {
+      "overview": "社区维护的全球 AI API 中转服务目录，比较服务商价格和功能信息。",
+      "problem": "使用者难以横向了解不同 AI API 聚合服务的计价和服务差异。",
+      "core_features": "服务商列表；价格信息；功能分类；社区提交入口。",
+      "technology": "以文档和结构化目录为主。",
+      "use_cases": [
+        "初步整理公开 API 服务商信息",
+        "比较不同服务的公开计价字段"
+      ],
+      "getting_started": "把目录作为线索，逐项回到服务商官网核对价格和条款。",
+      "limitations": "价格、可用性、隐私和服务条款变化很快；列表不是审计或背书，接入前应直接核验服务商。",
+      "evidence": [
+        {
+          "title": "Official GitHub README / project documentation",
+          "url": "https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings"
+        }
+      ]
+    },
+    "soci-art/3uFPSync-iOS": {
+      "overview": "与 3uFPSync 配套的 iOS 端应用，提供设备配对、隧道状态和特定 IPA 样本的导入安装流程。",
+      "problem": "研究者希望在设备端管理配对、授权同步和测试应用安装。",
+      "core_features": "无线配对；内置回环隧道；设备授权同步；IPA 导入管理；多语言界面。",
+      "technology": "iOS 原生应用、设备配对和应用安装接口。",
+      "use_cases": [
+        "在自有设备上研究应用安装流程",
+        "测试设备连接和隧道状态显示"
+      ],
+      "getting_started": "先阅读官方兼容性说明和授权要求，仅在自有设备和获授权样本中验证。",
+      "limitations": "仓库明确指出只对特定样本进行上游测试；需核对 Apple 服务条款、应用授权与凭证安全，不用于规避许可。",
+      "evidence": [
+        {
+          "title": "Official GitHub README / project documentation",
+          "url": "https://github.com/soci-art/3uFPSync-iOS"
+        }
+      ]
+    },
+    "UrbanChameleon/Lossless-Scaling-2026": {
+      "overview": "该仓库声称提供 Lossless Scaling 桌面应用下载，但 README 指向非官方第三方下载站和带密码压缩包，未证明与原作者发行渠道有关。",
+      "problem": "无法确认其声称的下载包来源和完整性。",
+      "core_features": "仅包含第三方下载宣传内容，未发现可信的上游源码或签名证据。",
+      "technology": "未知。",
+      "use_cases": [
+        "仅作为可疑软件分发样本进行来源审查"
+      ],
+      "getting_started": "不要从该仓库链接获取安装包，改从原作者官方商店或发行渠道核验。",
+      "limitations": "高风险仿冒/重打包迹象；不要从该仓库链接下载或运行文件。",
+      "evidence": [
+        {
+          "title": "Official GitHub README / project documentation",
+          "url": "https://github.com/UrbanChameleon/Lossless-Scaling-2026"
+        }
+      ]
+    },
+    "alesha-pro/weird-silicon": {
+      "overview": "硬件与编译实验集合，探索将神经网络计算映射到视频解码器、页表、GPU 指令缓存和校验运算等非传统路径。",
+      "problem": "研究者探索在硬件既有数据路径中嵌入计算的边界与性能可能性。",
+      "core_features": "多个硬件级实验；可复现实验说明；包含被判定为不可行的实验记录。",
+      "technology": "GPU 指令、Linux 内存管理、视频编码与 GF(2) 运算。",
+      "use_cases": [
+        "阅读计算机体系结构实验",
+        "研究非传统硬件计算路径",
+        "复核项目公开的实验方法与限制"
+      ],
+      "getting_started": "先阅读每个实验的假设、源码和复现步骤，再在隔离环境验证。",
+      "limitations": "属于高度实验性研究，性能数字需要独立复测；不应将单机实验结论泛化。",
+      "evidence": [
+        {
+          "title": "Official GitHub README / project documentation",
+          "url": "https://github.com/alesha-pro/weird-silicon"
+        }
+      ]
+    },
+    "izulin/thinmatmul": {
+      "overview": "关于薄矩阵乘法复杂度的研究论文与 Lean 形式化证明仓库，研究多列向量共享矩阵乘法计算的渐近复杂度。",
+      "problem": "研究矩阵乘法在薄矩阵输入场景中的理论运算下界和共享计算结构。",
+      "core_features": "论文 PDF；LaTeX 源码；证明路线图；Lean 形式化。",
+      "technology": "代数复杂度、矩阵乘法理论与 Lean 定理证明。",
+      "use_cases": [
+        "阅读理论计算机科学论文",
+        "复核形式化证明结构",
+        "研究矩阵乘法复杂度界"
+      ],
+      "getting_started": "从论文、LaTeX 源码和 Lean formalization 目录入手。",
+      "limitations": "属于理论研究结果，工程性能需考虑常数、数据布局和实际硬件。",
+      "evidence": [
+        {
+          "title": "Official GitHub README / project documentation",
+          "url": "https://github.com/izulin/thinmatmul"
+        }
+      ]
+    },
+    "KhairallahA/awesome-free-ai": {
+      "overview": "人工核验的免费 AI 服务目录，汇总 API、模型、编码 Agent 和 GPU 资源。",
+      "problem": "开发者寻找可试用的 AI API 和模型时，信息分散且免费额度变化快。",
+      "core_features": "免费 API 列表；模型端点；编码 Agent 和 GPU 资源索引；核验标记。",
+      "technology": "Markdown/结构化目录与社区维护。",
+      "use_cases": [
+        "发现可试用的 AI 服务",
+        "对比 API 免费额度和模型资源",
+        "构建开发测试候选清单"
+      ],
+      "getting_started": "按目录链接回到服务商官网，逐个核对注册、额度和使用限制。",
+      "limitations": "免费额度、地区、速率限制和隐私条款随时变化；核验时间和服务商条款必须逐项检查。",
+      "evidence": [
+        {
+          "title": "Official GitHub README / project documentation",
+          "url": "https://github.com/KhairallahA/awesome-free-ai"
+        }
+      ]
+    },
+    "Sudhendra/pretrain-index": {
+      "overview": "Markdown 优先、面向 Agent 的基础模型预训练技术索引和轻量知识图谱，覆盖多种模态、方法和规模。",
+      "problem": "预训练方法分散在论文和工程资料中，难以按技术关系和适用条件检索。",
+      "core_features": "技术规格文档；分类目录；知识图谱边；引用观察；研究实验室资料。",
+      "technology": "Markdown、结构化元数据、轻量图谱与 MCP/API 文档。",
+      "use_cases": [
+        "检索模型预训练技术与相关方法",
+        "比较不同训练策略的依赖和冲突",
+        "为研究 Agent 提供可检索的技术知识"
+      ],
+      "getting_started": "从 README、Agent Playbook 和 Scalar API 文档开始。",
+      "limitations": "索引内容需要回到原始论文和代码核对；知识图谱关系是整理结果，不应替代原始证据。",
+      "evidence": [
+        {
+          "title": "Official GitHub README / project documentation",
+          "url": "https://github.com/Sudhendra/pretrain-index"
+        }
+      ]
+    },
+    "LEXUGE/robotic": {
+      "overview": "用于按公开网络地址和自治系统信息配置网络过滤规则的仓库，主要提供 nftables 等封锁清单。",
+      "problem": "管理员希望按维护的网络地址列表限制特定来源网络访问。",
+      "core_features": "IP 地址文本清单；nftables 规则文件；Cloudflare 等平台的规则说明。",
+      "technology": "Linux nftables 与网络地址列表。",
+      "use_cases": [
+        "审查网络访问控制清单",
+        "在测试环境验证防火墙规则影响"
+      ],
+      "getting_started": "先审查数据来源、规则文件和网络影响，在测试环境验证后再考虑部署。",
+      "limitations": "规则可能过期或误伤共享基础设施；应用前必须逐条审查并准备回滚，不能盲目复制执行。",
+      "evidence": [
+        {
+          "title": "Official GitHub README / project documentation",
+          "url": "https://github.com/LEXUGE/robotic"
+        }
+      ]
+    },
+    "LossIess-Scaling-Download-Port/.github": {
+      "overview": "该仓库的组织说明页声称提供 Lossless Scaling 下载，并指向第三方下载站和压缩包密码；未证明与官方发行方存在关联。",
+      "problem": "无法确认所提供二进制的来源、签名和完整性。",
+      "core_features": "非官方软件下载宣传页面，缺少可信上游发布证据。",
+      "technology": "未知。",
+      "use_cases": [
+        "仅用于软件供应链风险识别"
+      ],
+      "getting_started": "不要下载或执行该仓库指向的文件，改用原作者官方渠道。",
+      "limitations": "高风险仿冒或重打包迹象；不要下载或运行其提供的文件。",
+      "evidence": [
+        {
+          "title": "Official GitHub README / project documentation",
+          "url": "https://github.com/LossIess-Scaling-Download-Port/.github"
+        }
+      ]
+    },
+    "addyosmani/agent-skills": {
+      "overview": "面向 AI 编码代理的工程实践技能库，将资深工程师工作流封装为可复用 Skills，覆盖定义、计划、构建、验证、审查和交付。",
+      "problem": "编码代理需要一致的工程质量门禁和跨任务可复用的流程规范。",
+      "core_features": "工程工作流技能；阶段化命令；规格、计划、实现、测试、审查和交付指引。",
+      "technology": "Agent Skills、Markdown 指令和命令文件。",
+      "use_cases": [
+        "为编码代理加入工程质量门禁",
+        "把团队研发规范沉淀为技能",
+        "在不同 Agent 客户端复用工程流程"
+      ],
+      "getting_started": "阅读命令索引和技能说明，按宿主要求安装所需 Skills。",
+      "limitations": "技能效果取决于宿主客户端和项目上下文；应审查命令内容并结合团队规范调整。",
+      "evidence": [
+        {
+          "title": "Official GitHub README / project documentation",
+          "url": "https://github.com/addyosmani/agent-skills"
         }
       ]
     }
