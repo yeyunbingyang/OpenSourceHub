@@ -6669,7 +6669,28 @@
       "release": null,
       "assets": [],
       "collected_at": "2026-12-21T00:00:00+08:00",
-      "status": "pending"
+      "status": "pending",
+      "review": {
+        "conclusion": "通过（建议批准）",
+        "category": "ai-agents",
+        "subcategory": "agent-frameworks",
+        "evidence": [
+          "README 明确为双向、事件驱动的 Agent-应用交互协议；区分 MCP（工具/上下文）、A2A（Agent 间协作）与 AG-UI（Agent 到用户）。",
+          "README 标注 AG-UI 1.0 规范已稳定并由 JSON Schema 支持，提供 TypeScript、Python、.NET SDK。",
+          "快速开始提供 FastAPI 服务端与 TypeScript 客户端示例；README 列出 LangChain、CrewAI、Google ADK、Microsoft Agent Framework 等集成。",
+          "仓库 LICENSE 为 MIT。"
+        ],
+        "risks": [
+          "协议本身不是完整 Agent 框架或 UI 组件库；接入方仍需实现 Agent 服务端与客户端。",
+          "快速开始模板会调用 OpenAI API，使用时需自行配置 API key 和承担模型费用。"
+        ],
+        "use_cases": [
+          "在 OpenSourceHub 的 Agent 前端项目中作为统一事件协议候选。",
+          "将同一 Agent 接入 Web、移动端、终端或聊天客户端。"
+        ],
+        "verification": "只核对公开 README、LICENSE 和 GitHub 元数据；未安装 SDK、未运行示例。",
+        "readme_sha": "1d6f8e179c3afac602abdebe34ef1c7b85acfa20"
+      }
     },
     {
       "id": "IN-f9d109b36990",
@@ -6704,7 +6725,29 @@
       "release": null,
       "assets": [],
       "collected_at": "2026-12-21T00:00:00+08:00",
-      "status": "pending"
+      "status": "pending",
+      "review": {
+        "conclusion": "有条件通过（建议批准，标注终端执行风险）",
+        "category": "ai-agents",
+        "subcategory": "coding-agents",
+        "evidence": [
+          "README 描述 Rust 编写的高性能 coding-agent harness，支持多个 Agent 并行运行并由共享后台进程管理。",
+          "README 描述 Agent swarm、跨会话消息、协作冲突提示及 headless/interactive 模式。",
+          "README 提供 Windows PowerShell 安装命令及 Windows setup 文档入口。",
+          "仓库 LICENSE 为 MIT；README 链接到性能基准方法与原始测量数据。"
+        ],
+        "risks": [
+          "安装说明使用远程脚本执行（curl | bash；Windows irm | iex），属于高信任操作；应先检查脚本内容和发布来源，不建议盲目执行。",
+          "Agent 可使用工具并修改仓库文件；并行 Agent 的权限边界、隔离与回滚策略需在实际部署前验证。",
+          "性能数据为项目方自述测试，不能直接视为独立第三方对比结论。"
+        ],
+        "use_cases": [
+          "在大型代码库中并行运行多个编码 Agent。",
+          "研究 Rust 实现的低开销 Agent 会话管理与协作调度。"
+        ],
+        "verification": "只核对公开 README、LICENSE；未执行安装脚本、未运行二进制或独立复测基准。",
+        "readme_sha": "44bd6a231ef5d9704e4134e536a40b1e05560f16"
+      }
     },
     {
       "id": "IN-f7e80c5b258e",
@@ -6726,7 +6769,30 @@
       "release": null,
       "assets": [],
       "collected_at": "2026-12-21T00:00:00+08:00",
-      "status": "pending"
+      "status": "pending",
+      "review": {
+        "conclusion": "有条件通过（建议批准，标注硬件门槛与 Beta）",
+        "category": "ai-models",
+        "subcategory": "local-inference",
+        "evidence": [
+          "README 将 DwarfStar 定位为面向少数指定开源模型的原生本地推理引擎，并明确不是通用 GGUF runner。",
+          "支持路径包括 Apple Metal、NVIDIA CUDA 与 AMD ROCm；README 给出特定模型/配置所需的高内存硬件示例。",
+          "README 提供 Metal、DGX Spark、Strix Halo、多 GPU CUDA 构建指南，以及 CLI、Agent、HTTP server 用法。",
+          "README 明确声明当前为快速变化的 Beta，可能出现不稳定和回归。",
+          "LICENSE 为 MIT，并保留 GGML 作者版权声明；README 说明部分代码/布局/内核参考或适配自 llama.cpp/GGML。"
+        ],
+        "risks": [
+          "适配模型范围窄且硬件要求高；不能按通用本地模型运行器宣传。",
+          "Beta 状态，需关注模型支持变化和回归。",
+          "模型权重下载及模型自身许可需按各模型上游条款另行核验，不能仅以仓库 MIT 许可概括。"
+        ],
+        "use_cases": [
+          "高内存 Mac、DGX Spark、Strix Halo 或多 GPU CUDA 环境下研究本地模型推理。",
+          "评估面向指定模型的 Metal/CUDA/ROCm 原生推理实现。"
+        ],
+        "verification": "只核对公开 README、LICENSE；未下载模型、未编译或运行，未验证性能数字。",
+        "readme_sha": "eafda00ba754cdbe4b726733e6b9556eb568cb4d"
+      }
     },
     {
       "id": "IN-8e6e9a9cb1ca",
@@ -6769,7 +6835,30 @@
       "release": null,
       "assets": [],
       "collected_at": "2026-12-21T00:00:00+08:00",
-      "status": "pending"
+      "status": "pending",
+      "review": {
+        "conclusion": "有条件通过（建议批准为技能目录，第三方内容需逐项审查）",
+        "category": "ai-agents",
+        "subcategory": "skills-mcp",
+        "evidence": [
+          "README 将项目描述为 3,882+ 可安装 AI Agent Skills 集合，提供 SKILL.md、目录浏览、单项安装与选择工作流。",
+          "README 列出 Codex、Claude Code、Cursor、Gemini CLI、GitHub Copilot、Antigravity、Kiro、OpenCode 等兼容工具。",
+          "README 说明 AAS Core 提供本地目录发现、技能比较/选择与计划预览能力。",
+          "许可证说明区分原始代码/工具 MIT、原始文字内容 CC BY 4.0，并声明导入技能受第三方条款约束。",
+          "研究指南建议固定 release/tag 与 commit SHA，分别核对索引和技能源文件；标签中的风险字段是元数据而非实测结论。"
+        ],
+        "risks": [
+          "主仓库 MIT 不能代表全部导入技能的许可；每个技能及其引用资产应逐项检查上游许可和署名要求。",
+          "SKILL.md 属于可影响 Agent 行为的指令内容，安装前应检查提示注入、外部命令、网络访问、凭据读取和文件操作风险。",
+          "技能目录规模和统计会变化；登记时应固定版本或 commit，避免使用浮动 main。"
+        ],
+        "use_cases": [
+          "为 OpenSourceHub 的 Codex/Claude Code/Cursor/Gemini CLI 工作流检索可复用技能。",
+          "建立技能目录索引，并对选定技能进行单独安全与许可证审核。"
+        ],
+        "verification": "只核对公开 README、LICENSE、LICENSE-CONTENT 和研究指南；未安装或执行任何技能。",
+        "readme_sha": "需在本轮报告中记录 README 已核对；未保存其完整 SHA。"
+      }
     },
     {
       "id": "IN-fe144c269fb7",
@@ -6791,7 +6880,30 @@
       "release": null,
       "assets": [],
       "collected_at": "2026-12-21T00:00:00+08:00",
-      "status": "pending"
+      "status": "pending",
+      "review": {
+        "conclusion": "有条件通过（建议批准为研究/评测框架）",
+        "category": "ai-agents",
+        "subcategory": "agent-frameworks",
+        "evidence": [
+          "README 将 Harness² 定位为开放世界任务中的递归 Agent harness 优化框架，包含 Propose–Probe–Compose 与持久化改进 harness 两层递归。",
+          "支持并行/顺序递归、OpenCode/Codex executor，以及 JobBench、LAB、WorkBuddy-Bench。",
+          "提供本地 deterministic demo；模型评测需要额外依赖和 Vertex AI 配置，部分基准需 Docker、Pandoc、Poppler。",
+          "README 明确提示 Executor 网络访问不受限、Codex sandbox disabled，并建议评测前配置网络限制以避免访问基准答案/评分标准。",
+          "LICENSE 为 Apache-2.0；README 声明这不是 Google 官方支持产品，第三方代码、基准和数据集遵循各自上游许可。"
+        ],
+        "risks": [
+          "项目偏研究与实验，不是面向普通用户的一键 Agent 产品。",
+          "真实模型基准可能产生 API 费用；数据集/基准及第三方依赖许可需分别核对。",
+          "默认执行器的网络与沙箱设置存在评测污染和隔离风险，运行前必须按文档收紧网络及权限。"
+        ],
+        "use_cases": [
+          "研究 Agent harness 的自动改进、递归优化和证据驱动的 prompt/tool/skills 调整。",
+          "复现实验并比较不同 harness、executor 与基准任务表现。"
+        ],
+        "verification": "只核对公开 README、LICENSE；未安装依赖、未运行 demo/benchmark，未验证论文或基准结果。",
+        "readme_sha": "a5e91206948cd3d5bbed30c2a951923020e780d2"
+      }
     },
     {
       "id": "IN-bd58bfbe541e",
